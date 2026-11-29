@@ -1,16 +1,16 @@
 {
  "mode": "daily",
  "week": 6,
- "us_date": "2026-11-28",
- "snapshot": "2026-11-29T01:56:49Z",
+ "us_date": "2026-11-29",
+ "snapshot": "2026-11-29T16:08:41Z",
  "matchup": {
   "opponent_roster": 6,
   "opponent": "deepb01",
-  "my_points_now": 303.0,
-  "opp_points_now": 273.0,
-  "my_expected_final": 305.4,
-  "opp_expected_final": 317.0,
-  "p_win_now": 0.199
+  "my_points_now": 343.0,
+  "opp_points_now": 264.5,
+  "my_expected_final": 344.9,
+  "opp_expected_final": 313.8,
+  "p_win_now": 0.91
  },
  "starters": [
   {
@@ -40,8 +40,8 @@
    "p_improve_if_pass": 0.002,
    "ev_verdict": "LOCK",
    "deadline": "2026-11-29",
-   "winprob_lock": 0.194,
-   "winprob_pass": 0.0,
+   "winprob_lock": 0.922,
+   "winprob_pass": 0.44,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -52,8 +52,8 @@
    "team": "GSW",
    "inj": null,
    "inj_part": null,
-   "state": "open",
-   "counted": 24.5,
+   "state": "locked",
+   "counted": 36.0,
    "games_remaining": [
     {
      "date": "2026-11-29",
@@ -63,19 +63,8 @@
    ],
    "dist_mean": 17.5,
    "dist_sd": 9.5,
-   "continuation_value": 16.1,
-   "latest_game": {
-    "date": "2026-11-27",
-    "opp": "POR",
-    "fp": 24.5
-   },
-   "p_improve_if_pass": 0.23,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-11-29",
-   "winprob_lock": 0.194,
-   "winprob_pass": 0.115,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "locked_fp": 36.0,
+   "locked_game": "2026-11-25"
   },
   {
    "slot": "G",
@@ -101,11 +90,11 @@
     "opp": "UTA",
     "fp": 43.5
    },
-   "p_improve_if_pass": 0.254,
+   "p_improve_if_pass": 0.261,
    "ev_verdict": "LOCK",
    "deadline": "2026-11-29",
-   "winprob_lock": 0.187,
-   "winprob_pass": 0.147,
+   "winprob_lock": 0.918,
+   "winprob_pass": 0.789,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -175,12 +164,12 @@
     "opp": "ATL",
     "fp": 31.5
    },
-   "p_improve_if_pass": 0.56,
+   "p_improve_if_pass": 0.599,
    "ev_verdict": "PASS",
    "deadline": "2026-11-29",
-   "winprob_lock": 0.0,
-   "winprob_pass": 0.204,
-   "verdict": "PASS",
+   "winprob_lock": 0.947,
+   "winprob_pass": 0.917,
+   "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
   {
@@ -191,15 +180,15 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 1.5,
+   "counted": 15.0,
    "games_remaining": [],
-   "dist_mean": 23.1,
-   "dist_sd": 10.3,
+   "dist_mean": 24.0,
+   "dist_sd": 9.7,
    "continuation_value": null,
    "latest_game": {
     "date": "2026-11-28",
     "opp": "MIL",
-    "fp": 1.5
+    "fp": 15.0
    },
    "decision": "FINAL"
   },
@@ -211,15 +200,15 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 17.5,
+   "counted": 32.5,
    "games_remaining": [],
-   "dist_mean": 20.9,
-   "dist_sd": 8.7,
+   "dist_mean": 22.0,
+   "dist_sd": 9.1,
    "continuation_value": null,
    "latest_game": {
     "date": "2026-11-28",
     "opp": "CHI",
-    "fp": 17.5
+    "fp": 32.5
    },
    "decision": "FINAL"
   },
@@ -228,7 +217,7 @@
    "pid": "2157",
    "name": "Immanuel Quickley",
    "team": "TOR",
-   "inj": "DTD",
+   "inj": "GTD",
    "inj_part": "Foot",
    "state": "open",
    "counted": 53.5,
@@ -241,17 +230,17 @@
    ],
    "dist_mean": 26.6,
    "dist_sd": 10.0,
-   "continuation_value": 19.9,
+   "continuation_value": 15.9,
    "latest_game": {
     "date": "2026-11-27",
     "opp": "BKN",
     "fp": 53.5
    },
-   "p_improve_if_pass": 0.02,
+   "p_improve_if_pass": 0.016,
    "ev_verdict": "LOCK",
    "deadline": "2026-11-29",
-   "winprob_lock": 0.211,
-   "winprob_pass": 0.01,
+   "winprob_lock": 0.916,
+   "winprob_pass": 0.445,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   }
@@ -273,14 +262,14 @@
    "state": "locked",
    "counted": 46.0,
    "games_remaining": 0,
-   "inj": "Out"
+   "inj": "DTD"
   },
   {
    "slot": "G",
    "pid": "2090",
    "name": "Ty Jerome",
-   "state": "locked",
-   "counted": 35.0,
+   "state": "open",
+   "counted": 14.5,
    "games_remaining": 1,
    "inj": null
   },
@@ -304,12 +293,12 @@
   },
   {
    "slot": "F",
-   "pid": "1799",
-   "name": "Kyle Kuzma",
+   "pid": "2131",
+   "name": "Saddiq Bey",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 0,
-   "inj": "Out"
+   "counted": 12.0,
+   "games_remaining": 1,
+   "inj": null
   },
   {
    "slot": "C",
@@ -318,7 +307,7 @@
    "state": "open",
    "counted": 0.0,
    "games_remaining": 0,
-   "inj": "GTD"
+   "inj": "DTD"
   },
   {
    "slot": "UTIL",
@@ -351,7 +340,7 @@
   {
    "pid": "1350",
    "name": "Rudy Gobert",
-   "status": "DTD",
+   "status": "GTD",
    "part": "Foot",
    "starter": false
   },
@@ -365,14 +354,14 @@
   {
    "pid": "1831",
    "name": "OG Anunoby",
-   "status": "DTD",
+   "status": "GTD",
    "part": "Calf",
    "starter": false
   },
   {
    "pid": "1961",
    "name": "Duncan Robinson",
-   "status": "DTD",
+   "status": "GTD",
    "part": "Quadriceps",
    "starter": false
   },
@@ -393,14 +382,14 @@
   {
    "pid": "2157",
    "name": "Immanuel Quickley",
-   "status": "DTD",
+   "status": "GTD",
    "part": "Foot",
    "starter": true
   },
   {
    "pid": "2256",
    "name": "Miles McBride",
-   "status": "DTD",
+   "status": "GTD",
    "part": "Groin",
    "starter": false
   },
@@ -421,7 +410,7 @@
   {
    "pid": "4932",
    "name": "Michael Ajayi",
-   "status": "GTD",
+   "status": "DTD",
    "part": "Lower Leg",
    "starter": false
   }

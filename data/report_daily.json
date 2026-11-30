@@ -1,97 +1,172 @@
 {
  "mode": "daily",
- "week": 6,
- "us_date": "2026-11-29",
- "snapshot": "2026-11-30T02:35:21Z",
+ "week": 7,
+ "us_date": "2026-11-30",
+ "snapshot": "2026-11-30T20:06:37Z",
  "matchup": {
-  "opponent_roster": 6,
-  "opponent": "deepb01",
-  "my_points_now": 317.0,
-  "opp_points_now": 287.0,
-  "my_expected_final": 317.0,
-  "opp_expected_final": 315.0,
-  "p_win_now": 1.0
+  "opponent_roster": 9,
+  "opponent": "mosesalofokhai",
+  "my_points_now": 0.0,
+  "opp_points_now": 0.0,
+  "my_expected_final": 252.1,
+  "opp_expected_final": 292.1,
+  "p_win_now": 0.211
  },
  "starters": [
   {
    "slot": "PG",
-   "pid": "1444",
-   "name": "Damian Lillard",
-   "team": "POR",
-   "inj": "Out",
-   "inj_part": "Calf",
+   "pid": "1054",
+   "name": "Kyrie Irving",
+   "team": "DAL",
+   "inj": null,
+   "inj_part": null,
    "state": "open",
-   "counted": 37.0,
-   "games_remaining": [],
-   "dist_mean": 25.1,
-   "dist_sd": 8.0,
-   "continuation_value": null,
-   "latest_game": {
-    "date": "2026-11-25",
-    "opp": "SAS",
-    "fp": 37.0
-   },
-   "decision": "FINAL"
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-11-30",
+     "opp": "BOS",
+     "home": true
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "ORL",
+     "home": true
+    },
+    {
+     "date": "2026-12-04",
+     "opp": "SAS",
+     "home": true
+    }
+   ],
+   "dist_mean": 28.1,
+   "dist_sd": 9.5,
+   "continuation_value": 31.4,
+   "decision": "WAIT"
   },
   {
    "slot": "SG",
-   "pid": "1972",
-   "name": "De'Anthony Melton",
-   "team": "GSW",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 36.0,
-   "games_remaining": [],
-   "dist_mean": 16.9,
-   "dist_sd": 9.5,
-   "locked_fp": 36.0,
-   "locked_game": "2026-11-25"
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-11-30",
+     "opp": "DEN",
+     "home": true
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "MEM",
+     "home": true
+    },
+    {
+     "date": "2026-12-05",
+     "opp": "BOS",
+     "home": true
+    }
+   ],
+   "dist_mean": 20.2,
+   "dist_sd": 12.7,
+   "continuation_value": 27.3,
+   "decision": "WAIT"
   },
   {
    "slot": "G",
    "pid": "1747",
    "name": "Jamal Murray",
    "team": "DEN",
-   "inj": null,
-   "inj_part": null,
-   "state": "locked",
-   "counted": 43.5,
-   "games_remaining": [],
+   "inj": "GTD",
+   "inj_part": "Rest",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-11-30",
+     "opp": "DET",
+     "home": false
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "PHI",
+     "home": false
+    },
+    {
+     "date": "2026-12-06",
+     "opp": "SAC",
+     "home": true
+    }
+   ],
    "dist_mean": 35.7,
    "dist_sd": 13.0,
-   "locked_fp": 43.5,
-   "locked_game": "2026-11-27"
+   "continuation_value": 39.2,
+   "decision": "WAIT"
   },
   {
    "slot": "SF",
    "pid": "1074",
    "name": "Paul George",
    "team": "BOS",
-   "inj": null,
-   "inj_part": null,
-   "state": "locked",
-   "counted": 40.5,
-   "games_remaining": [],
+   "inj": "Out",
+   "inj_part": "Rest",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-11-30",
+     "opp": "DAL",
+     "home": false
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "CHA",
+     "home": true
+    },
+    {
+     "date": "2026-12-05",
+     "opp": "DET",
+     "home": false
+    }
+   ],
    "dist_mean": 26.3,
    "dist_sd": 10.8,
-   "locked_fp": 40.5,
-   "locked_game": "2026-11-24"
+   "continuation_value": 8.0,
+   "decision": "WAIT"
   },
   {
    "slot": "PF",
-   "pid": "2181",
-   "name": "Deni Avdija",
-   "team": "POR",
-   "inj": "DTD",
-   "inj_part": "Leg",
-   "state": "locked",
-   "counted": 53.5,
-   "games_remaining": [],
-   "dist_mean": 33.1,
-   "dist_sd": 10.3,
-   "locked_fp": 53.5,
-   "locked_game": "2026-11-25"
+   "pid": "2029",
+   "name": "P.J. Washington",
+   "team": "DAL",
+   "inj": null,
+   "inj_part": null,
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-11-30",
+     "opp": "BOS",
+     "home": true
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "ORL",
+     "home": true
+    },
+    {
+     "date": "2026-12-04",
+     "opp": "SAS",
+     "home": true
+    }
+   ],
+   "dist_mean": 21.6,
+   "dist_sd": 9.4,
+   "continuation_value": 26.8,
+   "decision": "WAIT"
   },
   {
    "slot": "F",
@@ -101,17 +176,28 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 27.5,
-   "games_remaining": [],
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-11-30",
+     "opp": "DAL",
+     "home": false
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "CHA",
+     "home": true
+    },
+    {
+     "date": "2026-12-05",
+     "opp": "DET",
+     "home": false
+    }
+   ],
    "dist_mean": 36.6,
    "dist_sd": 10.7,
-   "continuation_value": null,
-   "latest_game": {
-    "date": "2026-11-29",
-    "opp": "SAS",
-    "fp": 27.5
-   },
-   "decision": "FINAL"
+   "continuation_value": 41.8,
+   "decision": "WAIT"
   },
   {
    "slot": "C",
@@ -121,37 +207,59 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 15.0,
-   "games_remaining": [],
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-11-30",
+     "opp": "BKN",
+     "home": false
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "BKN",
+     "home": true
+    },
+    {
+     "date": "2026-12-06",
+     "opp": "LAL",
+     "home": true
+    }
+   ],
    "dist_mean": 24.0,
    "dist_sd": 9.7,
-   "continuation_value": null,
-   "latest_game": {
-    "date": "2026-11-28",
-    "opp": "MIL",
-    "fp": 15.0
-   },
-   "decision": "FINAL"
+   "continuation_value": 28.9,
+   "decision": "WAIT"
   },
   {
    "slot": "UTIL",
-   "pid": "1697",
-   "name": "Ivica Zubac",
-   "team": "IND",
-   "inj": null,
-   "inj_part": null,
+   "pid": "1961",
+   "name": "Duncan Robinson",
+   "team": "DET",
+   "inj": "GTD",
+   "inj_part": "Quadriceps",
    "state": "open",
-   "counted": 32.5,
-   "games_remaining": [],
-   "dist_mean": 22.0,
-   "dist_sd": 9.1,
-   "continuation_value": null,
-   "latest_game": {
-    "date": "2026-11-28",
-    "opp": "CHI",
-    "fp": 32.5
-   },
-   "decision": "FINAL"
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-11-30",
+     "opp": "DEN",
+     "home": true
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "MEM",
+     "home": true
+    },
+    {
+     "date": "2026-12-05",
+     "opp": "BOS",
+     "home": true
+    }
+   ],
+   "dist_mean": 20.0,
+   "dist_sd": 8.0,
+   "continuation_value": 20.6,
+   "decision": "WAIT"
   },
   {
    "slot": "UTIL",
@@ -161,117 +269,156 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 31.5,
-   "games_remaining": [],
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-12-01",
+     "opp": "HOU",
+     "home": false
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "SAS",
+     "home": false
+    }
+   ],
    "dist_mean": 26.8,
    "dist_sd": 9.8,
-   "continuation_value": null,
-   "latest_game": {
-    "date": "2026-11-29",
-    "opp": "DEN",
-    "fp": 31.5
-   },
-   "decision": "FINAL"
+   "continuation_value": 28.7,
+   "decision": "WAIT"
   }
  ],
  "opponent_starters": [
   {
    "slot": "PG",
-   "pid": "1945",
-   "name": "Trae Young",
-   "state": "locked",
-   "counted": 32.0,
-   "games_remaining": 0,
+   "pid": "1957",
+   "name": "Shai Gilgeous-Alexander",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": 3,
    "inj": null
   },
   {
    "slot": "SG",
-   "pid": "2086",
-   "name": "Tyler Herro",
-   "state": "locked",
-   "counted": 46.0,
-   "games_remaining": 0,
+   "pid": "1845",
+   "name": "Donovan Mitchell",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": 3,
    "inj": null
   },
   {
    "slot": "G",
-   "pid": "2090",
-   "name": "Ty Jerome",
-   "state": "locked",
-   "counted": 35.0,
-   "games_remaining": 0,
+   "pid": "1240",
+   "name": "James Harden",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": 3,
    "inj": null
   },
   {
    "slot": "SF",
-   "pid": "1913",
-   "name": "Miles Bridges",
-   "state": "locked",
-   "counted": 33.0,
-   "games_remaining": 0,
+   "pid": "1433",
+   "name": "Kevin Durant",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": 3,
    "inj": null
   },
   {
    "slot": "PF",
-   "pid": "1380",
-   "name": "Giannis Antetokounmpo",
-   "state": "locked",
-   "counted": 46.5,
-   "games_remaining": 0,
+   "pid": "1988",
+   "name": "Michael Porter Jr.",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "F",
-   "pid": "2131",
-   "name": "Saddiq Bey",
+   "pid": "2135",
+   "name": "Jaden McDaniels",
    "state": "open",
-   "counted": 14.0,
-   "games_remaining": 0,
+   "counted": 0.0,
+   "games_remaining": 3,
    "inj": null
   },
   {
    "slot": "C",
-   "pid": "2474",
-   "name": "Moussa Diabat\u00e9",
+   "pid": "1846",
+   "name": "Bam Adebayo",
    "state": "open",
    "counted": 0.0,
-   "games_remaining": 0,
+   "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "UTIL",
-   "pid": "2441",
-   "name": "Walker Kessler",
-   "state": "locked",
-   "counted": 30.0,
-   "games_remaining": 0,
-   "inj": null
-  },
-  {
-   "slot": "UTIL",
-   "pid": "1998",
-   "name": "Coby White",
+   "pid": "1698",
+   "name": "Brandon Ingram",
    "state": "open",
-   "counted": 50.5,
-   "games_remaining": 0,
+   "counted": 0.0,
+   "games_remaining": 3,
+   "inj": null
+  },
+  {
+   "slot": "UTIL",
+   "pid": "1736",
+   "name": "Derrick Jones Jr.",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": 3,
    "inj": null
   }
  ],
- "swaps": [],
+ "swaps": [
+  {
+   "slot": "SF",
+   "out": "1074",
+   "out_name": "Paul George",
+   "in": "1822",
+   "in_name": "Jayson Tatum",
+   "gain": 33.7,
+   "in_games_remaining": 3
+  },
+  {
+   "slot": "UTIL",
+   "out": "1961",
+   "out_name": "Duncan Robinson",
+   "in": "2157",
+   "in_name": "Immanuel Quickley",
+   "gain": 8.1,
+   "in_games_remaining": 2
+  }
+ ],
  "injuries": [
+  {
+   "pid": "1074",
+   "name": "Paul George",
+   "status": "Out",
+   "part": "Rest",
+   "starter": true
+  },
   {
    "pid": "1444",
    "name": "Damian Lillard",
-   "status": "Out",
+   "status": "DTD",
    "part": "Calf",
+   "starter": false
+  },
+  {
+   "pid": "1747",
+   "name": "Jamal Murray",
+   "status": "GTD",
+   "part": "Rest",
    "starter": true
   },
   {
    "pid": "1961",
    "name": "Duncan Robinson",
-   "status": "Out",
+   "status": "GTD",
    "part": "Quadriceps",
-   "starter": false
+   "starter": true
   },
   {
    "pid": "1964",
@@ -292,7 +439,7 @@
    "name": "Deni Avdija",
    "status": "DTD",
    "part": "Leg",
-   "starter": true
+   "starter": false
   },
   {
    "pid": "4762",

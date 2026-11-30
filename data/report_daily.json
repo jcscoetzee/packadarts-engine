@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 6,
  "us_date": "2026-11-29",
- "snapshot": "2026-11-29T16:08:41Z",
+ "snapshot": "2026-11-30T02:35:21Z",
  "matchup": {
   "opponent_roster": 6,
   "opponent": "deepb01",
-  "my_points_now": 343.0,
-  "opp_points_now": 264.5,
-  "my_expected_final": 344.9,
-  "opp_expected_final": 313.8,
-  "p_win_now": 0.91
+  "my_points_now": 317.0,
+  "opp_points_now": 287.0,
+  "my_expected_final": 317.0,
+  "opp_expected_final": 315.0,
+  "p_win_now": 1.0
  },
  "starters": [
   {
@@ -22,28 +22,16 @@
    "inj_part": "Calf",
    "state": "open",
    "counted": 37.0,
-   "games_remaining": [
-    {
-     "date": "2026-11-29",
-     "opp": "NOP",
-     "home": true
-    }
-   ],
+   "games_remaining": [],
    "dist_mean": 25.1,
    "dist_sd": 8.0,
-   "continuation_value": 0.8,
+   "continuation_value": null,
    "latest_game": {
     "date": "2026-11-25",
     "opp": "SAS",
     "fp": 37.0
    },
-   "p_improve_if_pass": 0.002,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-11-29",
-   "winprob_lock": 0.922,
-   "winprob_pass": 0.44,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "decision": "FINAL"
   },
   {
    "slot": "SG",
@@ -54,14 +42,8 @@
    "inj_part": null,
    "state": "locked",
    "counted": 36.0,
-   "games_remaining": [
-    {
-     "date": "2026-11-29",
-     "opp": "LAC",
-     "home": true
-    }
-   ],
-   "dist_mean": 17.5,
+   "games_remaining": [],
+   "dist_mean": 16.9,
    "dist_sd": 9.5,
    "locked_fp": 36.0,
    "locked_game": "2026-11-25"
@@ -73,30 +55,13 @@
    "team": "DEN",
    "inj": null,
    "inj_part": null,
-   "state": "open",
+   "state": "locked",
    "counted": 43.5,
-   "games_remaining": [
-    {
-     "date": "2026-11-29",
-     "opp": "TOR",
-     "home": false
-    }
-   ],
-   "dist_mean": 36.4,
+   "games_remaining": [],
+   "dist_mean": 35.7,
    "dist_sd": 13.0,
-   "continuation_value": 33.5,
-   "latest_game": {
-    "date": "2026-11-27",
-    "opp": "UTA",
-    "fp": 43.5
-   },
-   "p_improve_if_pass": 0.261,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-11-29",
-   "winprob_lock": 0.918,
-   "winprob_pass": 0.789,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "locked_fp": 43.5,
+   "locked_game": "2026-11-27"
   },
   {
    "slot": "SF",
@@ -107,15 +72,9 @@
    "inj_part": null,
    "state": "locked",
    "counted": 40.5,
-   "games_remaining": [
-    {
-     "date": "2026-11-29",
-     "opp": "SAS",
-     "home": false
-    }
-   ],
-   "dist_mean": 27.0,
-   "dist_sd": 10.7,
+   "games_remaining": [],
+   "dist_mean": 26.3,
+   "dist_sd": 10.8,
    "locked_fp": 40.5,
    "locked_game": "2026-11-24"
   },
@@ -124,19 +83,13 @@
    "pid": "2181",
    "name": "Deni Avdija",
    "team": "POR",
-   "inj": null,
-   "inj_part": null,
+   "inj": "DTD",
+   "inj_part": "Leg",
    "state": "locked",
    "counted": 53.5,
-   "games_remaining": [
-    {
-     "date": "2026-11-29",
-     "opp": "NOP",
-     "home": true
-    }
-   ],
-   "dist_mean": 34.6,
-   "dist_sd": 9.5,
+   "games_remaining": [],
+   "dist_mean": 33.1,
+   "dist_sd": 10.3,
    "locked_fp": 53.5,
    "locked_game": "2026-11-25"
   },
@@ -148,29 +101,17 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 31.5,
-   "games_remaining": [
-    {
-     "date": "2026-11-29",
-     "opp": "SAS",
-     "home": false
-    }
-   ],
-   "dist_mean": 37.1,
+   "counted": 27.5,
+   "games_remaining": [],
+   "dist_mean": 36.6,
    "dist_sd": 10.7,
-   "continuation_value": 33.9,
+   "continuation_value": null,
    "latest_game": {
-    "date": "2026-11-27",
-    "opp": "ATL",
-    "fp": 31.5
+    "date": "2026-11-29",
+    "opp": "SAS",
+    "fp": 27.5
    },
-   "p_improve_if_pass": 0.599,
-   "ev_verdict": "PASS",
-   "deadline": "2026-11-29",
-   "winprob_lock": 0.947,
-   "winprob_pass": 0.917,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "decision": "FINAL"
   },
   {
    "slot": "C",
@@ -217,32 +158,20 @@
    "pid": "2157",
    "name": "Immanuel Quickley",
    "team": "TOR",
-   "inj": "GTD",
-   "inj_part": "Foot",
+   "inj": null,
+   "inj_part": null,
    "state": "open",
-   "counted": 53.5,
-   "games_remaining": [
-    {
-     "date": "2026-11-29",
-     "opp": "DEN",
-     "home": true
-    }
-   ],
-   "dist_mean": 26.6,
-   "dist_sd": 10.0,
-   "continuation_value": 15.9,
+   "counted": 31.5,
+   "games_remaining": [],
+   "dist_mean": 26.8,
+   "dist_sd": 9.8,
+   "continuation_value": null,
    "latest_game": {
-    "date": "2026-11-27",
-    "opp": "BKN",
-    "fp": 53.5
+    "date": "2026-11-29",
+    "opp": "DEN",
+    "fp": 31.5
    },
-   "p_improve_if_pass": 0.016,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-11-29",
-   "winprob_lock": 0.916,
-   "winprob_pass": 0.445,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "decision": "FINAL"
   }
  ],
  "opponent_starters": [
@@ -262,15 +191,15 @@
    "state": "locked",
    "counted": 46.0,
    "games_remaining": 0,
-   "inj": "DTD"
+   "inj": null
   },
   {
    "slot": "G",
    "pid": "2090",
    "name": "Ty Jerome",
-   "state": "open",
-   "counted": 14.5,
-   "games_remaining": 1,
+   "state": "locked",
+   "counted": 35.0,
+   "games_remaining": 0,
    "inj": null
   },
   {
@@ -279,16 +208,16 @@
    "name": "Miles Bridges",
    "state": "locked",
    "counted": 33.0,
-   "games_remaining": 1,
+   "games_remaining": 0,
    "inj": null
   },
   {
    "slot": "PF",
    "pid": "1380",
    "name": "Giannis Antetokounmpo",
-   "state": "open",
+   "state": "locked",
    "counted": 46.5,
-   "games_remaining": 1,
+   "games_remaining": 0,
    "inj": null
   },
   {
@@ -296,8 +225,8 @@
    "pid": "2131",
    "name": "Saddiq Bey",
    "state": "open",
-   "counted": 12.0,
-   "games_remaining": 1,
+   "counted": 14.0,
+   "games_remaining": 0,
    "inj": null
   },
   {
@@ -307,15 +236,15 @@
    "state": "open",
    "counted": 0.0,
    "games_remaining": 0,
-   "inj": "DTD"
+   "inj": null
   },
   {
    "slot": "UTIL",
    "pid": "2441",
    "name": "Walker Kessler",
-   "state": "open",
+   "state": "locked",
    "counted": 30.0,
-   "games_remaining": 1,
+   "games_remaining": 0,
    "inj": null
   },
   {
@@ -331,20 +260,6 @@
  "swaps": [],
  "injuries": [
   {
-   "pid": "1054",
-   "name": "Kyrie Irving",
-   "status": "Out",
-   "part": "Knee",
-   "starter": false
-  },
-  {
-   "pid": "1350",
-   "name": "Rudy Gobert",
-   "status": "GTD",
-   "part": "Foot",
-   "starter": false
-  },
-  {
    "pid": "1444",
    "name": "Damian Lillard",
    "status": "Out",
@@ -352,16 +267,9 @@
    "starter": true
   },
   {
-   "pid": "1831",
-   "name": "OG Anunoby",
-   "status": "GTD",
-   "part": "Calf",
-   "starter": false
-  },
-  {
    "pid": "1961",
    "name": "Duncan Robinson",
-   "status": "GTD",
+   "status": "Out",
    "part": "Quadriceps",
    "starter": false
   },
@@ -380,18 +288,11 @@
    "starter": false
   },
   {
-   "pid": "2157",
-   "name": "Immanuel Quickley",
-   "status": "GTD",
-   "part": "Foot",
+   "pid": "2181",
+   "name": "Deni Avdija",
+   "status": "DTD",
+   "part": "Leg",
    "starter": true
-  },
-  {
-   "pid": "2256",
-   "name": "Miles McBride",
-   "status": "GTD",
-   "part": "Groin",
-   "starter": false
   },
   {
    "pid": "4762",
@@ -405,13 +306,6 @@
    "name": "Ebuka Okorie",
    "status": "Out",
    "part": "Oblique",
-   "starter": false
-  },
-  {
-   "pid": "4932",
-   "name": "Michael Ajayi",
-   "status": "DTD",
-   "part": "Lower Leg",
    "starter": false
   }
  ]

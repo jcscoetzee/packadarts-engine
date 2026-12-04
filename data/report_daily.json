@@ -1,16 +1,16 @@
 {
  "mode": "daily",
  "week": 7,
- "us_date": "2026-12-03",
- "snapshot": "2026-12-03T15:46:37Z",
+ "us_date": "2026-12-04",
+ "snapshot": "2026-12-04T10:35:03Z",
  "matchup": {
   "opponent_roster": 9,
   "opponent": "mosesalofokhai",
-  "my_points_now": 256.0,
-  "opp_points_now": 267.5,
-  "my_expected_final": 263.8,
-  "opp_expected_final": 322.1,
-  "p_win_now": 0.035
+  "my_points_now": 284.5,
+  "opp_points_now": 305.5,
+  "my_expected_final": 290.2,
+  "opp_expected_final": 305.5,
+  "p_win_now": 0.124
  },
  "starters": [
   {
@@ -40,8 +40,8 @@
    "p_improve_if_pass": 0.207,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-06",
-   "winprob_lock": 0.03,
-   "winprob_pass": 0.019,
+   "winprob_lock": 0.114,
+   "winprob_pass": 0.085,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -53,34 +53,29 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 38.5,
+   "counted": 43.0,
    "games_remaining": [
-    {
-     "date": "2026-12-03",
-     "opp": "UTA",
-     "home": true
-    },
     {
      "date": "2026-12-05",
      "opp": "MEM",
      "home": true
     }
    ],
-   "dist_mean": 33.4,
+   "dist_mean": 33.8,
    "dist_sd": 10.2,
-   "continuation_value": 35.7,
+   "continuation_value": 31.1,
    "latest_game": {
-    "date": "2026-12-01",
-    "opp": "MIN",
-    "fp": 38.5
+    "date": "2026-12-03",
+    "opp": "UTA",
+    "fp": 43.0
    },
-   "p_improve_if_pass": 0.31,
+   "p_improve_if_pass": 0.12,
    "ev_verdict": "LOCK",
-   "deadline": "2026-12-03",
-   "winprob_lock": 0.032,
-   "winprob_pass": 0.03,
+   "deadline": "2026-12-05",
+   "winprob_lock": 0.119,
+   "winprob_pass": 0.054,
    "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   },
   {
    "slot": "G",
@@ -106,13 +101,13 @@
     "opp": "ORL",
     "fp": 26.0
    },
-   "p_improve_if_pass": 0.423,
+   "p_improve_if_pass": 0.411,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-04",
-   "winprob_lock": 0.038,
-   "winprob_pass": 0.036,
-   "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "winprob_lock": 0.112,
+   "winprob_pass": 0.154,
+   "verdict": "PASS",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "SF",
@@ -138,11 +133,11 @@
     "opp": "MIL",
     "fp": 44.0
    },
-   "p_improve_if_pass": 0.048,
+   "p_improve_if_pass": 0.044,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-06",
-   "winprob_lock": 0.033,
-   "winprob_pass": 0.007,
+   "winprob_lock": 0.123,
+   "winprob_pass": 0.013,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -170,13 +165,13 @@
     "opp": "CHA",
     "fp": 23.5
    },
-   "p_improve_if_pass": 0.453,
+   "p_improve_if_pass": 0.455,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-05",
-   "winprob_lock": 0.036,
-   "winprob_pass": 0.041,
-   "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "winprob_lock": 0.133,
+   "winprob_pass": 0.181,
+   "verdict": "PASS",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "F",
@@ -202,11 +197,11 @@
     "opp": "CHA",
     "fp": 28.5
    },
-   "p_improve_if_pass": 0.757,
+   "p_improve_if_pass": 0.765,
    "ev_verdict": "PASS",
    "deadline": "2026-12-05",
-   "winprob_lock": 0.013,
-   "winprob_pass": 0.03,
+   "winprob_lock": 0.0,
+   "winprob_pass": 0.12,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   },
@@ -234,39 +229,45 @@
     "opp": "ORL",
     "fp": 29.5
    },
-   "p_improve_if_pass": 0.197,
+   "p_improve_if_pass": 0.189,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-04",
-   "winprob_lock": 0.025,
-   "winprob_pass": 0.021,
+   "winprob_lock": 0.105,
+   "winprob_pass": 0.07,
    "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   },
   {
    "slot": "UTIL",
-   "pid": "1444",
-   "name": "Damian Lillard",
-   "team": "POR",
-   "inj": "Out",
-   "inj_part": "Calf",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "inj": null,
+   "inj_part": null,
    "state": "open",
-   "counted": 0.0,
+   "counted": 24.0,
    "games_remaining": [
     {
-     "date": "2026-12-03",
-     "opp": "UTA",
-     "home": true
-    },
-    {
      "date": "2026-12-05",
-     "opp": "MEM",
+     "opp": "BOS",
      "home": true
     }
    ],
-   "dist_mean": 25.1,
-   "dist_sd": 8.0,
-   "continuation_value": 3.5,
-   "decision": "WAIT"
+   "dist_mean": 19.8,
+   "dist_sd": 12.6,
+   "continuation_value": 18.2,
+   "latest_game": {
+    "date": "2026-12-02",
+    "opp": "MEM",
+    "fp": 24.0
+   },
+   "p_improve_if_pass": 0.294,
+   "ev_verdict": "LOCK",
+   "deadline": "2026-12-05",
+   "winprob_lock": 0.116,
+   "winprob_pass": 0.126,
+   "verdict": "LOCK",
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "UTIL",
@@ -292,13 +293,13 @@
     "opp": "MIL",
     "fp": 21.0
    },
-   "p_improve_if_pass": 0.274,
+   "p_improve_if_pass": 0.251,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-06",
-   "winprob_lock": 0.036,
-   "winprob_pass": 0.034,
+   "winprob_lock": 0.127,
+   "winprob_pass": 0.101,
    "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   }
  ],
  "opponent_starters": [
@@ -316,8 +317,8 @@
    "pid": "1845",
    "name": "Donovan Mitchell",
    "state": "open",
-   "counted": 24.5,
-   "games_remaining": 2,
+   "counted": 33.0,
+   "games_remaining": 1,
    "inj": null
   },
   {
@@ -325,9 +326,9 @@
    "pid": "1240",
    "name": "James Harden",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 2,
-   "inj": "GTD"
+   "counted": 29.5,
+   "games_remaining": 1,
+   "inj": null
   },
   {
    "slot": "SF",
@@ -360,9 +361,9 @@
    "slot": "C",
    "pid": "1846",
    "name": "Bam Adebayo",
-   "state": "open",
+   "state": "locked",
    "counted": 18.5,
-   "games_remaining": 1,
+   "games_remaining": 0,
    "inj": null
   },
   {
@@ -386,12 +387,12 @@
  ],
  "swaps": [
   {
-   "slot": "UTIL",
-   "out": "1444",
-   "out_name": "Damian Lillard",
-   "in": "1975",
-   "in_name": "Mikal Bridges",
-   "gain": 17.5,
+   "slot": "PF",
+   "out": "1074",
+   "out_name": "Paul George",
+   "in": "1831",
+   "in_name": "OG Anunoby",
+   "gain": 21.8,
    "in_games_remaining": 1
   }
  ],
@@ -406,9 +407,9 @@
   {
    "pid": "1444",
    "name": "Damian Lillard",
-   "status": "Out",
+   "status": "DTD",
    "part": "Calf",
-   "starter": true
+   "starter": false
   },
   {
    "pid": "1964",

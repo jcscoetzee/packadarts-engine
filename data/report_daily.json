@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 7,
  "us_date": "2026-12-04",
- "snapshot": "2026-12-04T10:35:03Z",
+ "snapshot": "2026-12-04T21:26:57Z",
  "matchup": {
   "opponent_roster": 9,
   "opponent": "mosesalofokhai",
-  "my_points_now": 284.5,
+  "my_points_now": 260.5,
   "opp_points_now": 305.5,
-  "my_expected_final": 290.2,
+  "my_expected_final": 284.7,
   "opp_expected_final": 305.5,
-  "p_win_now": 0.124
+  "p_win_now": 0.125
  },
  "starters": [
   {
@@ -40,8 +40,8 @@
    "p_improve_if_pass": 0.207,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-06",
-   "winprob_lock": 0.114,
-   "winprob_pass": 0.085,
+   "winprob_lock": 0.124,
+   "winprob_pass": 0.079,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -72,8 +72,8 @@
    "p_improve_if_pass": 0.12,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-05",
-   "winprob_lock": 0.119,
-   "winprob_pass": 0.054,
+   "winprob_lock": 0.113,
+   "winprob_pass": 0.065,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -104,8 +104,8 @@
    "p_improve_if_pass": 0.411,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-04",
-   "winprob_lock": 0.112,
-   "winprob_pass": 0.154,
+   "winprob_lock": 0.13,
+   "winprob_pass": 0.141,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   },
@@ -136,8 +136,8 @@
    "p_improve_if_pass": 0.044,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-06",
-   "winprob_lock": 0.123,
-   "winprob_pass": 0.013,
+   "winprob_lock": 0.117,
+   "winprob_pass": 0.019,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -168,8 +168,8 @@
    "p_improve_if_pass": 0.455,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-05",
-   "winprob_lock": 0.133,
-   "winprob_pass": 0.181,
+   "winprob_lock": 0.141,
+   "winprob_pass": 0.172,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   },
@@ -201,7 +201,7 @@
    "ev_verdict": "PASS",
    "deadline": "2026-12-05",
    "winprob_lock": 0.0,
-   "winprob_pass": 0.12,
+   "winprob_pass": 0.133,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   },
@@ -232,42 +232,31 @@
    "p_improve_if_pass": 0.189,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-04",
-   "winprob_lock": 0.105,
-   "winprob_pass": 0.07,
+   "winprob_lock": 0.119,
+   "winprob_pass": 0.082,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
   {
    "slot": "UTIL",
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
-   "inj": null,
-   "inj_part": null,
+   "pid": "1444",
+   "name": "Damian Lillard",
+   "team": "POR",
+   "inj": "DTD",
+   "inj_part": "Calf",
    "state": "open",
-   "counted": 24.0,
+   "counted": 0.0,
    "games_remaining": [
     {
      "date": "2026-12-05",
-     "opp": "BOS",
+     "opp": "MEM",
      "home": true
     }
    ],
-   "dist_mean": 19.8,
-   "dist_sd": 12.6,
-   "continuation_value": 18.2,
-   "latest_game": {
-    "date": "2026-12-02",
-    "opp": "MEM",
-    "fp": 24.0
-   },
-   "p_improve_if_pass": 0.294,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-12-05",
-   "winprob_lock": 0.116,
-   "winprob_pass": 0.126,
-   "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "dist_mean": 25.1,
+   "dist_sd": 8.0,
+   "continuation_value": 18.8,
+   "decision": "WAIT"
   },
   {
    "slot": "UTIL",
@@ -293,11 +282,11 @@
     "opp": "MIL",
     "fp": 21.0
    },
-   "p_improve_if_pass": 0.251,
+   "p_improve_if_pass": 0.282,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-06",
-   "winprob_lock": 0.127,
-   "winprob_pass": 0.101,
+   "winprob_lock": 0.12,
+   "winprob_pass": 0.11,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   }
@@ -394,6 +383,15 @@
    "in_name": "OG Anunoby",
    "gain": 21.8,
    "in_games_remaining": 1
+  },
+  {
+   "slot": "UTIL",
+   "out": "1444",
+   "out_name": "Damian Lillard",
+   "in": "1975",
+   "in_name": "Mikal Bridges",
+   "gain": 2.2,
+   "in_games_remaining": 1
   }
  ],
  "injuries": [
@@ -409,7 +407,7 @@
    "name": "Damian Lillard",
    "status": "DTD",
    "part": "Calf",
-   "starter": false
+   "starter": true
   },
   {
    "pid": "1964",

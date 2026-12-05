@@ -2,8 +2,8 @@
  "mode": "weekly",
  "planning_week": 7,
  "current_week": 7,
- "us_date": "2026-12-04",
- "snapshot": "2026-12-04T21:26:57Z",
+ "us_date": "2026-12-05",
+ "snapshot": "2026-12-05T08:54:39Z",
  "week_dates": [
   "2026-11-30",
   "2026-12-06"
@@ -11,19 +11,33 @@
  "lineup": [
   {
    "slot": "PG",
-   "pid": "1054",
-   "name": "Kyrie Irving",
-   "team": "DAL",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
    "fpos": [
     "PG",
     "SG"
    ],
    "inj": null,
-   "week_value": 22.8,
+   "week_value": 18.2,
    "games": 1
   },
   {
    "slot": "SG",
+   "pid": "1975",
+   "name": "Mikal Bridges",
+   "team": "NYK",
+   "fpos": [
+    "PF",
+    "SF",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 16.8,
+   "games": 1
+  },
+  {
+   "slot": "G",
    "pid": "1074",
    "name": "Paul George",
    "team": "BOS",
@@ -37,7 +51,33 @@
    "games": 1
   },
   {
-   "slot": "G",
+   "slot": "SF",
+   "pid": "1822",
+   "name": "Jayson Tatum",
+   "team": "BOS",
+   "fpos": [
+    "PF",
+    "SF"
+   ],
+   "inj": null,
+   "week_value": 33.5,
+   "games": 1
+  },
+  {
+   "slot": "PF",
+   "pid": "1831",
+   "name": "OG Anunoby",
+   "team": "NYK",
+   "fpos": [
+    "PF",
+    "SF"
+   ],
+   "inj": null,
+   "week_value": 21.5,
+   "games": 1
+  },
+  {
+   "slot": "F",
    "pid": "2181",
    "name": "Deni Avdija",
    "team": "POR",
@@ -51,68 +91,15 @@
    "games": 1
   },
   {
-   "slot": "SF",
-   "pid": "2029",
-   "name": "P.J. Washington",
-   "team": "DAL",
-   "fpos": [
-    "C",
-    "PF",
-    "SF"
-   ],
-   "inj": null,
-   "week_value": 20.1,
-   "games": 1
-  },
-  {
-   "slot": "PF",
-   "pid": "1822",
-   "name": "Jayson Tatum",
-   "team": "BOS",
-   "fpos": [
-    "PF",
-    "SF"
-   ],
-   "inj": null,
-   "week_value": 33.5,
-   "games": 1
-  },
-  {
-   "slot": "F",
-   "pid": "1831",
-   "name": "OG Anunoby",
-   "team": "NYK",
-   "fpos": [
-    "PF",
-    "SF"
-   ],
-   "inj": null,
-   "week_value": 21.5,
-   "games": 1
-  },
-  {
    "slot": "C",
-   "pid": "1934",
-   "name": "Isaiah Hartenstein",
-   "team": "OKC",
+   "pid": "1350",
+   "name": "Rudy Gobert",
+   "team": "MIN",
    "fpos": [
     "C"
    ],
-   "inj": null,
-   "week_value": 21.8,
-   "games": 1
-  },
-  {
-   "slot": "UTIL",
-   "pid": "1444",
-   "name": "Damian Lillard",
-   "team": "POR",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
    "inj": "DTD",
-   "week_value": 18.8,
+   "week_value": 17.8,
    "games": 1
   },
   {
@@ -126,10 +113,36 @@
    "inj": null,
    "week_value": 33.2,
    "games": 1
+  },
+  {
+   "slot": "UTIL",
+   "pid": "1934",
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
+   "fpos": [
+    "C"
+   ],
+   "inj": null,
+   "week_value": 21.8,
+   "games": 1
   }
  ],
- "lineup_total_value": 225.0,
+ "lineup_total_value": 216.1,
  "bench": [
+  {
+   "pid": "1054",
+   "name": "Kyrie Irving",
+   "team": "DAL",
+   "fpos": [
+    "PG",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 0.0,
+   "games": 0,
+   "age": 34,
+   "years_exp": 15
+  },
   {
    "pid": "1697",
    "name": "Ivica Zubac",
@@ -156,6 +169,21 @@
    "games": 0,
    "age": 28,
    "years_exp": 8
+  },
+  {
+   "pid": "2029",
+   "name": "P.J. Washington",
+   "team": "DAL",
+   "fpos": [
+    "C",
+    "PF",
+    "SF"
+   ],
+   "inj": null,
+   "week_value": 0.0,
+   "games": 0,
+   "age": 28,
+   "years_exp": 7
   },
   {
    "pid": "2157",
@@ -186,6 +214,20 @@
    "years_exp": 0
   },
   {
+   "pid": "1444",
+   "name": "Damian Lillard",
+   "team": "POR",
+   "fpos": [
+    "PG",
+    "SG"
+   ],
+   "inj": "Out",
+   "week_value": 0.8,
+   "games": 1,
+   "age": 36,
+   "years_exp": 14
+  },
+  {
    "pid": "4867",
    "name": "Ebuka Okorie",
    "team": "DET",
@@ -193,8 +235,8 @@
     "PG",
     "SG"
    ],
-   "inj": "Out",
-   "week_value": 0.1,
+   "inj": "GTD",
+   "week_value": 1.5,
    "games": 1,
    "age": 19,
    "years_exp": 0
@@ -226,48 +268,6 @@
    "games": 1,
    "age": 32,
    "years_exp": 8
-  },
-  {
-   "pid": "1975",
-   "name": "Mikal Bridges",
-   "team": "NYK",
-   "fpos": [
-    "PF",
-    "SF",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 16.8,
-   "games": 1,
-   "age": 30,
-   "years_exp": 8
-  },
-  {
-   "pid": "1350",
-   "name": "Rudy Gobert",
-   "team": "MIN",
-   "fpos": [
-    "C"
-   ],
-   "inj": "DTD",
-   "week_value": 17.8,
-   "games": 1,
-   "age": 34,
-   "years_exp": 13
-  },
-  {
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 18.2,
-   "games": 1,
-   "age": 25,
-   "years_exp": 2
   }
  ],
  "adds": [
@@ -504,10 +504,10 @@
    "pid": "4867",
    "name": "Ebuka Okorie",
    "ros_week_value": 4.5,
-   "week_value": 0.1,
+   "week_value": 1.5,
    "age": 19,
    "years_exp": 0,
-   "inj": "Out"
+   "inj": "GTD"
   },
   {
    "pid": "2256",
@@ -516,15 +516,6 @@
    "week_value": 9.3,
    "age": 26,
    "years_exp": 5,
-   "inj": null
-  },
-  {
-   "pid": "1975",
-   "name": "Mikal Bridges",
-   "ros_week_value": 22.8,
-   "week_value": 16.8,
-   "age": 30,
-   "years_exp": 8,
    "inj": null
   },
   {
@@ -544,6 +535,15 @@
    "age": 32,
    "years_exp": 8,
    "inj": null
+  },
+  {
+   "pid": "1697",
+   "name": "Ivica Zubac",
+   "ros_week_value": 27.0,
+   "week_value": 0.0,
+   "age": 29,
+   "years_exp": 10,
+   "inj": null
   }
  ],
  "budget_left": 373,
@@ -557,8 +557,8 @@
    "ppts": 1917,
    "division": 1,
    "lock_efficiency": 0.848,
-   "top9_ros_value": 344.0,
-   "depth_10_14": 110.1,
+   "top9_ros_value": 345.0,
+   "depth_10_14": 110.7,
    "avg_age": 28.3,
    "waiver_budget_used": 0
   },
@@ -599,8 +599,8 @@
    "ppts": 2166,
    "division": 1,
    "lock_efficiency": 0.958,
-   "top9_ros_value": 329.4,
-   "depth_10_14": 141.5,
+   "top9_ros_value": 328.8,
+   "depth_10_14": 141.6,
    "avg_age": 28.2,
    "waiver_budget_used": 27
   },
@@ -613,8 +613,8 @@
    "ppts": 2071,
    "division": 1,
    "lock_efficiency": 0.9,
-   "top9_ros_value": 325.2,
-   "depth_10_14": 130.7,
+   "top9_ros_value": 326.2,
+   "depth_10_14": 131.1,
    "avg_age": 27.2,
    "waiver_budget_used": 0
   },
@@ -641,8 +641,8 @@
    "ppts": 1772,
    "division": 1,
    "lock_efficiency": 0.898,
-   "top9_ros_value": 317.1,
-   "depth_10_14": 131.9,
+   "top9_ros_value": 317.3,
+   "depth_10_14": 131.6,
    "avg_age": 27.5,
    "waiver_budget_used": 11
   },
@@ -655,8 +655,8 @@
    "ppts": 2014,
    "division": 2,
    "lock_efficiency": 0.948,
-   "top9_ros_value": 314.7,
-   "depth_10_14": 145.9,
+   "top9_ros_value": 314.3,
+   "depth_10_14": 145.8,
    "avg_age": 22.6,
    "waiver_budget_used": 0
   },
@@ -669,8 +669,8 @@
    "ppts": 1731,
    "division": 2,
    "lock_efficiency": 0.912,
-   "top9_ros_value": 307.2,
-   "depth_10_14": 139.1,
+   "top9_ros_value": 306.8,
+   "depth_10_14": 139.0,
    "avg_age": 25.1,
    "waiver_budget_used": 0
   },
@@ -684,7 +684,7 @@
    "division": 2,
    "lock_efficiency": 0.933,
    "top9_ros_value": 296.6,
-   "depth_10_14": 119.0,
+   "depth_10_14": 118.7,
    "avg_age": 25.5,
    "waiver_budget_used": 127
   },
@@ -697,7 +697,7 @@
    "ppts": 1616,
    "division": 1,
    "lock_efficiency": 0.821,
-   "top9_ros_value": 280.6,
+   "top9_ros_value": 280.9,
    "depth_10_14": 115.6,
    "avg_age": 23.2,
    "waiver_budget_used": 60
@@ -711,8 +711,8 @@
    "ppts": 1688,
    "division": 2,
    "lock_efficiency": 0.873,
-   "top9_ros_value": 279.3,
-   "depth_10_14": 124.1,
+   "top9_ros_value": 279.8,
+   "depth_10_14": 126.4,
    "avg_age": 24.0,
    "waiver_budget_used": 215
   }
@@ -776,6 +776,18 @@
    "ros_week_value": 25.6,
    "lock_in_premium": 1.358,
    "age": 27,
+   "inj": null
+  },
+  {
+   "pid": "1997",
+   "name": "Daniel Gafford",
+   "owner": "Drink Booz Drive Carrs",
+   "roster_id": 11,
+   "mean": 20.7,
+   "sd": 11.2,
+   "ros_week_value": 27.7,
+   "lock_in_premium": 1.34,
+   "age": 28,
    "inj": null
   },
   {
@@ -885,18 +897,6 @@
    "lock_in_premium": 1.313,
    "age": 26,
    "inj": null
-  },
-  {
-   "pid": "2718",
-   "name": "Zach Edey",
-   "owner": "krishanreddy07",
-   "roster_id": 1,
-   "mean": 18.8,
-   "sd": 9.1,
-   "ros_week_value": 24.7,
-   "lock_in_premium": 1.312,
-   "age": 24,
-   "inj": null
   }
  ],
  "my_trade_chips": [
@@ -930,10 +930,10 @@
   {
    "pid": "1054",
    "name": "Kyrie Irving",
-   "mean": 27.1,
-   "sd": 9.1,
-   "ros_week_value": 32.6,
-   "lock_in_premium": 1.204,
+   "mean": 26.7,
+   "sd": 8.9,
+   "ros_week_value": 32.0,
+   "lock_in_premium": 1.197,
    "age": 34
   },
   {

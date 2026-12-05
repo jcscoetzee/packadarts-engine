@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 7,
  "us_date": "2026-12-05",
- "snapshot": "2026-12-05T08:54:39Z",
+ "snapshot": "2026-12-05T21:14:22Z",
  "matchup": {
   "opponent_roster": 9,
   "opponent": "mosesalofokhai",
-  "my_points_now": 253.0,
-  "opp_points_now": 328.5,
-  "my_expected_final": 259.5,
-  "opp_expected_final": 328.5,
-  "p_win_now": 0.0
+  "my_points_now": 256.5,
+  "opp_points_now": 305.5,
+  "my_expected_final": 263.0,
+  "opp_expected_final": 305.5,
+  "p_win_now": 0.003
  },
  "starters": [
   {
@@ -40,8 +40,8 @@
    "p_improve_if_pass": 0.207,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-06",
-   "winprob_lock": 0.0,
-   "winprob_pass": 0.0,
+   "winprob_lock": 0.002,
+   "winprob_pass": 0.005,
    "verdict": "LOCK",
    "verdict_basis": "expected value (win probability indifferent)"
   },
@@ -72,8 +72,8 @@
    "p_improve_if_pass": 0.12,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-05",
-   "winprob_lock": 0.0,
-   "winprob_pass": 0.0,
+   "winprob_lock": 0.005,
+   "winprob_pass": 0.002,
    "verdict": "LOCK",
    "verdict_basis": "expected value (win probability indifferent)"
   },
@@ -84,18 +84,13 @@
    "team": "DAL",
    "inj": null,
    "inj_part": null,
-   "state": "open",
-   "counted": 22.5,
+   "state": "locked",
+   "counted": 26.0,
    "games_remaining": [],
    "dist_mean": 26.7,
    "dist_sd": 8.9,
-   "continuation_value": null,
-   "latest_game": {
-    "date": "2026-12-04",
-    "opp": "SAS",
-    "fp": 22.5
-   },
-   "decision": "FINAL"
+   "locked_fp": 26.0,
+   "locked_game": "2026-12-02"
   },
   {
    "slot": "SF",
@@ -124,8 +119,8 @@
    "p_improve_if_pass": 0.049,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-06",
-   "winprob_lock": 0.0,
-   "winprob_pass": 0.0,
+   "winprob_lock": 0.002,
+   "winprob_pass": 0.001,
    "verdict": "LOCK",
    "verdict_basis": "expected value (win probability indifferent)"
   },
@@ -156,8 +151,8 @@
    "p_improve_if_pass": 0.5,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-05",
-   "winprob_lock": 0.0,
-   "winprob_pass": 0.001,
+   "winprob_lock": 0.004,
+   "winprob_pass": 0.012,
    "verdict": "LOCK",
    "verdict_basis": "expected value (win probability indifferent)"
   },
@@ -189,7 +184,7 @@
    "ev_verdict": "PASS",
    "deadline": "2026-12-05",
    "winprob_lock": 0.0,
-   "winprob_pass": 0.0,
+   "winprob_pass": 0.004,
    "verdict": "PASS",
    "verdict_basis": "expected value (win probability indifferent)"
   },
@@ -261,8 +256,8 @@
    "p_improve_if_pass": 0.292,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-06",
-   "winprob_lock": 0.0,
-   "winprob_pass": 0.0,
+   "winprob_lock": 0.001,
+   "winprob_pass": 0.004,
    "verdict": "LOCK",
    "verdict_basis": "expected value (win probability indifferent)"
   }
@@ -308,8 +303,8 @@
    "slot": "PF",
    "pid": "1988",
    "name": "Michael Porter Jr.",
-   "state": "locked",
-   "counted": 34.5,
+   "state": "open",
+   "counted": 39.0,
    "games_remaining": 0,
    "inj": null
   },
@@ -317,8 +312,8 @@
    "slot": "F",
    "pid": "2135",
    "name": "Jaden McDaniels",
-   "state": "locked",
-   "counted": 27.5,
+   "state": "open",
+   "counted": 27.0,
    "games_remaining": 1,
    "inj": null
   },
@@ -326,8 +321,8 @@
    "slot": "C",
    "pid": "1846",
    "name": "Bam Adebayo",
-   "state": "open",
-   "counted": 45.5,
+   "state": "locked",
+   "counted": 18.5,
    "games_remaining": 0,
    "inj": null
   },
@@ -391,24 +386,10 @@
    "starter": false
   },
   {
-   "pid": "2157",
-   "name": "Immanuel Quickley",
-   "status": "DTD",
-   "part": "Foot",
-   "starter": false
-  },
-  {
    "pid": "4762",
    "name": "Thomas Sorber",
    "status": "Out",
    "part": "Knee",
-   "starter": false
-  },
-  {
-   "pid": "4867",
-   "name": "Ebuka Okorie",
-   "status": "GTD",
-   "part": "Oblique",
    "starter": false
   }
  ]

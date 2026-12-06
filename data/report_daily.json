@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 7,
  "us_date": "2026-12-06",
- "snapshot": "2026-12-06T08:40:57Z",
+ "snapshot": "2026-12-06T21:10:43Z",
  "matchup": {
   "opponent_roster": 9,
   "opponent": "mosesalofokhai",
-  "my_points_now": 253.5,
-  "opp_points_now": 290.0,
-  "my_expected_final": 288.2,
-  "opp_expected_final": 328.0,
-  "p_win_now": 0.009
+  "my_points_now": 295.5,
+  "opp_points_now": 270.5,
+  "my_expected_final": 303.8,
+  "opp_expected_final": 270.5,
+  "p_win_now": 1.0
  },
  "starters": [
   {
@@ -40,10 +40,10 @@
    "p_improve_if_pass": 0.207,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-06",
-   "winprob_lock": 0.004,
-   "winprob_pass": 0.006,
+   "winprob_lock": 1.0,
+   "winprob_pass": 0.853,
    "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   },
   {
    "slot": "SG",
@@ -53,12 +53,12 @@
    "inj": null,
    "inj_part": null,
    "state": "locked",
-   "counted": 43.0,
+   "counted": 38.5,
    "games_remaining": [],
    "dist_mean": 33.9,
    "dist_sd": 10.0,
-   "locked_fp": 43.0,
-   "locked_game": "2026-12-03"
+   "locked_fp": 38.5,
+   "locked_game": "2026-12-01"
   },
   {
    "slot": "G",
@@ -67,13 +67,18 @@
    "team": "DET",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 24.0,
+   "state": "open",
+   "counted": 32.0,
    "games_remaining": [],
    "dist_mean": 20.3,
    "dist_sd": 12.6,
-   "locked_fp": 24.0,
-   "locked_game": "2026-12-02"
+   "continuation_value": null,
+   "latest_game": {
+    "date": "2026-12-05",
+    "opp": "BOS",
+    "fp": 32.0
+   },
+   "decision": "FINAL"
   },
   {
    "slot": "SF",
@@ -102,8 +107,8 @@
    "p_improve_if_pass": 0.037,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-06",
-   "winprob_lock": 0.011,
-   "winprob_pass": 0.001,
+   "winprob_lock": 1.0,
+   "winprob_pass": 0.553,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -134,13 +139,18 @@
    "team": "BOS",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 38.0,
+   "state": "open",
+   "counted": 39.0,
    "games_remaining": [],
    "dist_mean": 36.6,
    "dist_sd": 10.2,
-   "locked_fp": 38.0,
-   "locked_game": "2026-11-30"
+   "continuation_value": null,
+   "latest_game": {
+    "date": "2026-12-05",
+    "opp": "DET",
+    "fp": 39.0
+   },
+   "decision": "FINAL"
   },
   {
    "slot": "C",
@@ -169,8 +179,8 @@
    "p_improve_if_pass": 0.812,
    "ev_verdict": "PASS",
    "deadline": "2026-12-06",
-   "winprob_lock": 0.0,
-   "winprob_pass": 0.007,
+   "winprob_lock": 1.0,
+   "winprob_pass": 1.0,
    "verdict": "PASS",
    "verdict_basis": "expected value (win probability indifferent)"
   },
@@ -182,7 +192,7 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 0.0,
+   "counted": 27.5,
    "games_remaining": [
     {
      "date": "2026-12-06",
@@ -201,10 +211,10 @@
    "p_improve_if_pass": 0.332,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-06",
-   "winprob_lock": 0.008,
-   "winprob_pass": 0.005,
+   "winprob_lock": 1.0,
+   "winprob_pass": 0.96,
    "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   },
   {
    "slot": "UTIL",
@@ -213,8 +223,8 @@
    "team": "NYK",
    "inj": null,
    "inj_part": null,
-   "state": "open",
-   "counted": 21.0,
+   "state": "locked",
+   "counted": 31.0,
    "games_remaining": [
     {
      "date": "2026-12-06",
@@ -224,19 +234,8 @@
    ],
    "dist_mean": 18.2,
    "dist_sd": 7.8,
-   "continuation_value": 16.8,
-   "latest_game": {
-    "date": "2026-12-02",
-    "opp": "MIL",
-    "fp": 21.0
-   },
-   "p_improve_if_pass": 0.263,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-12-06",
-   "winprob_lock": 0.004,
-   "winprob_pass": 0.003,
-   "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "locked_fp": 31.0,
+   "locked_game": "2026-12-01"
   }
  ],
  "opponent_starters": [
@@ -272,8 +271,8 @@
    "pid": "1433",
    "name": "Kevin Durant",
    "state": "open",
-   "counted": 36.0,
-   "games_remaining": 1,
+   "counted": 5.5,
+   "games_remaining": 0,
    "inj": null
   },
   {
@@ -292,14 +291,14 @@
    "state": "open",
    "counted": 27.0,
    "games_remaining": 1,
-   "inj": null
+   "inj": "GTD"
   },
   {
    "slot": "C",
    "pid": "1846",
    "name": "Bam Adebayo",
-   "state": "open",
-   "counted": 45.5,
+   "state": "locked",
+   "counted": 18.5,
    "games_remaining": 0,
    "inj": null
   },
@@ -308,7 +307,7 @@
    "pid": "1698",
    "name": "Brandon Ingram",
    "state": "open",
-   "counted": 0.0,
+   "counted": 38.0,
    "games_remaining": 1,
    "inj": null
   },
@@ -327,7 +326,7 @@
   {
    "pid": "1444",
    "name": "Damian Lillard",
-   "status": "Out",
+   "status": "DTD",
    "part": "Calf",
    "starter": false
   },

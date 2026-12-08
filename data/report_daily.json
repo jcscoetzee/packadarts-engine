@@ -1,16 +1,16 @@
 {
  "mode": "daily",
  "week": 8,
- "us_date": "2026-12-07",
- "snapshot": "2026-12-08T02:53:27Z",
+ "us_date": "2026-12-08",
+ "snapshot": "2026-12-08T19:26:14Z",
  "matchup": {
   "opponent_roster": 4,
   "opponent": "MrGreedyWinner",
   "my_points_now": 0.0,
-  "opp_points_now": 103.0,
-  "my_expected_final": 261.8,
-  "opp_expected_final": 190.4,
-  "p_win_now": 0.95
+  "opp_points_now": 58.0,
+  "my_expected_final": 261.9,
+  "opp_expected_final": 209.0,
+  "p_win_now": 0.892
  },
  "starters": [
   {
@@ -254,41 +254,41 @@
    "pid": "2764",
    "name": "Jamal Shead",
    "state": "open",
-   "counted": 11.0,
+   "counted": 13.0,
    "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "SG",
-   "pid": "4871",
-   "name": "Mikel Brown Jr.",
+   "pid": "2449",
+   "name": "Dyson Daniels",
    "state": "open",
-   "counted": 19.5,
+   "counted": 0.0,
    "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "G",
-   "pid": "2145",
-   "name": "Tre Jones",
+   "pid": "2753",
+   "name": "Jaylen Wells",
    "state": "open",
-   "counted": 22.0,
+   "counted": 0.0,
    "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "SF",
-   "pid": "2568",
-   "name": "Brandon Miller",
+   "pid": "2494",
+   "name": "Julian Champagnie",
    "state": "open",
-   "counted": 6.5,
+   "counted": 0.0,
    "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "PF",
-   "pid": "1809",
-   "name": "John Collins",
+   "pid": "2065",
+   "name": "Keldon Johnson",
    "state": "open",
    "counted": 0.0,
    "games_remaining": 2,
@@ -308,7 +308,16 @@
    "pid": "2275",
    "name": "Day'Ron Sharpe",
    "state": "open",
-   "counted": 19.0,
+   "counted": 20.0,
+   "games_remaining": 2,
+   "inj": null
+  },
+  {
+   "slot": "UTIL",
+   "pid": "1809",
+   "name": "John Collins",
+   "state": "open",
+   "counted": 0.0,
    "games_remaining": 2,
    "inj": null
   },
@@ -324,39 +333,12 @@
  ],
  "swaps": [
   {
-   "slot": "G",
-   "out": "2776",
-   "out_name": "Daniss Jenkins",
-   "in": "2157",
-   "in_name": "Immanuel Quickley",
-   "gain": 3.5,
-   "in_games_remaining": 2
-  },
-  {
-   "slot": "SF",
-   "out": "1831",
-   "out_name": "OG Anunoby",
-   "in": "2181",
-   "in_name": "Deni Avdija",
-   "gain": 10.9,
-   "in_games_remaining": 2
-  },
-  {
-   "slot": "UTIL",
-   "out": "1350",
-   "out_name": "Rudy Gobert",
-   "in": "1822",
-   "in_name": "Jayson Tatum",
-   "gain": 13.1,
-   "in_games_remaining": 2
-  },
-  {
    "slot": "UTIL",
    "out": "1975",
    "out_name": "Mikal Bridges",
-   "in": "1350",
-   "in_name": "Rudy Gobert",
-   "gain": 5.3,
+   "in": "2157",
+   "in_name": "Immanuel Quickley",
+   "gain": 7.5,
    "in_games_remaining": 2
   }
  ],

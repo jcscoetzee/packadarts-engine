@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 8,
  "us_date": "2026-12-07",
- "snapshot": "2026-12-07T09:39:32Z",
+ "snapshot": "2026-12-08T02:53:27Z",
  "matchup": {
   "opponent_roster": 4,
   "opponent": "MrGreedyWinner",
   "my_points_now": 0.0,
-  "opp_points_now": 0.0,
-  "my_expected_final": 266.6,
-  "opp_expected_final": 249.1,
-  "p_win_now": 0.609
+  "opp_points_now": 103.0,
+  "my_expected_final": 261.8,
+  "opp_expected_final": 190.4,
+  "p_win_now": 0.95
  },
  "starters": [
   {
@@ -18,8 +18,8 @@
    "pid": "1747",
    "name": "Jamal Murray",
    "team": "DEN",
-   "inj": null,
-   "inj_part": null,
+   "inj": "DTD",
+   "inj_part": "Ankle",
    "state": "open",
    "counted": 0.0,
    "games_remaining": [
@@ -36,7 +36,7 @@
    ],
    "dist_mean": 35.4,
    "dist_sd": 12.8,
-   "continuation_value": 38.8,
+   "continuation_value": 36.0,
    "decision": "WAIT"
   },
   {
@@ -254,8 +254,8 @@
    "pid": "2764",
    "name": "Jamal Shead",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 3,
+   "counted": 11.0,
+   "games_remaining": 2,
    "inj": null
   },
   {
@@ -263,8 +263,8 @@
    "pid": "4871",
    "name": "Mikel Brown Jr.",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 3,
+   "counted": 19.5,
+   "games_remaining": 2,
    "inj": null
   },
   {
@@ -272,8 +272,8 @@
    "pid": "2145",
    "name": "Tre Jones",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 3,
+   "counted": 22.0,
+   "games_remaining": 2,
    "inj": null
   },
   {
@@ -281,8 +281,8 @@
    "pid": "2568",
    "name": "Brandon Miller",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 3,
+   "counted": 6.5,
+   "games_remaining": 2,
    "inj": null
   },
   {
@@ -299,26 +299,17 @@
    "pid": "1716",
    "name": "Pascal Siakam",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 3,
+   "counted": 25.0,
+   "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "C",
-   "pid": "1380",
-   "name": "Giannis Antetokounmpo",
-   "state": "open",
-   "counted": 0.0,
-   "games_remaining": 3,
-   "inj": "GTD"
-  },
-  {
-   "slot": "UTIL",
    "pid": "2275",
    "name": "Day'Ron Sharpe",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 3,
+   "counted": 19.0,
+   "games_remaining": 2,
    "inj": null
   },
   {
@@ -336,19 +327,37 @@
    "slot": "G",
    "out": "2776",
    "out_name": "Daniss Jenkins",
-   "in": "1747",
-   "in_name": "Jamal Murray",
-   "gain": 14.6,
+   "in": "2157",
+   "in_name": "Immanuel Quickley",
+   "gain": 3.5,
+   "in_games_remaining": 2
+  },
+  {
+   "slot": "SF",
+   "out": "1831",
+   "out_name": "OG Anunoby",
+   "in": "2181",
+   "in_name": "Deni Avdija",
+   "gain": 10.9,
+   "in_games_remaining": 2
+  },
+  {
+   "slot": "UTIL",
+   "out": "1350",
+   "out_name": "Rudy Gobert",
+   "in": "1822",
+   "in_name": "Jayson Tatum",
+   "gain": 13.1,
    "in_games_remaining": 2
   },
   {
    "slot": "UTIL",
    "out": "1975",
    "out_name": "Mikal Bridges",
-   "in": "1697",
-   "in_name": "Ivica Zubac",
-   "gain": 4.4,
-   "in_games_remaining": 3
+   "in": "1350",
+   "in_name": "Rudy Gobert",
+   "gain": 5.3,
+   "in_games_remaining": 2
   }
  ],
  "injuries": [
@@ -358,6 +367,13 @@
    "status": "DTD",
    "part": "Calf",
    "starter": false
+  },
+  {
+   "pid": "1747",
+   "name": "Jamal Murray",
+   "status": "DTD",
+   "part": "Ankle",
+   "starter": true
   },
   {
    "pid": "1831",

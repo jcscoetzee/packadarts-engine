@@ -3,7 +3,7 @@
  "planning_week": 8,
  "current_week": 8,
  "us_date": "2026-12-09",
- "snapshot": "2026-12-09T05:26:02Z",
+ "snapshot": "2026-12-09T22:15:16Z",
  "week_dates": [
   "2026-12-07",
   "2026-12-13"
@@ -11,19 +11,33 @@
  "lineup": [
   {
    "slot": "PG",
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
+   "pid": "2157",
+   "name": "Immanuel Quickley",
+   "team": "TOR",
    "fpos": [
     "PG",
     "SG"
    ],
    "inj": null,
-   "week_value": 24.2,
+   "week_value": 27.9,
    "games": 2
   },
   {
    "slot": "SG",
+   "pid": "1074",
+   "name": "Paul George",
+   "team": "BOS",
+   "fpos": [
+    "PF",
+    "SF",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 27.5,
+   "games": 2
+  },
+  {
+   "slot": "G",
    "pid": "1444",
    "name": "Damian Lillard",
    "team": "POR",
@@ -36,18 +50,6 @@
    "games": 2
   },
   {
-   "slot": "G",
-   "pid": "1747",
-   "name": "Jamal Murray",
-   "team": "DEN",
-   "fpos": [
-    "PG"
-   ],
-   "inj": "DTD",
-   "week_value": 36.0,
-   "games": 2
-  },
-  {
    "slot": "SF",
    "pid": "1822",
    "name": "Jayson Tatum",
@@ -57,8 +59,8 @@
     "SF"
    ],
    "inj": null,
-   "week_value": 34.2,
-   "games": 1
+   "week_value": 39.4,
+   "games": 2
   },
   {
    "slot": "PF",
@@ -75,16 +77,15 @@
   },
   {
    "slot": "F",
-   "pid": "2181",
-   "name": "Deni Avdija",
-   "team": "POR",
+   "pid": "1934",
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
    "fpos": [
-    "PF",
-    "SF",
-    "SG"
+    "C",
+    "PF"
    ],
    "inj": null,
-   "week_value": 36.1,
+   "week_value": 26.0,
    "games": 2
   },
   {
@@ -101,31 +102,32 @@
   },
   {
    "slot": "UTIL",
-   "pid": "1934",
-   "name": "Isaiah Hartenstein",
-   "team": "OKC",
+   "pid": "1747",
+   "name": "Jamal Murray",
+   "team": "DEN",
    "fpos": [
-    "C"
+    "PG"
    ],
-   "inj": null,
-   "week_value": 26.0,
+   "inj": "DTD",
+   "week_value": 36.0,
    "games": 2
   },
   {
    "slot": "UTIL",
-   "pid": "2157",
-   "name": "Immanuel Quickley",
-   "team": "TOR",
+   "pid": "2181",
+   "name": "Deni Avdija",
+   "team": "POR",
    "fpos": [
-    "PG",
+    "PF",
+    "SF",
     "SG"
    ],
    "inj": null,
-   "week_value": 27.9,
+   "week_value": 36.1,
    "games": 2
   }
  ],
- "lineup_total_value": 260.2,
+ "lineup_total_value": 268.8,
  "bench": [
   {
    "pid": "4762",
@@ -228,21 +230,6 @@
    "years_exp": 8
   },
   {
-   "pid": "1074",
-   "name": "Paul George",
-   "team": "BOS",
-   "fpos": [
-    "PF",
-    "SF",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 22.2,
-   "games": 1,
-   "age": 36,
-   "years_exp": 16
-  },
-  {
    "pid": "1054",
    "name": "Kyrie Irving",
    "team": "DAL",
@@ -268,6 +255,20 @@
    "games": 2,
    "age": 29,
    "years_exp": 10
+  },
+  {
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "fpos": [
+    "PG",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 24.2,
+   "games": 2,
+   "age": 25,
+   "years_exp": 2
   }
  ],
  "adds": [

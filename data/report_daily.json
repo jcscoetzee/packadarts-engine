@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 8,
  "us_date": "2026-12-09",
- "snapshot": "2026-12-09T05:26:02Z",
+ "snapshot": "2026-12-09T22:15:16Z",
  "matchup": {
   "opponent_roster": 4,
   "opponent": "MrGreedyWinner",
   "my_points_now": 63.5,
-  "opp_points_now": 107.5,
-  "my_expected_final": 266.8,
-  "opp_expected_final": 189.9,
-  "p_win_now": 0.964
+  "opp_points_now": 82.5,
+  "my_expected_final": 265.5,
+  "opp_expected_final": 234.5,
+  "p_win_now": 0.763
  },
  "starters": [
   {
@@ -97,6 +97,11 @@
    "counted": 48.0,
    "games_remaining": [
     {
+     "date": "2026-12-11",
+     "opp": "SAS",
+     "home": true
+    },
+    {
      "date": "2026-12-13",
      "opp": "BKN",
      "home": false
@@ -104,17 +109,17 @@
    ],
    "dist_mean": 37.1,
    "dist_sd": 10.3,
-   "continuation_value": 34.2,
+   "continuation_value": 39.4,
    "latest_game": {
     "date": "2026-12-08",
     "opp": "ATL",
     "fp": 48.0
    },
-   "p_improve_if_pass": 0.15,
+   "p_improve_if_pass": 0.208,
    "ev_verdict": "LOCK",
-   "deadline": "2026-12-13",
-   "winprob_lock": 0.955,
-   "winprob_pass": 0.911,
+   "deadline": "2026-12-11",
+   "winprob_lock": 0.749,
+   "winprob_pass": 0.705,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -246,11 +251,11 @@
     "opp": "CHA",
     "fp": 15.5
    },
-   "p_improve_if_pass": 0.862,
+   "p_improve_if_pass": 0.87,
    "ev_verdict": "PASS",
    "deadline": "2026-12-10",
-   "winprob_lock": 0.94,
-   "winprob_pass": 0.951,
+   "winprob_lock": 0.667,
+   "winprob_pass": 0.757,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   }
@@ -258,47 +263,47 @@
  "opponent_starters": [
   {
    "slot": "PG",
-   "pid": "2764",
-   "name": "Jamal Shead",
+   "pid": "1717",
+   "name": "Fred VanVleet",
    "state": "open",
-   "counted": 13.0,
+   "counted": 0.0,
    "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "SG",
-   "pid": "2449",
-   "name": "Dyson Daniels",
+   "pid": "2040",
+   "name": "Ja Morant",
    "state": "open",
-   "counted": 24.0,
-   "games_remaining": 1,
+   "counted": 0.0,
+   "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "G",
-   "pid": "2753",
-   "name": "Jaylen Wells",
+   "pid": "4871",
+   "name": "Mikel Brown Jr.",
    "state": "open",
-   "counted": 5.5,
-   "games_remaining": 1,
+   "counted": 18.0,
+   "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "SF",
-   "pid": "2494",
-   "name": "Julian Champagnie",
+   "pid": "2568",
+   "name": "Brandon Miller",
    "state": "open",
-   "counted": 12.0,
-   "games_remaining": 1,
+   "counted": 19.5,
+   "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "PF",
-   "pid": "2065",
-   "name": "Keldon Johnson",
+   "pid": "1380",
+   "name": "Giannis Antetokounmpo",
    "state": "open",
-   "counted": 8.0,
-   "games_remaining": 1,
+   "counted": 0.0,
+   "games_remaining": 2,
    "inj": "DTD"
   },
   {
@@ -321,8 +326,8 @@
   },
   {
    "slot": "UTIL",
-   "pid": "1809",
-   "name": "John Collins",
+   "pid": "1792",
+   "name": "Dillon Brooks",
    "state": "open",
    "counted": 0.0,
    "games_remaining": 2,
@@ -343,19 +348,28 @@
    "slot": "G",
    "out": "1054",
    "out_name": "Kyrie Irving",
-   "in": "1747",
-   "in_name": "Jamal Murray",
-   "gain": 13.4,
+   "in": "1444",
+   "in_name": "Damian Lillard",
+   "gain": 2.2,
    "in_games_remaining": 2
   },
   {
    "slot": "PF",
    "out": "2029",
    "out_name": "P.J. Washington",
-   "in": "1822",
-   "in_name": "Jayson Tatum",
-   "gain": 27.6,
-   "in_games_remaining": 1
+   "in": "1831",
+   "in_name": "OG Anunoby",
+   "gain": 4.8,
+   "in_games_remaining": 2
+  },
+  {
+   "slot": "F",
+   "out": "1831",
+   "out_name": "OG Anunoby",
+   "in": "1074",
+   "in_name": "Paul George",
+   "gain": 2.3,
+   "in_games_remaining": 2
   }
  ],
  "injuries": [

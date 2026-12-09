@@ -2,8 +2,8 @@
  "mode": "weekly",
  "planning_week": 8,
  "current_week": 8,
- "us_date": "2026-12-08",
- "snapshot": "2026-12-08T19:26:14Z",
+ "us_date": "2026-12-09",
+ "snapshot": "2026-12-09T05:26:02Z",
  "week_dates": [
   "2026-12-07",
   "2026-12-13"
@@ -11,6 +11,19 @@
  "lineup": [
   {
    "slot": "PG",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "fpos": [
+    "PG",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 24.2,
+   "games": 2
+  },
+  {
+   "slot": "SG",
    "pid": "1444",
    "name": "Damian Lillard",
    "team": "POR",
@@ -20,19 +33,6 @@
    ],
    "inj": "DTD",
    "week_value": 24.8,
-   "games": 2
-  },
-  {
-   "slot": "SG",
-   "pid": "2157",
-   "name": "Immanuel Quickley",
-   "team": "TOR",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 27.9,
    "games": 2
   },
   {
@@ -49,20 +49,6 @@
   },
   {
    "slot": "SF",
-   "pid": "1074",
-   "name": "Paul George",
-   "team": "BOS",
-   "fpos": [
-    "PF",
-    "SF",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 27.8,
-   "games": 2
-  },
-  {
-   "slot": "PF",
    "pid": "1822",
    "name": "Jayson Tatum",
    "team": "BOS",
@@ -71,11 +57,11 @@
     "SF"
    ],
    "inj": null,
-   "week_value": 38.9,
-   "games": 2
+   "week_value": 34.2,
+   "games": 1
   },
   {
-   "slot": "F",
+   "slot": "PF",
    "pid": "1831",
    "name": "OG Anunoby",
    "team": "NYK",
@@ -85,6 +71,20 @@
    ],
    "inj": "DTD",
    "week_value": 25.2,
+   "games": 2
+  },
+  {
+   "slot": "F",
+   "pid": "2181",
+   "name": "Deni Avdija",
+   "team": "POR",
+   "fpos": [
+    "PF",
+    "SF",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 36.1,
    "games": 2
   },
   {
@@ -113,20 +113,19 @@
   },
   {
    "slot": "UTIL",
-   "pid": "2181",
-   "name": "Deni Avdija",
-   "team": "POR",
+   "pid": "2157",
+   "name": "Immanuel Quickley",
+   "team": "TOR",
    "fpos": [
-    "PF",
-    "SF",
+    "PG",
     "SG"
    ],
    "inj": null,
-   "week_value": 36.1,
+   "week_value": 27.9,
    "games": 2
   }
  ],
- "lineup_total_value": 268.5,
+ "lineup_total_value": 260.2,
  "bench": [
   {
    "pid": "4762",
@@ -229,6 +228,21 @@
    "years_exp": 8
   },
   {
+   "pid": "1074",
+   "name": "Paul George",
+   "team": "BOS",
+   "fpos": [
+    "PF",
+    "SF",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 22.2,
+   "games": 1,
+   "age": 36,
+   "years_exp": 16
+  },
+  {
    "pid": "1054",
    "name": "Kyrie Irving",
    "team": "DAL",
@@ -254,20 +268,6 @@
    "games": 2,
    "age": 29,
    "years_exp": 10
-  },
-  {
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 24.2,
-   "games": 2,
-   "age": 25,
-   "years_exp": 2
   }
  ],
  "adds": [
@@ -557,7 +557,7 @@
    "division": 1,
    "lock_efficiency": 0.864,
    "top9_ros_value": 346.7,
-   "depth_10_14": 111.0,
+   "depth_10_14": 110.9,
    "avg_age": 28.3,
    "waiver_budget_used": 0
   },
@@ -585,7 +585,7 @@
    "division": 2,
    "lock_efficiency": 0.891,
    "top9_ros_value": 331.4,
-   "depth_10_14": 126.2,
+   "depth_10_14": 126.6,
    "avg_age": 30.5,
    "waiver_budget_used": 0
   },
@@ -598,7 +598,7 @@
    "ppts": 2474,
    "division": 1,
    "lock_efficiency": 0.958,
-   "top9_ros_value": 327.7,
+   "top9_ros_value": 328.1,
    "depth_10_14": 142.5,
    "avg_age": 28.2,
    "waiver_budget_used": 27
@@ -612,7 +612,7 @@
    "ppts": 2387,
    "division": 1,
    "lock_efficiency": 0.901,
-   "top9_ros_value": 326.8,
+   "top9_ros_value": 326.3,
    "depth_10_14": 130.0,
    "avg_age": 27.5,
    "waiver_budget_used": 5
@@ -627,7 +627,7 @@
    "division": 1,
    "lock_efficiency": 0.904,
    "top9_ros_value": 318.7,
-   "depth_10_14": 134.3,
+   "depth_10_14": 134.9,
    "avg_age": 27.5,
    "waiver_budget_used": 11
   },
@@ -654,7 +654,7 @@
    "ppts": 2332,
    "division": 2,
    "lock_efficiency": 0.947,
-   "top9_ros_value": 314.3,
+   "top9_ros_value": 315.0,
    "depth_10_14": 144.9,
    "avg_age": 22.6,
    "waiver_budget_used": 0
@@ -668,7 +668,7 @@
    "ppts": 2035,
    "division": 2,
    "lock_efficiency": 0.915,
-   "top9_ros_value": 306.5,
+   "top9_ros_value": 306.1,
    "depth_10_14": 138.8,
    "avg_age": 25.1,
    "waiver_budget_used": 0
@@ -682,24 +682,10 @@
    "ppts": 2118,
    "division": 2,
    "lock_efficiency": 0.94,
-   "top9_ros_value": 296.1,
-   "depth_10_14": 119.0,
+   "top9_ros_value": 296.0,
+   "depth_10_14": 118.9,
    "avg_age": 25.5,
    "waiver_budget_used": 127
-  },
-  {
-   "roster_id": 1,
-   "owner": "krishanreddy07",
-   "wins": 1,
-   "losses": 6,
-   "fpts": 1619,
-   "ppts": 1932,
-   "division": 1,
-   "lock_efficiency": 0.838,
-   "top9_ros_value": 281.8,
-   "depth_10_14": 116.5,
-   "avg_age": 23.3,
-   "waiver_budget_used": 70
   },
   {
    "roster_id": 11,
@@ -714,6 +700,20 @@
    "depth_10_14": 132.1,
    "avg_age": 24.1,
    "waiver_budget_used": 220
+  },
+  {
+   "roster_id": 1,
+   "owner": "krishanreddy07",
+   "wins": 1,
+   "losses": 6,
+   "fpts": 1619,
+   "ppts": 1932,
+   "division": 1,
+   "lock_efficiency": 0.838,
+   "top9_ros_value": 280.8,
+   "depth_10_14": 116.1,
+   "avg_age": 23.3,
+   "waiver_budget_used": 70
   }
  ],
  "trade_targets": [
@@ -911,10 +911,10 @@
   {
    "pid": "1822",
    "name": "Jayson Tatum",
-   "mean": 36.6,
-   "sd": 10.2,
-   "ros_week_value": 42.8,
-   "lock_in_premium": 1.167,
+   "mean": 37.1,
+   "sd": 10.3,
+   "ros_week_value": 43.4,
+   "lock_in_premium": 1.168,
    "age": 28
   },
   {

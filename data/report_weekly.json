@@ -2,8 +2,8 @@
  "mode": "weekly",
  "planning_week": 8,
  "current_week": 8,
- "us_date": "2026-12-09",
- "snapshot": "2026-12-09T22:15:16Z",
+ "us_date": "2026-12-10",
+ "snapshot": "2026-12-10T15:13:31Z",
  "week_dates": [
   "2026-12-07",
   "2026-12-13"
@@ -11,15 +11,14 @@
  "lineup": [
   {
    "slot": "PG",
-   "pid": "2157",
-   "name": "Immanuel Quickley",
-   "team": "TOR",
+   "pid": "1747",
+   "name": "Jamal Murray",
+   "team": "DEN",
    "fpos": [
-    "PG",
-    "SG"
+    "PG"
    ],
    "inj": null,
-   "week_value": 27.9,
+   "week_value": 38.8,
    "games": 2
   },
   {
@@ -38,15 +37,15 @@
   },
   {
    "slot": "G",
-   "pid": "1444",
-   "name": "Damian Lillard",
-   "team": "POR",
+   "pid": "2157",
+   "name": "Immanuel Quickley",
+   "team": "TOR",
    "fpos": [
     "PG",
     "SG"
    ],
-   "inj": "DTD",
-   "week_value": 24.8,
+   "inj": null,
+   "week_value": 27.9,
    "games": 2
   },
   {
@@ -64,19 +63,6 @@
   },
   {
    "slot": "PF",
-   "pid": "1831",
-   "name": "OG Anunoby",
-   "team": "NYK",
-   "fpos": [
-    "PF",
-    "SF"
-   ],
-   "inj": "DTD",
-   "week_value": 25.2,
-   "games": 2
-  },
-  {
-   "slot": "F",
    "pid": "1934",
    "name": "Isaiah Hartenstein",
    "team": "OKC",
@@ -86,6 +72,20 @@
    ],
    "inj": null,
    "week_value": 26.0,
+   "games": 2
+  },
+  {
+   "slot": "F",
+   "pid": "2181",
+   "name": "Deni Avdija",
+   "team": "POR",
+   "fpos": [
+    "PF",
+    "SF",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 36.1,
    "games": 2
   },
   {
@@ -102,32 +102,32 @@
   },
   {
    "slot": "UTIL",
-   "pid": "1747",
-   "name": "Jamal Murray",
-   "team": "DEN",
+   "pid": "1831",
+   "name": "OG Anunoby",
+   "team": "NYK",
    "fpos": [
-    "PG"
+    "PF",
+    "SF"
    ],
-   "inj": "DTD",
-   "week_value": 36.0,
+   "inj": "GTD",
+   "week_value": 23.4,
    "games": 2
   },
   {
    "slot": "UTIL",
-   "pid": "2181",
-   "name": "Deni Avdija",
-   "team": "POR",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
    "fpos": [
-    "PF",
-    "SF",
+    "PG",
     "SG"
    ],
    "inj": null,
-   "week_value": 36.1,
+   "week_value": 24.2,
    "games": 2
   }
  ],
- "lineup_total_value": 268.8,
+ "lineup_total_value": 269.2,
  "bench": [
   {
    "pid": "4762",
@@ -158,6 +158,20 @@
    "years_exp": 0
   },
   {
+   "pid": "1444",
+   "name": "Damian Lillard",
+   "team": "POR",
+   "fpos": [
+    "PG",
+    "SG"
+   ],
+   "inj": "Out",
+   "week_value": 3.4,
+   "games": 2,
+   "age": 36,
+   "years_exp": 14
+  },
+  {
    "pid": "2256",
    "name": "Miles McBride",
    "team": "NYK",
@@ -170,6 +184,21 @@
    "games": 2,
    "age": 26,
    "years_exp": 5
+  },
+  {
+   "pid": "2029",
+   "name": "P.J. Washington",
+   "team": "DAL",
+   "fpos": [
+    "C",
+    "PF",
+    "SF"
+   ],
+   "inj": "GTD",
+   "week_value": 13.3,
+   "games": 1,
+   "age": 28,
+   "years_exp": 7
   },
   {
    "pid": "1961",
@@ -198,21 +227,6 @@
    "games": 2,
    "age": 28,
    "years_exp": 8
-  },
-  {
-   "pid": "2029",
-   "name": "P.J. Washington",
-   "team": "DAL",
-   "fpos": [
-    "C",
-    "PF",
-    "SF"
-   ],
-   "inj": null,
-   "week_value": 20.4,
-   "games": 1,
-   "age": 28,
-   "years_exp": 7
   },
   {
    "pid": "1975",
@@ -255,20 +269,6 @@
    "games": 2,
    "age": 29,
    "years_exp": 10
-  },
-  {
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 24.2,
-   "games": 2,
-   "age": 25,
-   "years_exp": 2
   }
  ],
  "adds": [
@@ -836,7 +836,7 @@
    "ros_week_value": 35.5,
    "lock_in_premium": 1.335,
    "age": 24,
-   "inj": "DTD"
+   "inj": "GTD"
   },
   {
    "pid": "2613",

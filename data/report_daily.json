@@ -1,48 +1,48 @@
 {
  "mode": "daily",
  "week": 8,
- "us_date": "2026-12-11",
- "snapshot": "2026-12-11T10:51:30Z",
+ "us_date": "2026-12-12",
+ "snapshot": "2026-12-12T06:27:54Z",
  "matchup": {
   "opponent_roster": 4,
   "opponent": "MrGreedyWinner",
-  "my_points_now": 214.0,
-  "opp_points_now": 213.5,
-  "my_expected_final": 257.5,
-  "opp_expected_final": 239.1,
-  "p_win_now": 0.707
+  "my_points_now": 223.0,
+  "opp_points_now": 221.5,
+  "my_expected_final": 267.0,
+  "opp_expected_final": 243.0,
+  "p_win_now": 0.758
  },
  "starters": [
   {
    "slot": "PG",
-   "pid": "1747",
-   "name": "Jamal Murray",
-   "team": "DEN",
+   "pid": "2157",
+   "name": "Immanuel Quickley",
+   "team": "TOR",
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 29.0,
+   "counted": 34.0,
    "games_remaining": [
     {
-     "date": "2026-12-12",
-     "opp": "UTA",
+     "date": "2026-12-13",
+     "opp": "OKC",
      "home": false
     }
    ],
-   "dist_mean": 35.2,
-   "dist_sd": 12.6,
-   "continuation_value": 32.4,
+   "dist_mean": 26.6,
+   "dist_sd": 9.6,
+   "continuation_value": 23.6,
    "latest_game": {
     "date": "2026-12-10",
-    "opp": "GSW",
-    "fp": 29.0
+    "opp": "MIL",
+    "fp": 34.0
    },
-   "p_improve_if_pass": 0.605,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-12",
-   "winprob_lock": 0.685,
-   "winprob_pass": 0.708,
-   "verdict": "PASS",
+   "p_improve_if_pass": 0.159,
+   "ev_verdict": "LOCK",
+   "deadline": "2026-12-13",
+   "winprob_lock": 0.74,
+   "winprob_pass": 0.615,
+   "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
   {
@@ -69,33 +69,45 @@
     "opp": "DAL",
     "fp": 29.0
    },
-   "p_improve_if_pass": 0.69,
+   "p_improve_if_pass": 0.688,
    "ev_verdict": "PASS",
    "deadline": "2026-12-12",
-   "winprob_lock": 0.697,
-   "winprob_pass": 0.711,
-   "verdict": "PASS",
+   "winprob_lock": 0.727,
+   "winprob_pass": 0.717,
+   "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
   {
    "slot": "G",
-   "pid": "1054",
-   "name": "Kyrie Irving",
-   "team": "DAL",
+   "pid": "1747",
+   "name": "Jamal Murray",
+   "team": "DEN",
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 25.0,
-   "games_remaining": [],
-   "dist_mean": 26.6,
-   "dist_sd": 8.5,
-   "continuation_value": null,
+   "counted": 29.0,
+   "games_remaining": [
+    {
+     "date": "2026-12-12",
+     "opp": "UTA",
+     "home": false
+    }
+   ],
+   "dist_mean": 35.2,
+   "dist_sd": 12.6,
+   "continuation_value": 32.4,
    "latest_game": {
     "date": "2026-12-10",
-    "opp": "POR",
-    "fp": 25.0
+    "opp": "GSW",
+    "fp": 29.0
    },
-   "decision": "FINAL"
+   "p_improve_if_pass": 0.634,
+   "ev_verdict": "PASS",
+   "deadline": "2026-12-12",
+   "winprob_lock": 0.726,
+   "winprob_pass": 0.739,
+   "verdict": "PASS",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "SF",
@@ -104,14 +116,9 @@
    "team": "BOS",
    "inj": null,
    "inj_part": null,
-   "state": "open",
+   "state": "locked",
    "counted": 48.0,
    "games_remaining": [
-    {
-     "date": "2026-12-11",
-     "opp": "SAS",
-     "home": true
-    },
     {
      "date": "2026-12-13",
      "opp": "BKN",
@@ -119,40 +126,41 @@
     }
    ],
    "dist_mean": 37.1,
-   "dist_sd": 10.3,
-   "continuation_value": 39.4,
-   "latest_game": {
-    "date": "2026-12-08",
-    "opp": "ATL",
-    "fp": 48.0
-   },
-   "p_improve_if_pass": 0.234,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-12-11",
-   "winprob_lock": 0.683,
-   "winprob_pass": 0.618,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "dist_sd": 10.2,
+   "locked_fp": 48.0,
+   "locked_game": "2026-12-08"
   },
   {
    "slot": "PF",
-   "pid": "2029",
-   "name": "P.J. Washington",
-   "team": "DAL",
+   "pid": "1074",
+   "name": "Paul George",
+   "team": "BOS",
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 22.5,
-   "games_remaining": [],
-   "dist_mean": 22.2,
-   "dist_sd": 8.9,
-   "continuation_value": null,
+   "counted": 31.5,
+   "games_remaining": [
+    {
+     "date": "2026-12-13",
+     "opp": "BKN",
+     "home": false
+    }
+   ],
+   "dist_mean": 26.2,
+   "dist_sd": 10.3,
+   "continuation_value": 22.6,
    "latest_game": {
-    "date": "2026-12-10",
-    "opp": "POR",
-    "fp": 22.5
+    "date": "2026-12-11",
+    "opp": "SAS",
+    "fp": 31.5
    },
-   "decision": "FINAL"
+   "p_improve_if_pass": 0.299,
+   "ev_verdict": "LOCK",
+   "deadline": "2026-12-13",
+   "winprob_lock": 0.727,
+   "winprob_pass": 0.649,
+   "verdict": "LOCK",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "F",
@@ -199,11 +207,11 @@
     "opp": "PHX",
     "fp": 26.5
    },
-   "p_improve_if_pass": 0.312,
+   "p_improve_if_pass": 0.309,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-13",
-   "winprob_lock": 0.689,
-   "winprob_pass": 0.652,
+   "winprob_lock": 0.739,
+   "winprob_pass": 0.687,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -230,35 +238,23 @@
   },
   {
    "slot": "UTIL",
-   "pid": "2157",
-   "name": "Immanuel Quickley",
-   "team": "TOR",
+   "pid": "1054",
+   "name": "Kyrie Irving",
+   "team": "DAL",
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 34.0,
-   "games_remaining": [
-    {
-     "date": "2026-12-13",
-     "opp": "OKC",
-     "home": false
-    }
-   ],
+   "counted": 25.0,
+   "games_remaining": [],
    "dist_mean": 26.6,
-   "dist_sd": 9.6,
-   "continuation_value": 23.6,
+   "dist_sd": 8.5,
+   "continuation_value": null,
    "latest_game": {
     "date": "2026-12-10",
-    "opp": "MIL",
-    "fp": 34.0
+    "opp": "POR",
+    "fp": 25.0
    },
-   "p_improve_if_pass": 0.156,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-12-13",
-   "winprob_lock": 0.712,
-   "winprob_pass": 0.601,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "decision": "FINAL"
   }
  ],
  "opponent_starters": [
@@ -276,8 +272,8 @@
    "pid": "2494",
    "name": "Julian Champagnie",
    "state": "open",
-   "counted": 12.0,
-   "games_remaining": 2,
+   "counted": 13.0,
+   "games_remaining": 1,
    "inj": null
   },
   {
@@ -300,10 +296,10 @@
   },
   {
    "slot": "PF",
-   "pid": "4922",
-   "name": "Trevon Brazile",
+   "pid": "1380",
+   "name": "Giannis Antetokounmpo",
    "state": "open",
-   "counted": 14.0,
+   "counted": 35.5,
    "games_remaining": 1,
    "inj": null
   },
@@ -318,10 +314,10 @@
   },
   {
    "slot": "C",
-   "pid": "1380",
-   "name": "Giannis Antetokounmpo",
+   "pid": "2275",
+   "name": "Day'Ron Sharpe",
    "state": "open",
-   "counted": 35.5,
+   "counted": 21.0,
    "games_remaining": 1,
    "inj": null
   },
@@ -346,21 +342,12 @@
  ],
  "swaps": [
   {
-   "slot": "F",
-   "out": "1831",
-   "out_name": "OG Anunoby",
-   "in": "1934",
-   "in_name": "Isaiah Hartenstein",
-   "gain": 7.5,
-   "in_games_remaining": 1
-  },
-  {
    "slot": "UTIL",
    "out": "1444",
    "out_name": "Damian Lillard",
-   "in": "2157",
-   "in_name": "Immanuel Quickley",
-   "gain": 15.2,
+   "in": "1350",
+   "in_name": "Rudy Gobert",
+   "gain": 3.1,
    "in_games_remaining": 1
   }
  ],
@@ -398,6 +385,13 @@
    "name": "Anthony Edwards",
    "status": "Out",
    "part": "Knee",
+   "starter": false
+  },
+  {
+   "pid": "2256",
+   "name": "Miles McBride",
+   "status": "Out",
+   "part": "Groin",
    "starter": false
   },
   {

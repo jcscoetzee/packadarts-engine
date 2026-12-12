@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 8,
  "us_date": "2026-12-12",
- "snapshot": "2026-12-12T06:27:54Z",
+ "snapshot": "2026-12-12T22:59:51Z",
  "matchup": {
   "opponent_roster": 4,
   "opponent": "MrGreedyWinner",
   "my_points_now": 223.0,
-  "opp_points_now": 221.5,
-  "my_expected_final": 267.0,
-  "opp_expected_final": 243.0,
-  "p_win_now": 0.758
+  "opp_points_now": 218.5,
+  "my_expected_final": 258.5,
+  "opp_expected_final": 235.8,
+  "p_win_now": 0.711
  },
  "starters": [
   {
@@ -40,8 +40,8 @@
    "p_improve_if_pass": 0.159,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-13",
-   "winprob_lock": 0.74,
-   "winprob_pass": 0.615,
+   "winprob_lock": 0.701,
+   "winprob_pass": 0.619,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -72,10 +72,10 @@
    "p_improve_if_pass": 0.688,
    "ev_verdict": "PASS",
    "deadline": "2026-12-12",
-   "winprob_lock": 0.727,
-   "winprob_pass": 0.717,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "winprob_lock": 0.68,
+   "winprob_pass": 0.686,
+   "verdict": "PASS",
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "G",
@@ -104,10 +104,10 @@
    "p_improve_if_pass": 0.634,
    "ev_verdict": "PASS",
    "deadline": "2026-12-12",
-   "winprob_lock": 0.726,
-   "winprob_pass": 0.739,
+   "winprob_lock": 0.693,
+   "winprob_pass": 0.695,
    "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "SF",
@@ -135,8 +135,8 @@
    "pid": "1074",
    "name": "Paul George",
    "team": "BOS",
-   "inj": null,
-   "inj_part": null,
+   "inj": "DTD",
+   "inj_part": "Rest",
    "state": "open",
    "counted": 31.5,
    "games_remaining": [
@@ -148,17 +148,17 @@
    ],
    "dist_mean": 26.2,
    "dist_sd": 10.3,
-   "continuation_value": 22.6,
+   "continuation_value": 19.7,
    "latest_game": {
     "date": "2026-12-11",
     "opp": "SAS",
     "fp": 31.5
    },
-   "p_improve_if_pass": 0.299,
+   "p_improve_if_pass": 0.244,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-13",
-   "winprob_lock": 0.727,
-   "winprob_pass": 0.649,
+   "winprob_lock": 0.703,
+   "winprob_pass": 0.609,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -167,7 +167,7 @@
    "pid": "1831",
    "name": "OG Anunoby",
    "team": "NYK",
-   "inj": "DTD",
+   "inj": "GTD",
    "inj_part": "Hamstring",
    "state": "open",
    "counted": 0.0,
@@ -180,7 +180,7 @@
    ],
    "dist_mean": 25.4,
    "dist_sd": 9.9,
-   "continuation_value": 19.0,
+   "continuation_value": 15.2,
    "decision": "WAIT"
   },
   {
@@ -207,11 +207,11 @@
     "opp": "PHX",
     "fp": 26.5
    },
-   "p_improve_if_pass": 0.309,
+   "p_improve_if_pass": 0.298,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-13",
-   "winprob_lock": 0.739,
-   "winprob_pass": 0.687,
+   "winprob_lock": 0.71,
+   "winprob_pass": 0.652,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -220,7 +220,7 @@
    "pid": "1444",
    "name": "Damian Lillard",
    "team": "POR",
-   "inj": "DTD",
+   "inj": "GTD",
    "inj_part": "Calf",
    "state": "open",
    "counted": 0.0,
@@ -233,7 +233,7 @@
    ],
    "dist_mean": 25.1,
    "dist_sd": 8.0,
-   "continuation_value": 18.8,
+   "continuation_value": 15.0,
    "decision": "WAIT"
   },
   {
@@ -241,8 +241,8 @@
    "pid": "1054",
    "name": "Kyrie Irving",
    "team": "DAL",
-   "inj": null,
-   "inj_part": null,
+   "inj": "DTD",
+   "inj_part": "Thumb",
    "state": "open",
    "counted": 25.0,
    "games_remaining": [],
@@ -269,10 +269,10 @@
   },
   {
    "slot": "SG",
-   "pid": "2494",
-   "name": "Julian Champagnie",
+   "pid": "2040",
+   "name": "Ja Morant",
    "state": "open",
-   "counted": 13.0,
+   "counted": 10.0,
    "games_remaining": 1,
    "inj": null
   },
@@ -342,27 +342,50 @@
  ],
  "swaps": [
   {
+   "slot": "F",
+   "out": "1831",
+   "out_name": "OG Anunoby",
+   "in": "1934",
+   "in_name": "Isaiah Hartenstein",
+   "gain": 11.3,
+   "in_games_remaining": 1
+  },
+  {
    "slot": "UTIL",
    "out": "1444",
    "out_name": "Damian Lillard",
-   "in": "1350",
-   "in_name": "Rudy Gobert",
-   "gain": 3.1,
+   "in": "2776",
+   "in_name": "Daniss Jenkins",
+   "gain": 3.8,
    "in_games_remaining": 1
   }
  ],
  "injuries": [
   {
+   "pid": "1054",
+   "name": "Kyrie Irving",
+   "status": "DTD",
+   "part": "Thumb",
+   "starter": true
+  },
+  {
+   "pid": "1074",
+   "name": "Paul George",
+   "status": "DTD",
+   "part": "Rest",
+   "starter": true
+  },
+  {
    "pid": "1444",
    "name": "Damian Lillard",
-   "status": "DTD",
+   "status": "GTD",
    "part": "Calf",
    "starter": true
   },
   {
    "pid": "1831",
    "name": "OG Anunoby",
-   "status": "DTD",
+   "status": "GTD",
    "part": "Hamstring",
    "starter": true
   },
@@ -376,7 +399,7 @@
   {
    "pid": "1972",
    "name": "De'Anthony Melton",
-   "status": "DTD",
+   "status": "GTD",
    "part": "Back",
    "starter": false
   },

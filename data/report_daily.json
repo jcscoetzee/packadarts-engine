@@ -1,16 +1,16 @@
 {
  "mode": "daily",
  "week": 9,
- "us_date": "2026-12-15",
- "snapshot": "2026-12-15T10:42:25Z",
+ "us_date": "2026-12-16",
+ "snapshot": "2026-12-16T06:26:12Z",
  "matchup": {
   "opponent_roster": 11,
   "opponent": "Drink Booz Drive Carrs",
-  "my_points_now": 105.5,
-  "opp_points_now": 223.0,
-  "my_expected_final": 285.6,
-  "opp_expected_final": 300.1,
-  "p_win_now": 0.325
+  "my_points_now": 148.5,
+  "opp_points_now": 240.0,
+  "my_expected_final": 256.6,
+  "opp_expected_final": 289.3,
+  "p_win_now": 0.14
  },
  "starters": [
   {
@@ -18,16 +18,11 @@
    "pid": "1444",
    "name": "Damian Lillard",
    "team": "POR",
-   "inj": "GTD",
+   "inj": "Out",
    "inj_part": "Calf",
    "state": "open",
    "counted": 0.0,
    "games_remaining": [
-    {
-     "date": "2026-12-15",
-     "opp": "DEN",
-     "home": true
-    },
     {
      "date": "2026-12-17",
      "opp": "IND",
@@ -41,7 +36,7 @@
    ],
    "dist_mean": 25.1,
    "dist_sd": 8.0,
-   "continuation_value": 26.1,
+   "continuation_value": 3.2,
    "decision": "WAIT"
   },
   {
@@ -52,13 +47,8 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 0.0,
+   "counted": 25.5,
    "games_remaining": [
-    {
-     "date": "2026-12-15",
-     "opp": "DEN",
-     "home": true
-    },
     {
      "date": "2026-12-17",
      "opp": "IND",
@@ -70,10 +60,21 @@
      "home": false
     }
    ],
-   "dist_mean": 34.3,
-   "dist_sd": 10.1,
-   "continuation_value": 39.0,
-   "decision": "WAIT"
+   "dist_mean": 34.0,
+   "dist_sd": 10.0,
+   "continuation_value": 36.1,
+   "latest_game": {
+    "date": "2026-12-15",
+    "opp": "DEN",
+    "fp": 26.5
+   },
+   "p_improve_if_pass": 0.914,
+   "ev_verdict": "PASS",
+   "deadline": "2026-12-17",
+   "winprob_lock": 0.079,
+   "winprob_pass": 0.152,
+   "verdict": "PASS",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "G",
@@ -83,13 +84,8 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 0.0,
+   "counted": 17.5,
    "games_remaining": [
-    {
-     "date": "2026-12-15",
-     "opp": "POR",
-     "home": false
-    },
     {
      "date": "2026-12-17",
      "opp": "ATL",
@@ -101,18 +97,29 @@
      "home": true
     }
    ],
-   "dist_mean": 35.5,
-   "dist_sd": 12.5,
-   "continuation_value": 42.1,
-   "decision": "WAIT"
+   "dist_mean": 34.6,
+   "dist_sd": 12.6,
+   "continuation_value": 38.0,
+   "latest_game": {
+    "date": "2026-12-15",
+    "opp": "POR",
+    "fp": 17.5
+   },
+   "p_improve_if_pass": 0.941,
+   "ev_verdict": "PASS",
+   "deadline": "2026-12-17",
+   "winprob_lock": 0.034,
+   "winprob_pass": 0.141,
+   "verdict": "PASS",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "SF",
    "pid": "1822",
    "name": "Jayson Tatum",
    "team": "BOS",
-   "inj": "DTD",
-   "inj_part": "Rest",
+   "inj": null,
+   "inj_part": null,
    "state": "open",
    "counted": 0.0,
    "games_remaining": [
@@ -134,7 +141,7 @@
    ],
    "dist_mean": 37.5,
    "dist_sd": 10.2,
-   "continuation_value": 41.0,
+   "continuation_value": 42.4,
    "decision": "WAIT"
   },
   {
@@ -166,13 +173,13 @@
     "opp": "HOU",
     "fp": 26.0
    },
-   "p_improve_if_pass": 0.47,
+   "p_improve_if_pass": 0.507,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-16",
-   "winprob_lock": 0.328,
-   "winprob_pass": 0.302,
+   "winprob_lock": 0.148,
+   "winprob_pass": 0.149,
    "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "F",
@@ -208,11 +215,11 @@
     "opp": "MIL",
     "fp": 23.0
    },
-   "p_improve_if_pass": 0.753,
+   "p_improve_if_pass": 0.755,
    "ev_verdict": "PASS",
    "deadline": "2026-12-16",
-   "winprob_lock": 0.292,
-   "winprob_pass": 0.326,
+   "winprob_lock": 0.124,
+   "winprob_pass": 0.158,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   },
@@ -245,12 +252,12 @@
     "opp": "UTA",
     "fp": 27.5
    },
-   "p_improve_if_pass": 0.496,
+   "p_improve_if_pass": 0.52,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-16",
-   "winprob_lock": 0.328,
-   "winprob_pass": 0.317,
-   "verdict": "LOCK",
+   "winprob_lock": 0.133,
+   "winprob_pass": 0.17,
+   "verdict": "PASS",
    "verdict_basis": "win probability"
   },
   {
@@ -287,11 +294,11 @@
     "opp": "MEM",
     "fp": 29.0
    },
-   "p_improve_if_pass": 0.256,
+   "p_improve_if_pass": 0.219,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-16",
-   "winprob_lock": 0.308,
-   "winprob_pass": 0.264,
+   "winprob_lock": 0.143,
+   "winprob_pass": 0.125,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -333,8 +340,8 @@
    "pid": "2620",
    "name": "Scoot Henderson",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 3,
+   "counted": 8.5,
+   "games_remaining": 2,
    "inj": null
   },
   {
@@ -348,20 +355,20 @@
   },
   {
    "slot": "G",
-   "pid": "4748",
-   "name": "Cedric Coward",
+   "pid": "4895",
+   "name": "Meleek Thomas",
    "state": "open",
-   "counted": 58.0,
+   "counted": 15.0,
    "games_remaining": 3,
    "inj": null
   },
   {
    "slot": "SF",
-   "pid": "2306",
-   "name": "Jonathan Kuminga",
+   "pid": "4748",
+   "name": "Cedric Coward",
    "state": "open",
-   "counted": 6.5,
-   "games_remaining": 2,
+   "counted": 58.0,
+   "games_remaining": 3,
    "inj": null
   },
   {
@@ -417,25 +424,25 @@
    "out_name": "Damian Lillard",
    "in": "1747",
    "in_name": "Jamal Murray",
-   "gain": 15.9,
-   "in_games_remaining": 3
+   "gain": 34.8,
+   "in_games_remaining": 2
   },
   {
    "slot": "PF",
    "out": "1831",
    "out_name": "OG Anunoby",
-   "in": "1074",
-   "in_name": "Paul George",
-   "gain": 4.1,
+   "in": "1822",
+   "in_name": "Jayson Tatum",
+   "gain": 16.4,
    "in_games_remaining": 3
   },
   {
    "slot": "F",
    "out": "2029",
    "out_name": "P.J. Washington",
-   "in": "1822",
-   "in_name": "Jayson Tatum",
-   "gain": 15.3,
+   "in": "1074",
+   "in_name": "Paul George",
+   "gain": 4.4,
    "in_games_remaining": 3
   }
  ],
@@ -450,15 +457,8 @@
   {
    "pid": "1444",
    "name": "Damian Lillard",
-   "status": "GTD",
+   "status": "Out",
    "part": "Calf",
-   "starter": true
-  },
-  {
-   "pid": "1822",
-   "name": "Jayson Tatum",
-   "status": "DTD",
-   "part": "Rest",
    "starter": true
   },
   {
@@ -492,7 +492,7 @@
   {
    "pid": "2256",
    "name": "Miles McBride",
-   "status": "DTD",
+   "status": "Out",
    "part": "Groin",
    "starter": false
   },

@@ -3,7 +3,7 @@
  "planning_week": 9,
  "current_week": 9,
  "us_date": "2026-12-16",
- "snapshot": "2026-12-16T06:26:12Z",
+ "snapshot": "2026-12-16T17:52:56Z",
  "week_dates": [
   "2026-12-14",
   "2026-12-20"
@@ -11,19 +11,6 @@
  "lineup": [
   {
    "slot": "PG",
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 27.5,
-   "games": 3
-  },
-  {
-   "slot": "SG",
    "pid": "1054",
    "name": "Kyrie Irving",
    "team": "DAL",
@@ -31,12 +18,51 @@
     "PG",
     "SG"
    ],
-   "inj": "DTD",
-   "week_value": 28.3,
+   "inj": null,
+   "week_value": 28.9,
    "games": 3
   },
   {
+   "slot": "SG",
+   "pid": "1747",
+   "name": "Jamal Murray",
+   "team": "DEN",
+   "fpos": [
+    "PG",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 38.2,
+   "games": 2
+  },
+  {
    "slot": "G",
+   "pid": "2157",
+   "name": "Immanuel Quickley",
+   "team": "TOR",
+   "fpos": [
+    "PG",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 30.6,
+   "games": 3
+  },
+  {
+   "slot": "SF",
+   "pid": "1822",
+   "name": "Jayson Tatum",
+   "team": "BOS",
+   "fpos": [
+    "PF",
+    "SF"
+   ],
+   "inj": null,
+   "week_value": 42.4,
+   "games": 3
+  },
+  {
+   "slot": "PF",
    "pid": "1074",
    "name": "Paul George",
    "team": "BOS",
@@ -50,7 +76,7 @@
    "games": 3
   },
   {
-   "slot": "SF",
+   "slot": "F",
    "pid": "2181",
    "name": "Deni Avdija",
    "team": "POR",
@@ -60,37 +86,23 @@
     "SG"
    ],
    "inj": null,
-   "week_value": 36.1,
+   "week_value": 36.4,
    "games": 2
   },
   {
-   "slot": "PF",
-   "pid": "1822",
-   "name": "Jayson Tatum",
-   "team": "BOS",
+   "slot": "C",
+   "pid": "1350",
+   "name": "Rudy Gobert",
+   "team": "MIN",
    "fpos": [
-    "PF",
-    "SF"
+    "C"
    ],
    "inj": null,
-   "week_value": 42.4,
-   "games": 3
+   "week_value": 26.7,
+   "games": 2
   },
   {
-   "slot": "F",
-   "pid": "1934",
-   "name": "Isaiah Hartenstein",
-   "team": "OKC",
-   "fpos": [
-    "C",
-    "PF"
-   ],
-   "inj": "DTD",
-   "week_value": 27.4,
-   "games": 3
-  },
-  {
-   "slot": "C",
+   "slot": "UTIL",
    "pid": "1697",
    "name": "Ivica Zubac",
    "team": "IND",
@@ -103,32 +115,19 @@
   },
   {
    "slot": "UTIL",
-   "pid": "1747",
-   "name": "Jamal Murray",
-   "team": "DEN",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
    "fpos": [
     "PG",
     "SG"
    ],
    "inj": null,
-   "week_value": 38.0,
-   "games": 2
-  },
-  {
-   "slot": "UTIL",
-   "pid": "2157",
-   "name": "Immanuel Quickley",
-   "team": "TOR",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 30.6,
+   "week_value": 27.5,
    "games": 3
   }
  ],
- "lineup_total_value": 287.2,
+ "lineup_total_value": 287.6,
  "bench": [
   {
    "pid": "4762",
@@ -187,6 +186,21 @@
    "years_exp": 0
   },
   {
+   "pid": "2029",
+   "name": "P.J. Washington",
+   "team": "DAL",
+   "fpos": [
+    "C",
+    "PF",
+    "SF"
+   ],
+   "inj": "Out",
+   "week_value": 6.6,
+   "games": 3,
+   "age": 28,
+   "years_exp": 7
+  },
+  {
    "pid": "1961",
    "name": "Duncan Robinson",
    "team": "DET",
@@ -230,21 +244,6 @@
    "years_exp": 8
   },
   {
-   "pid": "2029",
-   "name": "P.J. Washington",
-   "team": "DAL",
-   "fpos": [
-    "C",
-    "PF",
-    "SF"
-   ],
-   "inj": "DTD",
-   "week_value": 25.7,
-   "games": 3,
-   "age": 28,
-   "years_exp": 7
-  },
-  {
    "pid": "1831",
    "name": "OG Anunoby",
    "team": "NYK",
@@ -259,17 +258,18 @@
    "years_exp": 9
   },
   {
-   "pid": "1350",
-   "name": "Rudy Gobert",
-   "team": "MIN",
+   "pid": "1934",
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
    "fpos": [
-    "C"
+    "C",
+    "PF"
    ],
-   "inj": null,
-   "week_value": 26.7,
-   "games": 2,
-   "age": 34,
-   "years_exp": 13
+   "inj": "GTD",
+   "week_value": 26.5,
+   "games": 3,
+   "age": 28,
+   "years_exp": 8
   }
  ],
  "adds": [
@@ -561,24 +561,10 @@
    "ppts": 2556,
    "division": 1,
    "lock_efficiency": 0.867,
-   "top9_ros_value": 346.7,
+   "top9_ros_value": 347.0,
    "depth_10_14": 109.0,
    "avg_age": 27.3,
    "waiver_budget_used": 0
-  },
-  {
-   "roster_id": 3,
-   "owner": "Heat Czech ",
-   "wins": 6,
-   "losses": 2,
-   "fpts": 2489,
-   "ppts": 2737,
-   "division": 1,
-   "lock_efficiency": 0.909,
-   "top9_ros_value": 337.2,
-   "depth_10_14": 122.3,
-   "avg_age": 24.4,
-   "waiver_budget_used": 258
   },
   {
    "roster_id": 9,
@@ -603,10 +589,24 @@
    "ppts": 2806,
    "division": 1,
    "lock_efficiency": 0.951,
-   "top9_ros_value": 326.7,
+   "top9_ros_value": 327.1,
    "depth_10_14": 144.3,
    "avg_age": 28.2,
    "waiver_budget_used": 27
+  },
+  {
+   "roster_id": 3,
+   "owner": "Heat Czech ",
+   "wins": 6,
+   "losses": 2,
+   "fpts": 2489,
+   "ppts": 2737,
+   "division": 1,
+   "lock_efficiency": 0.909,
+   "top9_ros_value": 326.3,
+   "depth_10_14": 114.4,
+   "avg_age": 23.9,
+   "waiver_budget_used": 258
   },
   {
    "roster_id": 8,
@@ -618,7 +618,7 @@
    "division": 1,
    "lock_efficiency": 0.899,
    "top9_ros_value": 324.5,
-   "depth_10_14": 129.0,
+   "depth_10_14": 129.1,
    "avg_age": 27.5,
    "waiver_budget_used": 5
   },
@@ -637,20 +637,6 @@
    "waiver_budget_used": 11
   },
   {
-   "roster_id": 2,
-   "owner": "BigMac23",
-   "wins": 6,
-   "losses": 2,
-   "fpts": 2472,
-   "ppts": 2612,
-   "division": 2,
-   "lock_efficiency": 0.946,
-   "top9_ros_value": 314.5,
-   "depth_10_14": 145.0,
-   "avg_age": 22.6,
-   "waiver_budget_used": 0
-  },
-  {
    "roster_id": 6,
    "owner": "deepb01",
    "wins": 3,
@@ -659,10 +645,24 @@
    "ppts": 2519,
    "division": 2,
    "lock_efficiency": 0.918,
-   "top9_ros_value": 312.9,
-   "depth_10_14": 114.0,
+   "top9_ros_value": 313.1,
+   "depth_10_14": 114.1,
    "avg_age": 27.4,
    "waiver_budget_used": 204
+  },
+  {
+   "roster_id": 2,
+   "owner": "BigMac23",
+   "wins": 6,
+   "losses": 2,
+   "fpts": 2472,
+   "ppts": 2612,
+   "division": 2,
+   "lock_efficiency": 0.946,
+   "top9_ros_value": 310.8,
+   "depth_10_14": 144.6,
+   "avg_age": 22.4,
+   "waiver_budget_used": 0
   },
   {
    "roster_id": 5,
@@ -687,9 +687,9 @@
    "ppts": 2397,
    "division": 2,
    "lock_efficiency": 0.942,
-   "top9_ros_value": 295.3,
+   "top9_ros_value": 299.7,
    "depth_10_14": 122.1,
-   "avg_age": 25.6,
+   "avg_age": 25.9,
    "waiver_budget_used": 127
   },
   {
@@ -701,9 +701,9 @@
    "ppts": 2282,
    "division": 2,
    "lock_efficiency": 0.879,
-   "top9_ros_value": 286.0,
-   "depth_10_14": 133.5,
-   "avg_age": 24.2,
+   "top9_ros_value": 290.6,
+   "depth_10_14": 140.9,
+   "avg_age": 24.4,
    "waiver_budget_used": 220
   },
   {
@@ -828,7 +828,7 @@
    "ros_week_value": 29.7,
    "lock_in_premium": 1.318,
    "age": 21,
-   "inj": "DTD"
+   "inj": null
   },
   {
    "pid": "2422",
@@ -867,18 +867,6 @@
    "inj": null
   },
   {
-   "pid": "1585",
-   "name": "Aaron Gordon",
-   "owner": "angusf",
-   "roster_id": 12,
-   "mean": 19.4,
-   "sd": 10.3,
-   "ros_week_value": 25.4,
-   "lock_in_premium": 1.313,
-   "age": 31,
-   "inj": null
-  },
-  {
    "pid": "4871",
    "name": "Mikel Brown Jr.",
    "owner": "MrGreedyWinner",
@@ -891,26 +879,38 @@
    "inj": null
   },
   {
-   "pid": "2613",
-   "name": "Toumani Camara",
-   "owner": "deepb01",
-   "roster_id": 6,
-   "mean": 19.3,
-   "sd": 9.0,
-   "ros_week_value": 25.2,
-   "lock_in_premium": 1.309,
-   "age": 26,
-   "inj": null
+   "pid": "4862",
+   "name": "Caleb Wilson",
+   "owner": "BigMac23",
+   "roster_id": 2,
+   "mean": 25.7,
+   "sd": 12.3,
+   "ros_week_value": 33.7,
+   "lock_in_premium": 1.308,
+   "age": 20,
+   "inj": "Out"
+  },
+  {
+   "pid": "2128",
+   "name": "Paul Reed",
+   "owner": "DogCun",
+   "roster_id": 8,
+   "mean": 21.2,
+   "sd": 11.6,
+   "ros_week_value": 27.8,
+   "lock_in_premium": 1.308,
+   "age": 27,
+   "inj": "Out"
   }
  ],
  "my_trade_chips": [
   {
    "pid": "2181",
    "name": "Deni Avdija",
-   "mean": 34.0,
+   "mean": 34.3,
    "sd": 10.0,
-   "ros_week_value": 39.5,
-   "lock_in_premium": 1.163,
+   "ros_week_value": 39.7,
+   "lock_in_premium": 1.157,
    "age": 25
   },
   {
@@ -959,21 +959,21 @@
    "age": 27
   },
   {
+   "pid": "1747",
+   "name": "Jamal Murray",
+   "mean": 35.0,
+   "sd": 12.4,
+   "ros_week_value": 42.7,
+   "lock_in_premium": 1.22,
+   "age": 29
+  },
+  {
    "pid": "1831",
    "name": "OG Anunoby",
    "mean": 25.4,
    "sd": 9.5,
    "ros_week_value": 31.1,
    "lock_in_premium": 1.222,
-   "age": 29
-  },
-  {
-   "pid": "1747",
-   "name": "Jamal Murray",
-   "mean": 34.6,
-   "sd": 12.6,
-   "ros_week_value": 42.5,
-   "lock_in_premium": 1.226,
    "age": 29
   }
  ],

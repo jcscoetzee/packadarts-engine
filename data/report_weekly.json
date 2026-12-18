@@ -3,7 +3,7 @@
  "planning_week": 9,
  "current_week": 9,
  "us_date": "2026-12-18",
- "snapshot": "2026-12-18T06:24:21Z",
+ "snapshot": "2026-12-18T13:44:22Z",
  "week_dates": [
   "2026-12-14",
   "2026-12-20"
@@ -195,11 +195,25 @@
     "PG",
     "SG"
    ],
-   "inj": "DTD",
-   "week_value": 8.0,
+   "inj": "GTD",
+   "week_value": 6.4,
    "games": 1,
    "age": 26,
    "years_exp": 5
+  },
+  {
+   "pid": "1972",
+   "name": "De'Anthony Melton",
+   "team": "GSW",
+   "fpos": [
+    "PG",
+    "SG"
+   ],
+   "inj": "GTD",
+   "week_value": 17.8,
+   "games": 2,
+   "age": 28,
+   "years_exp": 8
   },
   {
    "pid": "1975",
@@ -243,20 +257,6 @@
    "games": 1,
    "age": 34,
    "years_exp": 15
-  },
-  {
-   "pid": "1972",
-   "name": "De'Anthony Melton",
-   "team": "GSW",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
-   "inj": "DTD",
-   "week_value": 19.1,
-   "games": 2,
-   "age": 28,
-   "years_exp": 8
   },
   {
    "pid": "1697",
@@ -515,10 +515,10 @@
    "pid": "2256",
    "name": "Miles McBride",
    "ros_week_value": 14.7,
-   "week_value": 8.0,
+   "week_value": 6.4,
    "age": 26,
    "years_exp": 5,
-   "inj": "DTD"
+   "inj": "GTD"
   },
   {
    "pid": "1961",
@@ -533,10 +533,10 @@
    "pid": "1972",
    "name": "De'Anthony Melton",
    "ros_week_value": 24.0,
-   "week_value": 19.1,
+   "week_value": 17.8,
    "age": 28,
    "years_exp": 8,
-   "inj": "DTD"
+   "inj": "GTD"
   },
   {
    "pid": "1975",
@@ -790,7 +790,7 @@
    "ros_week_value": 26.5,
    "lock_in_premium": 1.327,
    "age": 27,
-   "inj": "DTD"
+   "inj": "GTD"
   },
   {
    "pid": "2053",
@@ -886,7 +886,7 @@
    "ros_week_value": 27.8,
    "lock_in_premium": 1.308,
    "age": 27,
-   "inj": "DTD"
+   "inj": "GTD"
   },
   {
    "pid": "2313",

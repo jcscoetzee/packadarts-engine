@@ -1,16 +1,16 @@
 {
  "mode": "daily",
  "week": 9,
- "us_date": "2026-12-17",
- "snapshot": "2026-12-18T00:21:42Z",
+ "us_date": "2026-12-18",
+ "snapshot": "2026-12-18T06:24:21Z",
  "matchup": {
   "opponent_roster": 11,
   "opponent": "Drink Booz Drive Carrs",
-  "my_points_now": 108.0,
-  "opp_points_now": 157.5,
-  "my_expected_final": 267.0,
-  "opp_expected_final": 240.9,
-  "p_win_now": 0.758
+  "my_points_now": 193.0,
+  "opp_points_now": 237.5,
+  "my_expected_final": 284.2,
+  "opp_expected_final": 286.5,
+  "p_win_now": 0.452
  },
  "starters": [
   {
@@ -21,33 +21,28 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 0.0,
+   "counted": 47.0,
    "games_remaining": [
-    {
-     "date": "2026-12-17",
-     "opp": "ATL",
-     "home": true
-    },
     {
      "date": "2026-12-19",
      "opp": "LAL",
      "home": true
     }
    ],
-   "dist_mean": 35.0,
+   "dist_mean": 35.5,
    "dist_sd": 12.4,
-   "continuation_value": 38.2,
+   "continuation_value": 32.7,
    "latest_game": {
-    "date": "2026-12-15",
-    "opp": "POR",
-    "fp": 23.0
+    "date": "2026-12-17",
+    "opp": "ATL",
+    "fp": 47.0
    },
-   "p_improve_if_pass": 0.877,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-17",
-   "winprob_lock": 0.643,
-   "winprob_pass": 0.764,
-   "verdict": "PASS",
+   "p_improve_if_pass": 0.14,
+   "ev_verdict": "LOCK",
+   "deadline": "2026-12-19",
+   "winprob_lock": 0.429,
+   "winprob_pass": 0.27,
+   "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
   {
@@ -58,7 +53,7 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 8.0,
+   "counted": 32.5,
    "games_remaining": [
     {
      "date": "2026-12-19",
@@ -66,21 +61,21 @@
      "home": false
     }
    ],
-   "dist_mean": 32.8,
-   "dist_sd": 10.8,
-   "continuation_value": 30.2,
+   "dist_mean": 34.3,
+   "dist_sd": 9.8,
+   "continuation_value": 31.5,
    "latest_game": {
     "date": "2026-12-17",
     "opp": "IND",
-    "fp": 8.0
+    "fp": 32.5
    },
-   "p_improve_if_pass": 0.921,
-   "ev_verdict": "PASS",
+   "p_improve_if_pass": 0.578,
+   "ev_verdict": "LOCK",
    "deadline": "2026-12-19",
-   "winprob_lock": 0.541,
-   "winprob_pass": 0.775,
-   "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "winprob_lock": 0.437,
+   "winprob_pass": 0.446,
+   "verdict": "LOCK",
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "G",
@@ -111,11 +106,11 @@
     "opp": "WAS",
     "fp": 13.0
    },
-   "p_improve_if_pass": 0.9,
+   "p_improve_if_pass": 0.891,
    "ev_verdict": "PASS",
    "deadline": "2026-12-18",
-   "winprob_lock": 0.632,
-   "winprob_pass": 0.757,
+   "winprob_lock": 0.259,
+   "winprob_pass": 0.453,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   },
@@ -148,11 +143,11 @@
     "opp": "WAS",
     "fp": 41.5
    },
-   "p_improve_if_pass": 0.447,
+   "p_improve_if_pass": 0.449,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-18",
-   "winprob_lock": 0.782,
-   "winprob_pass": 0.732,
+   "winprob_lock": 0.432,
+   "winprob_pass": 0.418,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -180,11 +175,11 @@
     "opp": "NOP",
     "fp": 29.5
    },
-   "p_improve_if_pass": 0.261,
+   "p_improve_if_pass": 0.257,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-18",
-   "winprob_lock": 0.763,
-   "winprob_pass": 0.674,
+   "winprob_lock": 0.438,
+   "winprob_pass": 0.342,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -221,8 +216,8 @@
    "team": "MIN",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 27.5,
+   "state": "open",
+   "counted": 14.0,
    "games_remaining": [
     {
      "date": "2026-12-18",
@@ -232,8 +227,19 @@
    ],
    "dist_mean": 23.9,
    "dist_sd": 8.7,
-   "locked_fp": 27.5,
-   "locked_game": "2026-12-14"
+   "continuation_value": 22.0,
+   "latest_game": {
+    "date": "2026-12-16",
+    "opp": "LAL",
+    "fp": 14.0
+   },
+   "p_improve_if_pass": 0.823,
+   "ev_verdict": "PASS",
+   "deadline": "2026-12-18",
+   "winprob_lock": 0.316,
+   "winprob_pass": 0.431,
+   "verdict": "PASS",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "UTIL",
@@ -264,11 +270,11 @@
     "opp": "MEM",
     "fp": 29.0
    },
-   "p_improve_if_pass": 0.193,
+   "p_improve_if_pass": 0.177,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-18",
-   "winprob_lock": 0.775,
-   "winprob_pass": 0.659,
+   "winprob_lock": 0.436,
+   "winprob_pass": 0.32,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -280,7 +286,7 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 1.5,
+   "counted": 28.5,
    "games_remaining": [
     {
      "date": "2026-12-20",
@@ -288,31 +294,31 @@
      "home": false
     }
    ],
-   "dist_mean": 21.7,
-   "dist_sd": 10.0,
-   "continuation_value": 18.2,
+   "dist_mean": 23.1,
+   "dist_sd": 9.3,
+   "continuation_value": 19.4,
    "latest_game": {
     "date": "2026-12-17",
     "opp": "POR",
-    "fp": 1.5
+    "fp": 28.5
    },
-   "p_improve_if_pass": 0.821,
-   "ev_verdict": "PASS",
+   "p_improve_if_pass": 0.211,
+   "ev_verdict": "LOCK",
    "deadline": "2026-12-20",
-   "winprob_lock": 0.625,
-   "winprob_pass": 0.779,
-   "verdict": "PASS",
+   "winprob_lock": 0.438,
+   "winprob_pass": 0.319,
+   "verdict": "LOCK",
    "verdict_basis": "win probability"
   }
  ],
  "opponent_starters": [
   {
    "slot": "PG",
-   "pid": "2620",
-   "name": "Scoot Henderson",
+   "pid": "2305",
+   "name": "Jalen Suggs",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 1,
+   "counted": 13.5,
+   "games_remaining": 2,
    "inj": null
   },
   {
@@ -320,16 +326,16 @@
    "pid": "2303",
    "name": "Bones Hyland",
    "state": "open",
-   "counted": 0.0,
+   "counted": 32.5,
    "games_remaining": 1,
    "inj": "DTD"
   },
   {
    "slot": "G",
-   "pid": "4895",
-   "name": "Meleek Thomas",
+   "pid": "2564",
+   "name": "Brandin Podziemski",
    "state": "open",
-   "counted": 7.0,
+   "counted": 36.0,
    "games_remaining": 2,
    "inj": null
   },
@@ -344,12 +350,12 @@
   },
   {
    "slot": "PF",
-   "pid": "2020",
-   "name": "Rui Hachimura",
+   "pid": "1739",
+   "name": "Domantas Sabonis",
    "state": "open",
-   "counted": 9.5,
+   "counted": 18.5,
    "games_remaining": 2,
-   "inj": "Out"
+   "inj": null
   },
   {
    "slot": "F",
@@ -362,20 +368,20 @@
   },
   {
    "slot": "C",
-   "pid": "1997",
-   "name": "Daniel Gafford",
+   "pid": "2036",
+   "name": "Naz Reid",
    "state": "open",
-   "counted": 2.0,
-   "games_remaining": 1,
+   "counted": 12.0,
+   "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "UTIL",
-   "pid": "2156",
-   "name": "Jalen Smith",
+   "pid": "2620",
+   "name": "Scoot Henderson",
    "state": "open",
-   "counted": 24.0,
-   "games_remaining": 2,
+   "counted": 10.0,
+   "games_remaining": 1,
    "inj": null
   },
   {
@@ -390,21 +396,12 @@
  ],
  "swaps": [
   {
-   "slot": "F",
-   "out": "1934",
-   "out_name": "Isaiah Hartenstein",
-   "in": "1831",
-   "in_name": "OG Anunoby",
-   "gain": 3.4,
-   "in_games_remaining": 1
-  },
-  {
-   "slot": "UTIL",
-   "out": "1697",
-   "out_name": "Ivica Zubac",
-   "in": "1972",
-   "in_name": "De'Anthony Melton",
-   "gain": 10.8,
+   "slot": "C",
+   "out": "1350",
+   "out_name": "Rudy Gobert",
+   "in": "1934",
+   "in_name": "Isaiah Hartenstein",
+   "gain": 4.2,
    "in_games_remaining": 2
   }
  ],
@@ -412,7 +409,7 @@
   {
    "pid": "1054",
    "name": "Kyrie Irving",
-   "status": "Out",
+   "status": "DTD",
    "part": "Knee",
    "starter": false
   },

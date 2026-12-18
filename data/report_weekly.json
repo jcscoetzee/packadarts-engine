@@ -2,8 +2,8 @@
  "mode": "weekly",
  "planning_week": 9,
  "current_week": 9,
- "us_date": "2026-12-17",
- "snapshot": "2026-12-18T00:21:42Z",
+ "us_date": "2026-12-18",
+ "snapshot": "2026-12-18T06:24:21Z",
  "week_dates": [
   "2026-12-14",
   "2026-12-20"
@@ -19,8 +19,8 @@
     "SG"
    ],
    "inj": null,
-   "week_value": 38.2,
-   "games": 2
+   "week_value": 32.7,
+   "games": 1
   },
   {
    "slot": "SG",
@@ -46,8 +46,8 @@
     "SG"
    ],
    "inj": null,
-   "week_value": 35.4,
-   "games": 2
+   "week_value": 31.5,
+   "games": 1
   },
   {
    "slot": "SF",
@@ -78,16 +78,16 @@
   },
   {
    "slot": "F",
-   "pid": "1934",
-   "name": "Isaiah Hartenstein",
-   "team": "OKC",
+   "pid": "1831",
+   "name": "OG Anunoby",
+   "team": "NYK",
    "fpos": [
-    "C",
-    "PF"
+    "PF",
+    "SF"
    ],
    "inj": null,
-   "week_value": 26.1,
-   "games": 2
+   "week_value": 20.6,
+   "games": 1
   },
   {
    "slot": "C",
@@ -98,20 +98,20 @@
     "C"
    ],
    "inj": null,
-   "locked_fp": 27.5,
-   "week_value": 27.5,
-   "games": 0
+   "week_value": 22.0,
+   "games": 1
   },
   {
    "slot": "UTIL",
-   "pid": "1697",
-   "name": "Ivica Zubac",
-   "team": "IND",
+   "pid": "1934",
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
    "fpos": [
-    "C"
+    "C",
+    "PF"
    ],
    "inj": null,
-   "week_value": 22.8,
+   "week_value": 26.1,
    "games": 2
   },
   {
@@ -128,7 +128,7 @@
    "games": 2
   }
  ],
- "lineup_total_value": 268.1,
+ "lineup_total_value": 251.1,
  "bench": [
   {
    "pid": "4762",
@@ -154,24 +154,10 @@
     "SF"
    ],
    "inj": "Out",
-   "week_value": 2.9,
-   "games": 2,
+   "week_value": 0.7,
+   "games": 1,
    "age": 28,
    "years_exp": 7
-  },
-  {
-   "pid": "1054",
-   "name": "Kyrie Irving",
-   "team": "DAL",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
-   "inj": "Out",
-   "week_value": 3.1,
-   "games": 2,
-   "age": 34,
-   "years_exp": 15
   },
   {
    "pid": "1444",
@@ -182,8 +168,8 @@
     "SG"
    ],
    "inj": "Out",
-   "week_value": 3.1,
-   "games": 2,
+   "week_value": 0.8,
+   "games": 1,
    "age": 36,
    "years_exp": 14
   },
@@ -245,6 +231,20 @@
    "years_exp": 8
   },
   {
+   "pid": "1054",
+   "name": "Kyrie Irving",
+   "team": "DAL",
+   "fpos": [
+    "PG",
+    "SG"
+   ],
+   "inj": "DTD",
+   "week_value": 18.8,
+   "games": 1,
+   "age": 34,
+   "years_exp": 15
+  },
+  {
    "pid": "1972",
    "name": "De'Anthony Melton",
    "team": "GSW",
@@ -259,18 +259,17 @@
    "years_exp": 8
   },
   {
-   "pid": "1831",
-   "name": "OG Anunoby",
-   "team": "NYK",
+   "pid": "1697",
+   "name": "Ivica Zubac",
+   "team": "IND",
    "fpos": [
-    "PF",
-    "SF"
+    "C"
    ],
    "inj": null,
-   "week_value": 20.6,
+   "week_value": 19.4,
    "games": 1,
    "age": 29,
-   "years_exp": 9
+   "years_exp": 10
   }
  ],
  "adds": [
@@ -305,16 +304,16 @@
     "SF"
    ],
    "inj": null,
-   "week_value": 18.3,
-   "games_this_week": 2,
-   "next_week_value": 21.9,
+   "week_value": 15.4,
+   "games_this_week": 1,
+   "next_week_value": 22.6,
    "games_next_week": 4,
-   "ros_week_value": 21.5,
+   "ros_week_value": 22.1,
    "age": 28,
    "years_exp": 6,
-   "gain_ros_per_week": 12.6,
-   "gain_this_week": 14.3,
-   "suggested_bid": 56,
+   "gain_ros_per_week": 13.2,
+   "gain_this_week": 11.4,
+   "suggested_bid": 59,
    "budget_left": 373,
    "kind": "hold"
   },
@@ -560,8 +559,8 @@
    "ppts": 2556,
    "division": 1,
    "lock_efficiency": 0.867,
-   "top9_ros_value": 343.3,
-   "depth_10_14": 108.5,
+   "top9_ros_value": 345.6,
+   "depth_10_14": 108.0,
    "avg_age": 27.3,
    "waiver_budget_used": 0
   },
@@ -588,8 +587,8 @@
    "ppts": 2806,
    "division": 1,
    "lock_efficiency": 0.951,
-   "top9_ros_value": 325.1,
-   "depth_10_14": 142.4,
+   "top9_ros_value": 326.4,
+   "depth_10_14": 143.4,
    "avg_age": 28.2,
    "waiver_budget_used": 27
   },
@@ -617,7 +616,7 @@
    "division": 1,
    "lock_efficiency": 0.899,
    "top9_ros_value": 324.4,
-   "depth_10_14": 127.5,
+   "depth_10_14": 127.2,
    "avg_age": 27.6,
    "waiver_budget_used": 5
   },
@@ -630,7 +629,7 @@
    "ppts": 2263,
    "division": 1,
    "lock_efficiency": 0.89,
-   "top9_ros_value": 313.5,
+   "top9_ros_value": 315.8,
    "depth_10_14": 133.0,
    "avg_age": 27.5,
    "waiver_budget_used": 11
@@ -644,8 +643,8 @@
    "ppts": 2519,
    "division": 2,
    "lock_efficiency": 0.918,
-   "top9_ros_value": 309.3,
-   "depth_10_14": 113.7,
+   "top9_ros_value": 310.7,
+   "depth_10_14": 114.0,
    "avg_age": 27.4,
    "waiver_budget_used": 204
   },
@@ -658,8 +657,8 @@
    "ppts": 2612,
    "division": 2,
    "lock_efficiency": 0.946,
-   "top9_ros_value": 307.9,
-   "depth_10_14": 144.5,
+   "top9_ros_value": 309.4,
+   "depth_10_14": 145.7,
    "avg_age": 22.4,
    "waiver_budget_used": 0
   },
@@ -672,7 +671,7 @@
    "ppts": 2397,
    "division": 2,
    "lock_efficiency": 0.942,
-   "top9_ros_value": 297.8,
+   "top9_ros_value": 301.7,
    "depth_10_14": 122.0,
    "avg_age": 25.9,
    "waiver_budget_used": 127
@@ -686,8 +685,8 @@
    "ppts": 2286,
    "division": 2,
    "lock_efficiency": 0.917,
-   "top9_ros_value": 295.0,
-   "depth_10_14": 135.2,
+   "top9_ros_value": 295.6,
+   "depth_10_14": 136.2,
    "avg_age": 25.2,
    "waiver_budget_used": 0
   },
@@ -700,7 +699,7 @@
    "ppts": 2282,
    "division": 2,
    "lock_efficiency": 0.879,
-   "top9_ros_value": 288.4,
+   "top9_ros_value": 289.2,
    "depth_10_14": 140.2,
    "avg_age": 24.2,
    "waiver_budget_used": 220
@@ -715,24 +714,12 @@
    "division": 1,
    "lock_efficiency": 0.83,
    "top9_ros_value": 278.0,
-   "depth_10_14": 116.9,
+   "depth_10_14": 117.6,
    "avg_age": 23.3,
    "waiver_budget_used": 70
   }
  ],
  "trade_targets": [
-  {
-   "pid": "1997",
-   "name": "Daniel Gafford",
-   "owner": "Drink Booz Drive Carrs",
-   "roster_id": 11,
-   "mean": 21.5,
-   "sd": 12.0,
-   "ros_week_value": 29.2,
-   "lock_in_premium": 1.36,
-   "age": 28,
-   "inj": null
-  },
   {
    "pid": "2050",
    "name": "De'Andre Hunter",
@@ -782,6 +769,18 @@
    "inj": null
   },
   {
+   "pid": "1997",
+   "name": "Daniel Gafford",
+   "owner": "Drink Booz Drive Carrs",
+   "roster_id": 11,
+   "mean": 22.5,
+   "sd": 11.7,
+   "ros_week_value": 29.9,
+   "lock_in_premium": 1.33,
+   "age": 28,
+   "inj": null
+  },
+  {
    "pid": "2125",
    "name": "Isaiah Joe",
    "owner": "Heat Czech ",
@@ -827,18 +826,6 @@
    "ros_week_value": 25.3,
    "lock_in_premium": 1.324,
    "age": 29,
-   "inj": null
-  },
-  {
-   "pid": "2613",
-   "name": "Toumani Camara",
-   "owner": "deepb01",
-   "roster_id": 6,
-   "mean": 18.6,
-   "sd": 9.0,
-   "ros_week_value": 24.6,
-   "lock_in_premium": 1.322,
-   "age": 26,
    "inj": null
   },
   {
@@ -900,9 +887,30 @@
    "lock_in_premium": 1.308,
    "age": 27,
    "inj": "DTD"
+  },
+  {
+   "pid": "2313",
+   "name": "Josh Giddey",
+   "owner": "ChetnForget",
+   "roster_id": 10,
+   "mean": 26.4,
+   "sd": 12.5,
+   "ros_week_value": 34.5,
+   "lock_in_premium": 1.306,
+   "age": 24,
+   "inj": null
   }
  ],
  "my_trade_chips": [
+  {
+   "pid": "2181",
+   "name": "Deni Avdija",
+   "mean": 34.3,
+   "sd": 9.8,
+   "ros_week_value": 39.6,
+   "lock_in_premium": 1.154,
+   "age": 25
+  },
   {
    "pid": "1822",
    "name": "Jayson Tatum",
@@ -911,15 +919,6 @@
    "ros_week_value": 43.9,
    "lock_in_premium": 1.162,
    "age": 28
-  },
-  {
-   "pid": "2181",
-   "name": "Deni Avdija",
-   "mean": 32.8,
-   "sd": 10.8,
-   "ros_week_value": 38.7,
-   "lock_in_premium": 1.18,
-   "age": 25
   },
   {
    "pid": "1444",
@@ -951,10 +950,10 @@
   {
    "pid": "1747",
    "name": "Jamal Murray",
-   "mean": 35.0,
+   "mean": 35.5,
    "sd": 12.4,
-   "ros_week_value": 42.7,
-   "lock_in_premium": 1.22,
+   "ros_week_value": 43.2,
+   "lock_in_premium": 1.217,
    "age": 29
   },
   {

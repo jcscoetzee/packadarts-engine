@@ -3,7 +3,7 @@
  "planning_week": 9,
  "current_week": 9,
  "us_date": "2026-12-19",
- "snapshot": "2026-12-19T06:01:09Z",
+ "snapshot": "2026-12-19T13:02:48Z",
  "week_dates": [
   "2026-12-14",
   "2026-12-20"
@@ -24,19 +24,6 @@
   },
   {
    "slot": "SG",
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 19.0,
-   "games": 1
-  },
-  {
-   "slot": "G",
    "pid": "1074",
    "name": "Paul George",
    "team": "BOS",
@@ -50,7 +37,34 @@
    "games": 1
   },
   {
+   "slot": "G",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "fpos": [
+    "PG",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 19.0,
+   "games": 1
+  },
+  {
    "slot": "SF",
+   "pid": "2181",
+   "name": "Deni Avdija",
+   "team": "POR",
+   "fpos": [
+    "PF",
+    "SF",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 31.5,
+   "games": 1
+  },
+  {
+   "slot": "PF",
    "pid": "1822",
    "name": "Jayson Tatum",
    "team": "BOS",
@@ -59,12 +73,11 @@
     "SF"
    ],
    "inj": null,
-   "locked_fp": 41.5,
-   "week_value": 41.5,
-   "games": 0
+   "week_value": 34.8,
+   "games": 1
   },
   {
-   "slot": "PF",
+   "slot": "F",
    "pid": "1934",
    "name": "Isaiah Hartenstein",
    "team": "OKC",
@@ -74,19 +87,6 @@
    ],
    "inj": null,
    "week_value": 22.0,
-   "games": 1
-  },
-  {
-   "slot": "F",
-   "pid": "1961",
-   "name": "Duncan Robinson",
-   "team": "DET",
-   "fpos": [
-    "SF",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 14.1,
    "games": 1
   },
   {
@@ -116,20 +116,19 @@
   },
   {
    "slot": "UTIL",
-   "pid": "2181",
-   "name": "Deni Avdija",
-   "team": "POR",
+   "pid": "1961",
+   "name": "Duncan Robinson",
+   "team": "DET",
    "fpos": [
-    "PF",
     "SF",
     "SG"
    ],
    "inj": null,
-   "week_value": 31.5,
+   "week_value": 14.1,
    "games": 1
   }
  ],
- "lineup_total_value": 224.7,
+ "lineup_total_value": 218.0,
  "bench": [
   {
    "pid": "1350",
@@ -385,28 +384,6 @@
    "kind": "hold"
   },
   {
-   "pid": "2017",
-   "name": "Matisse Thybulle",
-   "team": "LAL",
-   "fpos": [
-    "SF",
-    "SG"
-   ],
-   "inj": "DTD",
-   "week_value": 11.0,
-   "games_this_week": 1,
-   "next_week_value": 20.4,
-   "games_next_week": 4,
-   "ros_week_value": 20.3,
-   "age": 29,
-   "years_exp": 7,
-   "gain_ros_per_week": 10.6,
-   "gain_this_week": 11.0,
-   "suggested_bid": 48,
-   "budget_left": 373,
-   "kind": "hold"
-  },
-  {
    "pid": "1950",
    "name": "Robert Williams III",
    "team": "POR",
@@ -491,6 +468,28 @@
    "suggested_bid": 42,
    "budget_left": 373,
    "kind": "hold"
+  },
+  {
+   "pid": "2120",
+   "name": "Isaac Okoro",
+   "team": "CHI",
+   "fpos": [
+    "SF",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 12.7,
+   "games_this_week": 1,
+   "next_week_value": 18.3,
+   "games_next_week": 3,
+   "ros_week_value": 19.0,
+   "age": 25,
+   "years_exp": 6,
+   "gain_ros_per_week": 9.3,
+   "gain_this_week": 12.7,
+   "suggested_bid": 42,
+   "budget_left": 373,
+   "kind": "hold"
   }
  ],
  "drops": [
@@ -560,7 +559,7 @@
    "ppts": 2556,
    "division": 1,
    "lock_efficiency": 0.867,
-   "top9_ros_value": 344.9,
+   "top9_ros_value": 345.0,
    "depth_10_14": 109.5,
    "avg_age": 27.3,
    "waiver_budget_used": 0
@@ -602,7 +601,7 @@
    "ppts": 2663,
    "division": 1,
    "lock_efficiency": 0.899,
-   "top9_ros_value": 324.7,
+   "top9_ros_value": 324.6,
    "depth_10_14": 129.4,
    "avg_age": 27.6,
    "waiver_budget_used": 5

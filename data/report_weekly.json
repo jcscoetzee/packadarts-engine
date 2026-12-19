@@ -3,7 +3,7 @@
  "planning_week": 9,
  "current_week": 9,
  "us_date": "2026-12-19",
- "snapshot": "2026-12-19T13:02:48Z",
+ "snapshot": "2026-12-19T17:33:26Z",
  "week_dates": [
   "2026-12-14",
   "2026-12-20"
@@ -24,6 +24,19 @@
   },
   {
    "slot": "SG",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "fpos": [
+    "PG",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 19.0,
+   "games": 1
+  },
+  {
+   "slot": "G",
    "pid": "1074",
    "name": "Paul George",
    "team": "BOS",
@@ -37,34 +50,7 @@
    "games": 1
   },
   {
-   "slot": "G",
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 19.0,
-   "games": 1
-  },
-  {
    "slot": "SF",
-   "pid": "2181",
-   "name": "Deni Avdija",
-   "team": "POR",
-   "fpos": [
-    "PF",
-    "SF",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 31.5,
-   "games": 1
-  },
-  {
-   "slot": "PF",
    "pid": "1822",
    "name": "Jayson Tatum",
    "team": "BOS",
@@ -73,11 +59,12 @@
     "SF"
    ],
    "inj": null,
-   "week_value": 34.8,
-   "games": 1
+   "locked_fp": 41.5,
+   "week_value": 41.5,
+   "games": 0
   },
   {
-   "slot": "F",
+   "slot": "PF",
    "pid": "1934",
    "name": "Isaiah Hartenstein",
    "team": "OKC",
@@ -87,6 +74,19 @@
    ],
    "inj": null,
    "week_value": 22.0,
+   "games": 1
+  },
+  {
+   "slot": "F",
+   "pid": "1961",
+   "name": "Duncan Robinson",
+   "team": "DET",
+   "fpos": [
+    "SF",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 14.1,
    "games": 1
   },
   {
@@ -116,19 +116,20 @@
   },
   {
    "slot": "UTIL",
-   "pid": "1961",
-   "name": "Duncan Robinson",
-   "team": "DET",
+   "pid": "2181",
+   "name": "Deni Avdija",
+   "team": "POR",
    "fpos": [
+    "PF",
     "SF",
     "SG"
    ],
    "inj": null,
-   "week_value": 14.1,
+   "week_value": 31.5,
    "games": 1
   }
  ],
- "lineup_total_value": 218.0,
+ "lineup_total_value": 224.7,
  "bench": [
   {
    "pid": "1350",

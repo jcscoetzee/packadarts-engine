@@ -3,7 +3,7 @@
  "planning_week": 9,
  "current_week": 9,
  "us_date": "2026-12-20",
- "snapshot": "2026-12-20T06:00:18Z",
+ "snapshot": "2026-12-20T13:09:04Z",
  "week_dates": [
   "2026-12-14",
   "2026-12-20"
@@ -39,15 +39,15 @@
   },
   {
    "slot": "G",
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
+   "pid": "1972",
+   "name": "De'Anthony Melton",
+   "team": "GSW",
    "fpos": [
     "PG",
     "SG"
    ],
-   "inj": null,
-   "week_value": 19.0,
+   "inj": "GTD",
+   "week_value": 10.9,
    "games": 1
   },
   {
@@ -60,9 +60,8 @@
     "SF"
    ],
    "inj": null,
-   "locked_fp": 41.5,
-   "week_value": 41.5,
-   "games": 0
+   "week_value": 34.8,
+   "games": 1
   },
   {
    "slot": "PF",
@@ -104,19 +103,6 @@
   },
   {
    "slot": "UTIL",
-   "pid": "1972",
-   "name": "De'Anthony Melton",
-   "team": "GSW",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
-   "inj": "DTD",
-   "week_value": 13.6,
-   "games": 1
-  },
-  {
-   "slot": "UTIL",
    "pid": "2157",
    "name": "Immanuel Quickley",
    "team": "TOR",
@@ -127,9 +113,22 @@
    "inj": null,
    "week_value": 23.4,
    "games": 1
+  },
+  {
+   "slot": "UTIL",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "fpos": [
+    "PG",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 19.0,
+   "games": 1
   }
  ],
- "lineup_total_value": 221.0,
+ "lineup_total_value": 211.6,
  "bench": [
   {
    "pid": "1054",
@@ -342,28 +341,6 @@
    "kind": "hold"
   },
   {
-   "pid": "2488",
-   "name": "Gui Santos",
-   "team": "GSW",
-   "fpos": [
-    "PF",
-    "SF"
-   ],
-   "inj": "DTD",
-   "week_value": 10.9,
-   "games_this_week": 1,
-   "next_week_value": 20.4,
-   "games_next_week": 4,
-   "ros_week_value": 20.5,
-   "age": 24,
-   "years_exp": 3,
-   "gain_ros_per_week": 10.8,
-   "gain_this_week": 10.9,
-   "suggested_bid": 48,
-   "budget_left": 373,
-   "kind": "hold"
-  },
-  {
    "pid": "1999",
    "name": "Max Strus",
    "team": "LAC",
@@ -492,6 +469,28 @@
    "gain_ros_per_week": 8.5,
    "gain_this_week": 12.3,
    "suggested_bid": 38,
+   "budget_left": 373,
+   "kind": "hold"
+  },
+  {
+   "pid": "2488",
+   "name": "Gui Santos",
+   "team": "GSW",
+   "fpos": [
+    "PF",
+    "SF"
+   ],
+   "inj": "GTD",
+   "week_value": 8.7,
+   "games_this_week": 1,
+   "next_week_value": 19.8,
+   "games_next_week": 4,
+   "ros_week_value": 20.5,
+   "age": 24,
+   "years_exp": 3,
+   "gain_ros_per_week": 10.8,
+   "gain_this_week": 8.7,
+   "suggested_bid": 48,
    "budget_left": 373,
    "kind": "hold"
   }
@@ -691,7 +690,7 @@
    "lock_efficiency": 0.917,
    "top9_ros_value": 294.2,
    "depth_10_14": 135.2,
-   "avg_age": 25.2,
+   "avg_age": 25.4,
    "waiver_budget_used": 0
   },
   {

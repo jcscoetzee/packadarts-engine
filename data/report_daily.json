@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 9,
  "us_date": "2026-12-20",
- "snapshot": "2026-12-20T13:09:04Z",
+ "snapshot": "2026-12-21T00:19:44Z",
  "matchup": {
   "opponent_roster": 11,
   "opponent": "Drink Booz Drive Carrs",
-  "my_points_now": 256.5,
-  "opp_points_now": 289.5,
-  "my_expected_final": 286.7,
-  "opp_expected_final": 289.5,
-  "p_win_now": 0.409
+  "my_points_now": 240.0,
+  "opp_points_now": 322.0,
+  "my_expected_final": 269.1,
+  "opp_expected_final": 322.0,
+  "p_win_now": 0.0
  },
  "starters": [
   {
@@ -75,10 +75,10 @@
    "p_improve_if_pass": 0.256,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-20",
-   "winprob_lock": 0.45,
-   "winprob_pass": 0.255,
+   "winprob_lock": 0.0,
+   "winprob_pass": 0.0,
    "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "SF",
@@ -107,10 +107,10 @@
    "p_improve_if_pass": 0.062,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-20",
-   "winprob_lock": 0.451,
-   "winprob_pass": 0.14,
+   "winprob_lock": 0.0,
+   "winprob_pass": 0.0,
    "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "PF",
@@ -120,29 +120,17 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 21.0,
-   "games_remaining": [
-    {
-     "date": "2026-12-20",
-     "opp": "ATL",
-     "home": false
-    }
-   ],
-   "dist_mean": 23.9,
+   "counted": 9.0,
+   "games_remaining": [],
+   "dist_mean": 23.0,
    "dist_sd": 9.4,
-   "continuation_value": 22.0,
+   "continuation_value": null,
    "latest_game": {
-    "date": "2026-12-18",
-    "opp": "CHA",
-    "fp": 21.0
+    "date": "2026-12-20",
+    "opp": "ATL",
+    "fp": 9.0
    },
-   "p_improve_if_pass": 0.573,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-20",
-   "winprob_lock": 0.364,
-   "winprob_pass": 0.441,
-   "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "decision": "FINAL"
   },
   {
    "slot": "F",
@@ -168,13 +156,13 @@
     "opp": "CLE",
     "fp": 13.5
    },
-   "p_improve_if_pass": 0.568,
+   "p_improve_if_pass": 0.531,
    "ev_verdict": "PASS",
    "deadline": "2026-12-20",
-   "winprob_lock": 0.349,
-   "winprob_pass": 0.446,
+   "winprob_lock": 0.0,
+   "winprob_pass": 0.0,
    "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "C",
@@ -200,13 +188,13 @@
     "opp": "POR",
     "fp": 28.5
    },
-   "p_improve_if_pass": 0.226,
+   "p_improve_if_pass": 0.244,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-20",
-   "winprob_lock": 0.42,
-   "winprob_pass": 0.287,
+   "winprob_lock": 0.0,
+   "winprob_pass": 0.0,
    "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "UTIL",
@@ -232,13 +220,13 @@
     "opp": "MEM",
     "fp": 29.0
    },
-   "p_improve_if_pass": 0.076,
+   "p_improve_if_pass": 0.104,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-20",
-   "winprob_lock": 0.455,
-   "winprob_pass": 0.139,
+   "winprob_lock": 0.0,
+   "winprob_pass": 0.0,
    "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "UTIL",
@@ -248,29 +236,17 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 31.0,
-   "games_remaining": [
-    {
-     "date": "2026-12-20",
-     "opp": "HOU",
-     "home": true
-    }
-   ],
+   "counted": 26.5,
+   "games_remaining": [],
    "dist_mean": 25.9,
-   "dist_sd": 9.3,
-   "continuation_value": 23.4,
+   "dist_sd": 9.1,
+   "continuation_value": null,
    "latest_game": {
-    "date": "2026-12-18",
-    "opp": "GSW",
-    "fp": 31.0
+    "date": "2026-12-20",
+    "opp": "HOU",
+    "fp": 26.5
    },
-   "p_improve_if_pass": 0.26,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-12-20",
-   "winprob_lock": 0.447,
-   "winprob_pass": 0.297,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "decision": "FINAL"
   }
  ],
  "opponent_starters": [
@@ -287,10 +263,10 @@
    "slot": "SG",
    "pid": "2303",
    "name": "Bones Hyland",
-   "state": "open",
-   "counted": 11.5,
+   "state": "locked",
+   "counted": 32.5,
    "games_remaining": 0,
-   "inj": null
+   "inj": "DTD"
   },
   {
    "slot": "G",
@@ -307,24 +283,24 @@
    "name": "Cedric Coward",
    "state": "locked",
    "counted": 58.0,
-   "games_remaining": 1,
+   "games_remaining": 0,
    "inj": null
   },
   {
    "slot": "PF",
    "pid": "1739",
    "name": "Domantas Sabonis",
-   "state": "open",
+   "state": "locked",
    "counted": 44.5,
-   "games_remaining": 1,
+   "games_remaining": 0,
    "inj": null
   },
   {
    "slot": "F",
    "pid": "2036",
    "name": "Naz Reid",
-   "state": "locked",
-   "counted": 25.5,
+   "state": "open",
+   "counted": 39.5,
    "games_remaining": 0,
    "inj": null
   },
@@ -351,37 +327,19 @@
    "pid": "1913",
    "name": "Miles Bridges",
    "state": "open",
-   "counted": 29.5,
-   "games_remaining": 1,
+   "counted": 27.0,
+   "games_remaining": 0,
    "inj": null
   }
  ],
  "swaps": [
   {
-   "slot": "PF",
-   "out": "1934",
-   "out_name": "Isaiah Hartenstein",
-   "in": "1822",
-   "in_name": "Jayson Tatum",
-   "gain": 32.5,
-   "in_games_remaining": 1
-  },
-  {
    "slot": "F",
    "out": "1961",
    "out_name": "Duncan Robinson",
-   "in": "1934",
-   "in_name": "Isaiah Hartenstein",
-   "gain": 7.8,
-   "in_games_remaining": 1
-  },
-  {
-   "slot": "UTIL",
-   "out": "1972",
-   "out_name": "De'Anthony Melton",
-   "in": "2157",
-   "in_name": "Immanuel Quickley",
-   "gain": 2.0,
+   "in": "1822",
+   "in_name": "Jayson Tatum",
+   "gain": 40.4,
    "in_games_remaining": 1
   }
  ],
@@ -389,7 +347,7 @@
   {
    "pid": "1054",
    "name": "Kyrie Irving",
-   "status": "Out",
+   "status": "DTD",
    "part": "Knee",
    "starter": false
   },
@@ -431,7 +389,7 @@
   {
    "pid": "2256",
    "name": "Miles McBride",
-   "status": "DTD",
+   "status": "Out",
    "part": "Groin",
    "starter": false
   },

@@ -1,16 +1,16 @@
 {
  "mode": "daily",
- "week": 9,
+ "week": 10,
  "us_date": "2026-12-21",
- "snapshot": "2026-12-21T07:02:17Z",
+ "snapshot": "2026-12-21T16:48:26Z",
  "matchup": {
-  "opponent_roster": 11,
-  "opponent": "Drink Booz Drive Carrs",
-  "my_points_now": 271.0,
-  "opp_points_now": 328.0,
-  "my_expected_final": 300.0,
-  "opp_expected_final": 328.0,
-  "p_win_now": 0.0
+  "opponent_roster": 2,
+  "opponent": "BigMac23",
+  "my_points_now": 0.0,
+  "opp_points_now": 0.0,
+  "my_expected_final": 272.8,
+  "opp_expected_final": 245.0,
+  "p_win_now": 0.745
  },
  "starters": [
   {
@@ -20,13 +20,34 @@
    "team": "DEN",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 47.0,
-   "games_remaining": [],
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-12-21",
+     "opp": "LAC",
+     "home": false
+    },
+    {
+     "date": "2026-12-23",
+     "opp": "LAL",
+     "home": false
+    },
+    {
+     "date": "2026-12-25",
+     "opp": "GSW",
+     "home": false
+    },
+    {
+     "date": "2026-12-27",
+     "opp": "IND",
+     "home": true
+    }
+   ],
    "dist_mean": 36.0,
    "dist_sd": 12.3,
-   "locked_fp": 47.0,
-   "locked_game": "2026-12-17"
+   "continuation_value": 44.6,
+   "decision": "WAIT"
   },
   {
    "slot": "SG",
@@ -35,13 +56,34 @@
    "team": "POR",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 32.5,
-   "games_remaining": [],
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-12-21",
+     "opp": "BKN",
+     "home": false
+    },
+    {
+     "date": "2026-12-23",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "date": "2026-12-26",
+     "opp": "WAS",
+     "home": false
+    },
+    {
+     "date": "2026-12-27",
+     "opp": "DET",
+     "home": false
+    }
+   ],
    "dist_mean": 34.2,
    "dist_sd": 9.7,
-   "locked_fp": 32.5,
-   "locked_game": "2026-12-15"
+   "continuation_value": 40.1,
+   "decision": "WAIT"
   },
   {
    "slot": "G",
@@ -51,17 +93,23 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 34.0,
-   "games_remaining": [],
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-12-23",
+     "opp": "POR",
+     "home": true
+    },
+    {
+     "date": "2026-12-25",
+     "opp": "MIA",
+     "home": true
+    }
+   ],
    "dist_mean": 26.0,
    "dist_sd": 10.1,
-   "continuation_value": null,
-   "latest_game": {
-    "date": "2026-12-20",
-    "opp": "DET",
-    "fp": 34.0
-   },
-   "decision": "FINAL"
+   "continuation_value": 27.1,
+   "decision": "WAIT"
   },
   {
    "slot": "SF",
@@ -70,13 +118,24 @@
    "team": "BOS",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 54.5,
-   "games_remaining": [],
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-12-23",
+     "opp": "POR",
+     "home": true
+    },
+    {
+     "date": "2026-12-25",
+     "opp": "MIA",
+     "home": true
+    }
+   ],
    "dist_mean": 38.4,
    "dist_sd": 10.3,
-   "locked_fp": 54.5,
-   "locked_game": "2026-12-18"
+   "continuation_value": 40.6,
+   "decision": "WAIT"
   },
   {
    "slot": "PF",
@@ -86,17 +145,33 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 31.0,
-   "games_remaining": [],
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-12-22",
+     "opp": "DET",
+     "home": true
+    },
+    {
+     "date": "2026-12-23",
+     "opp": "NOP",
+     "home": false
+    },
+    {
+     "date": "2026-12-25",
+     "opp": "MIN",
+     "home": false
+    },
+    {
+     "date": "2026-12-27",
+     "opp": "HOU",
+     "home": false
+    }
+   ],
    "dist_mean": 24.2,
    "dist_sd": 9.4,
-   "continuation_value": null,
-   "latest_game": {
-    "date": "2026-12-20",
-    "opp": "ATL",
-    "fp": 31.0
-   },
-   "decision": "FINAL"
+   "continuation_value": 30.3,
+   "decision": "WAIT"
   },
   {
    "slot": "F",
@@ -106,17 +181,33 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 26.0,
-   "games_remaining": [],
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-12-22",
+     "opp": "OKC",
+     "home": false
+    },
+    {
+     "date": "2026-12-23",
+     "opp": "ATL",
+     "home": false
+    },
+    {
+     "date": "2026-12-26",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "date": "2026-12-27",
+     "opp": "POR",
+     "home": true
+    }
+   ],
    "dist_mean": 18.6,
    "dist_sd": 7.3,
-   "continuation_value": null,
-   "latest_game": {
-    "date": "2026-12-20",
-    "opp": "BOS",
-    "fp": 26.0
-   },
-   "decision": "FINAL"
+   "continuation_value": 22.2,
+   "decision": "WAIT"
   },
   {
    "slot": "C",
@@ -125,13 +216,34 @@
    "team": "IND",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 15.0,
-   "games_remaining": [],
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-12-21",
+     "opp": "LAL",
+     "home": false
+    },
+    {
+     "date": "2026-12-23",
+     "opp": "PHX",
+     "home": false
+    },
+    {
+     "date": "2026-12-26",
+     "opp": "UTA",
+     "home": false
+    },
+    {
+     "date": "2026-12-27",
+     "opp": "DEN",
+     "home": false
+    }
+   ],
    "dist_mean": 23.5,
    "dist_sd": 9.3,
-   "locked_fp": 15.0,
-   "locked_game": "2026-12-16"
+   "continuation_value": 28.8,
+   "decision": "WAIT"
   },
   {
    "slot": "UTIL",
@@ -142,16 +254,32 @@
    "inj_part": "Knee",
    "state": "open",
    "counted": 0.0,
-   "games_remaining": [],
+   "games_remaining": [
+    {
+     "date": "2026-12-22",
+     "opp": "DAL",
+     "home": true
+    },
+    {
+     "date": "2026-12-23",
+     "opp": "LAC",
+     "home": false
+    },
+    {
+     "date": "2026-12-25",
+     "opp": "DEN",
+     "home": true
+    },
+    {
+     "date": "2026-12-27",
+     "opp": "MIN",
+     "home": true
+    }
+   ],
    "dist_mean": 18.1,
    "dist_sd": 9.0,
-   "continuation_value": null,
-   "latest_game": {
-    "date": "2026-12-14",
-    "opp": "MEM",
-    "fp": 29.0
-   },
-   "decision": "FINAL"
+   "continuation_value": 8.4,
+   "decision": "WAIT"
   },
   {
    "slot": "UTIL",
@@ -160,99 +288,152 @@
    "team": "TOR",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 31.0,
-   "games_remaining": [],
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": [
+    {
+     "date": "2026-12-22",
+     "opp": "WAS",
+     "home": false
+    },
+    {
+     "date": "2026-12-23",
+     "opp": "MEM",
+     "home": false
+    },
+    {
+     "date": "2026-12-26",
+     "opp": "ORL",
+     "home": false
+    }
+   ],
    "dist_mean": 25.9,
    "dist_sd": 9.1,
-   "locked_fp": 31.0,
-   "locked_game": "2026-12-18"
+   "continuation_value": 30.3,
+   "decision": "WAIT"
   }
  ],
  "opponent_starters": [
   {
    "slot": "PG",
-   "pid": "2305",
-   "name": "Jalen Suggs",
-   "state": "locked",
-   "counted": 47.0,
-   "games_remaining": 0,
+   "pid": "4737",
+   "name": "VJ Edgecombe",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": 4,
    "inj": null
   },
   {
    "slot": "SG",
-   "pid": "2303",
-   "name": "Bones Hyland",
-   "state": "locked",
-   "counted": 32.5,
-   "games_remaining": 0,
-   "inj": "DTD"
+   "pid": "4891",
+   "name": "Darius Acuff Jr.",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": 3,
+   "inj": null
   },
   {
    "slot": "G",
-   "pid": "2564",
-   "name": "Brandin Podziemski",
+   "pid": "2258",
+   "name": "Quentin Grimes",
    "state": "open",
-   "counted": 20.5,
-   "games_remaining": 0,
+   "counted": 0.0,
+   "games_remaining": 4,
    "inj": null
   },
   {
    "slot": "SF",
-   "pid": "4748",
-   "name": "Cedric Coward",
-   "state": "locked",
-   "counted": 58.0,
-   "games_remaining": 0,
+   "pid": "2285",
+   "name": "Trey Murphy III",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": 4,
    "inj": null
   },
   {
    "slot": "PF",
-   "pid": "1739",
-   "name": "Domantas Sabonis",
-   "state": "locked",
-   "counted": 44.5,
-   "games_remaining": 0,
-   "inj": null
+   "pid": "2032",
+   "name": "Nic Claxton",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": 3,
+   "inj": "GTD"
   },
   {
    "slot": "F",
-   "pid": "2036",
-   "name": "Naz Reid",
+   "pid": "2835",
+   "name": "Matas Buzelis",
    "state": "open",
-   "counted": 39.5,
-   "games_remaining": 0,
+   "counted": 0.0,
+   "games_remaining": 3,
    "inj": null
   },
   {
    "slot": "C",
-   "pid": "2441",
-   "name": "Walker Kessler",
-   "state": "locked",
-   "counted": 39.5,
-   "games_remaining": 0,
-   "inj": null
-  },
-  {
-   "slot": "UTIL",
-   "pid": "2620",
-   "name": "Scoot Henderson",
+   "pid": "2728",
+   "name": "Donovan Clingan",
    "state": "open",
-   "counted": 20.5,
-   "games_remaining": 0,
+   "counted": 0.0,
+   "games_remaining": 4,
    "inj": null
   },
   {
    "slot": "UTIL",
-   "pid": "1913",
-   "name": "Miles Bridges",
-   "state": "locked",
-   "counted": 26.0,
-   "games_remaining": 0,
+   "pid": "4883",
+   "name": "Brayden Burries",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": 3,
+   "inj": null
+  },
+  {
+   "slot": "UTIL",
+   "pid": "4744",
+   "name": "Egor D\u00ebmin",
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": 4,
    "inj": null
   }
  ],
- "swaps": [],
+ "swaps": [
+  {
+   "slot": "G",
+   "out": "1074",
+   "out_name": "Paul George",
+   "in": "2157",
+   "in_name": "Immanuel Quickley",
+   "gain": 3.2,
+   "in_games_remaining": 3
+  },
+  {
+   "slot": "PF",
+   "out": "1934",
+   "out_name": "Isaiah Hartenstein",
+   "in": "1822",
+   "in_name": "Jayson Tatum",
+   "gain": 10.3,
+   "in_games_remaining": 2
+  },
+  {
+   "slot": "F",
+   "out": "1961",
+   "out_name": "Duncan Robinson",
+   "in": "1934",
+   "in_name": "Isaiah Hartenstein",
+   "gain": 8.1,
+   "in_games_remaining": 4
+  },
+  {
+   "slot": "UTIL",
+   "out": "1972",
+   "out_name": "De'Anthony Melton",
+   "in": "1697",
+   "in_name": "Ivica Zubac",
+   "gain": 20.4,
+   "in_games_remaining": 4
+  }
+ ],
  "injuries": [
   {
    "pid": "1054",

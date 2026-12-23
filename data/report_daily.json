@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 10,
  "us_date": "2026-12-22",
- "snapshot": "2026-12-22T14:53:24Z",
+ "snapshot": "2026-12-23T01:11:37Z",
  "matchup": {
   "opponent_roster": 2,
   "opponent": "BigMac23",
-  "my_points_now": 81.5,
+  "my_points_now": 96.5,
   "opp_points_now": 133.0,
-  "my_expected_final": 256.0,
-  "opp_expected_final": 221.1,
-  "p_win_now": 0.822
+  "my_expected_final": 252.7,
+  "opp_expected_final": 241.7,
+  "p_win_now": 0.558
  },
  "starters": [
   {
@@ -86,8 +86,8 @@
    "p_improve_if_pass": 0.959,
    "ev_verdict": "PASS",
    "deadline": "2026-12-23",
-   "winprob_lock": 0.661,
-   "winprob_pass": 0.839,
+   "winprob_lock": 0.348,
+   "winprob_pass": 0.584,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   },
@@ -101,11 +101,6 @@
    "state": "open",
    "counted": 0.0,
    "games_remaining": [
-    {
-     "date": "2026-12-22",
-     "opp": "OKC",
-     "home": false
-    },
     {
      "date": "2026-12-23",
      "opp": "ATL",
@@ -124,7 +119,7 @@
    ],
    "dist_mean": 20.8,
    "dist_sd": 11.8,
-   "continuation_value": 29.0,
+   "continuation_value": 26.9,
    "decision": "WAIT"
   },
   {
@@ -164,8 +159,8 @@
    "p_improve_if_pass": 0.914,
    "ev_verdict": "PASS",
    "deadline": "2026-12-23",
-   "winprob_lock": 0.754,
-   "winprob_pass": 0.832,
+   "winprob_lock": 0.494,
+   "winprob_pass": 0.562,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   },
@@ -179,11 +174,6 @@
    "state": "open",
    "counted": 0.0,
    "games_remaining": [
-    {
-     "date": "2026-12-22",
-     "opp": "DET",
-     "home": true
-    },
     {
      "date": "2026-12-23",
      "opp": "NOP",
@@ -202,7 +192,7 @@
    ],
    "dist_mean": 24.2,
    "dist_sd": 9.4,
-   "continuation_value": 30.3,
+   "continuation_value": 28.4,
    "decision": "WAIT"
   },
   {
@@ -215,11 +205,6 @@
    "state": "open",
    "counted": 0.0,
    "games_remaining": [
-    {
-     "date": "2026-12-22",
-     "opp": "OKC",
-     "home": false
-    },
     {
      "date": "2026-12-23",
      "opp": "ATL",
@@ -238,7 +223,7 @@
    ],
    "dist_mean": 18.6,
    "dist_sd": 7.3,
-   "continuation_value": 22.2,
+   "continuation_value": 20.1,
    "decision": "WAIT"
   },
   {
@@ -246,8 +231,8 @@
    "pid": "1697",
    "name": "Ivica Zubac",
    "team": "IND",
-   "inj": null,
-   "inj_part": null,
+   "inj": "DTD",
+   "inj_part": "Ankle",
    "state": "open",
    "counted": 14.0,
    "games_remaining": [
@@ -269,17 +254,17 @@
    ],
    "dist_mean": 23.2,
    "dist_sd": 9.3,
-   "continuation_value": 26.8,
+   "continuation_value": 26.1,
    "latest_game": {
     "date": "2026-12-21",
     "opp": "LAL",
     "fp": 14.0
    },
-   "p_improve_if_pass": 0.898,
+   "p_improve_if_pass": 0.891,
    "ev_verdict": "PASS",
    "deadline": "2026-12-23",
-   "winprob_lock": 0.737,
-   "winprob_pass": 0.827,
+   "winprob_lock": 0.446,
+   "winprob_pass": 0.58,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   },
@@ -317,13 +302,13 @@
     "opp": "PHX",
     "fp": 31.0
    },
-   "p_improve_if_pass": 0.289,
+   "p_improve_if_pass": 0.294,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-23",
-   "winprob_lock": 0.811,
-   "winprob_pass": 0.802,
+   "winprob_lock": 0.59,
+   "winprob_pass": 0.559,
    "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   },
   {
    "slot": "UTIL",
@@ -333,13 +318,8 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 0.0,
+   "counted": 15.0,
    "games_remaining": [
-    {
-     "date": "2026-12-22",
-     "opp": "WAS",
-     "home": false
-    },
     {
      "date": "2026-12-23",
      "opp": "MEM",
@@ -351,10 +331,21 @@
      "home": false
     }
    ],
-   "dist_mean": 25.9,
+   "dist_mean": 25.3,
    "dist_sd": 9.1,
-   "continuation_value": 30.3,
-   "decision": "WAIT"
+   "continuation_value": 27.2,
+   "latest_game": {
+    "date": "2026-12-22",
+    "opp": "WAS",
+    "fp": 15.0
+   },
+   "p_improve_if_pass": 0.895,
+   "ev_verdict": "PASS",
+   "deadline": "2026-12-23",
+   "winprob_lock": 0.448,
+   "winprob_pass": 0.563,
+   "verdict": "PASS",
+   "verdict_basis": "win probability"
   }
  ],
  "opponent_starters": [
@@ -382,7 +373,7 @@
    "name": "Ausar Thompson",
    "state": "open",
    "counted": 0.0,
-   "games_remaining": 4,
+   "games_remaining": 3,
    "inj": null
   },
   {
@@ -392,7 +383,7 @@
    "state": "open",
    "counted": 0.0,
    "games_remaining": 3,
-   "inj": "Out"
+   "inj": null
   },
   {
    "slot": "PF",
@@ -447,44 +438,44 @@
    "out_name": "De'Anthony Melton",
    "in": "2776",
    "in_name": "Daniss Jenkins",
-   "gain": 6.1,
-   "in_games_remaining": 4
-  },
-  {
-   "slot": "PF",
-   "out": "1934",
-   "out_name": "Isaiah Hartenstein",
-   "in": "1822",
-   "in_name": "Jayson Tatum",
-   "gain": 10.3,
-   "in_games_remaining": 2
+   "gain": 4.0,
+   "in_games_remaining": 3
   },
   {
    "slot": "F",
    "out": "1961",
    "out_name": "Duncan Robinson",
-   "in": "1831",
-   "in_name": "OG Anunoby",
-   "gain": 6.1,
+   "in": "1934",
+   "in_name": "Isaiah Hartenstein",
+   "gain": 8.4,
    "in_games_remaining": 3
   },
   {
    "slot": "C",
    "out": "1697",
    "out_name": "Ivica Zubac",
-   "in": "1934",
-   "in_name": "Isaiah Hartenstein",
-   "gain": 3.5,
-   "in_games_remaining": 4
+   "in": "1350",
+   "in_name": "Rudy Gobert",
+   "gain": 4.9,
+   "in_games_remaining": 3
+  },
+  {
+   "slot": "UTIL",
+   "out": "1350",
+   "out_name": "Rudy Gobert",
+   "in": "1747",
+   "in_name": "Jamal Murray",
+   "gain": 10.9,
+   "in_games_remaining": 3
   },
   {
    "slot": "UTIL",
    "out": "2157",
    "out_name": "Immanuel Quickley",
-   "in": "1747",
-   "in_name": "Jamal Murray",
-   "gain": 11.6,
-   "in_games_remaining": 3
+   "in": "1822",
+   "in_name": "Jayson Tatum",
+   "gain": 13.3,
+   "in_games_remaining": 2
   }
  ],
  "injuries": [
@@ -501,6 +492,13 @@
    "status": "Out",
    "part": "Calf",
    "starter": false
+  },
+  {
+   "pid": "1697",
+   "name": "Ivica Zubac",
+   "status": "DTD",
+   "part": "Ankle",
+   "starter": true
   },
   {
    "pid": "1964",

@@ -1,16 +1,16 @@
 {
  "mode": "daily",
  "week": 10,
- "us_date": "2026-12-23",
- "snapshot": "2026-12-24T01:16:43Z",
+ "us_date": "2026-12-24",
+ "snapshot": "2026-12-24T14:45:07Z",
  "matchup": {
   "opponent_roster": 2,
   "opponent": "BigMac23",
-  "my_points_now": 97.0,
-  "opp_points_now": 97.5,
-  "my_expected_final": 255.5,
-  "opp_expected_final": 228.8,
-  "p_win_now": 0.71
+  "my_points_now": 316.5,
+  "opp_points_now": 239.0,
+  "my_expected_final": 326.3,
+  "opp_expected_final": 274.5,
+  "p_win_now": 0.967
  },
  "starters": [
   {
@@ -20,8 +20,8 @@
    "team": "TOR",
    "inj": null,
    "inj_part": null,
-   "state": "open",
-   "counted": 0.0,
+   "state": "locked",
+   "counted": 48.0,
    "games_remaining": [
     {
      "date": "2026-12-26",
@@ -29,21 +29,10 @@
      "home": false
     }
    ],
-   "dist_mean": 25.4,
-   "dist_sd": 10.7,
-   "continuation_value": 23.2,
-   "latest_game": {
-    "date": "2026-12-23",
-    "opp": "MEM",
-    "fp": 1.0
-   },
-   "p_improve_if_pass": 0.895,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-26",
-   "winprob_lock": 0.534,
-   "winprob_pass": 0.708,
-   "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "dist_mean": 26.3,
+   "dist_sd": 9.8,
+   "locked_fp": 48.0,
+   "locked_game": "2026-12-22"
   },
   {
    "slot": "SG",
@@ -53,13 +42,8 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 19.5,
+   "counted": 53.0,
    "games_remaining": [
-    {
-     "date": "2026-12-23",
-     "opp": "LAL",
-     "home": false
-    },
     {
      "date": "2026-12-25",
      "opp": "GSW",
@@ -71,20 +55,20 @@
      "home": true
     }
    ],
-   "dist_mean": 35.2,
-   "dist_sd": 12.4,
-   "continuation_value": 41.9,
+   "dist_mean": 35.7,
+   "dist_sd": 12.6,
+   "continuation_value": 39.1,
    "latest_game": {
-    "date": "2026-12-21",
-    "opp": "LAC",
-    "fp": 19.5
+    "date": "2026-12-23",
+    "opp": "LAL",
+    "fp": 53.0
    },
-   "p_improve_if_pass": 0.958,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-23",
-   "winprob_lock": 0.538,
-   "winprob_pass": 0.728,
-   "verdict": "PASS",
+   "p_improve_if_pass": 0.107,
+   "ev_verdict": "LOCK",
+   "deadline": "2026-12-25",
+   "winprob_lock": 0.967,
+   "winprob_pass": 0.894,
+   "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
   {
@@ -115,82 +99,13 @@
   },
   {
    "slot": "SF",
-   "pid": "1822",
-   "name": "Jayson Tatum",
-   "team": "BOS",
-   "inj": null,
-   "inj_part": null,
-   "state": "open",
-   "counted": 7.5,
-   "games_remaining": [
-    {
-     "date": "2026-12-25",
-     "opp": "MIA",
-     "home": true
-    }
-   ],
-   "dist_mean": 37.0,
-   "dist_sd": 11.5,
-   "continuation_value": 33.8,
-   "latest_game": {
-    "date": "2026-12-23",
-    "opp": "POR",
-    "fp": 7.5
-   },
-   "p_improve_if_pass": 0.899,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-25",
-   "winprob_lock": 0.482,
-   "winprob_pass": 0.722,
-   "verdict": "PASS",
-   "verdict_basis": "win probability"
-  },
-  {
-   "slot": "PF",
-   "pid": "1934",
-   "name": "Isaiah Hartenstein",
-   "team": "OKC",
-   "inj": null,
-   "inj_part": null,
-   "state": "open",
-   "counted": 4.5,
-   "games_remaining": [
-    {
-     "date": "2026-12-25",
-     "opp": "MIN",
-     "home": false
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "HOU",
-     "home": false
-    }
-   ],
-   "dist_mean": 23.7,
-   "dist_sd": 9.6,
-   "continuation_value": 26.0,
-   "latest_game": {
-    "date": "2026-12-23",
-    "opp": "NOP",
-    "fp": 7.5
-   },
-   "p_improve_if_pass": 0.956,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-25",
-   "winprob_lock": 0.582,
-   "winprob_pass": 0.708,
-   "verdict": "PASS",
-   "verdict_basis": "win probability"
-  },
-  {
-   "slot": "F",
    "pid": "2181",
    "name": "Deni Avdija",
    "team": "POR",
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 10.5,
+   "counted": 44.5,
    "games_remaining": [
     {
      "date": "2026-12-26",
@@ -203,20 +118,89 @@
      "home": false
     }
    ],
-   "dist_mean": 32.5,
-   "dist_sd": 10.7,
-   "continuation_value": 34.6,
+   "dist_mean": 34.2,
+   "dist_sd": 10.2,
+   "continuation_value": 36.0,
    "latest_game": {
     "date": "2026-12-23",
     "opp": "BOS",
-    "fp": 9.5
+    "fp": 44.5
    },
-   "p_improve_if_pass": 0.967,
-   "ev_verdict": "PASS",
+   "p_improve_if_pass": 0.166,
+   "ev_verdict": "LOCK",
    "deadline": "2026-12-26",
-   "winprob_lock": 0.516,
-   "winprob_pass": 0.719,
-   "verdict": "PASS",
+   "winprob_lock": 0.969,
+   "winprob_pass": 0.934,
+   "verdict": "LOCK",
+   "verdict_basis": "win probability"
+  },
+  {
+   "slot": "PF",
+   "pid": "1934",
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
+   "inj": null,
+   "inj_part": null,
+   "state": "open",
+   "counted": 34.0,
+   "games_remaining": [
+    {
+     "date": "2026-12-25",
+     "opp": "MIN",
+     "home": false
+    },
+    {
+     "date": "2026-12-27",
+     "opp": "HOU",
+     "home": false
+    }
+   ],
+   "dist_mean": 25.0,
+   "dist_sd": 9.5,
+   "continuation_value": 27.3,
+   "latest_game": {
+    "date": "2026-12-23",
+    "opp": "NOP",
+    "fp": 34.0
+   },
+   "p_improve_if_pass": 0.151,
+   "ev_verdict": "LOCK",
+   "deadline": "2026-12-25",
+   "winprob_lock": 0.97,
+   "winprob_pass": 0.942,
+   "verdict": "LOCK",
+   "verdict_basis": "win probability"
+  },
+  {
+   "slot": "F",
+   "pid": "1822",
+   "name": "Jayson Tatum",
+   "team": "BOS",
+   "inj": null,
+   "inj_part": null,
+   "state": "open",
+   "counted": 25.0,
+   "games_remaining": [
+    {
+     "date": "2026-12-25",
+     "opp": "MIA",
+     "home": true
+    }
+   ],
+   "dist_mean": 38.1,
+   "dist_sd": 10.5,
+   "continuation_value": 34.8,
+   "latest_game": {
+    "date": "2026-12-23",
+    "opp": "POR",
+    "fp": 25.0
+   },
+   "p_improve_if_pass": 0.823,
+   "ev_verdict": "PASS",
+   "deadline": "2026-12-25",
+   "winprob_lock": 0.976,
+   "winprob_pass": 0.965,
+   "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
   {
@@ -226,8 +210,8 @@
    "team": "MIN",
    "inj": null,
    "inj_part": null,
-   "state": "open",
-   "counted": 4.0,
+   "state": "locked",
+   "counted": 31.0,
    "games_remaining": [
     {
      "date": "2026-12-25",
@@ -240,21 +224,10 @@
      "home": false
     }
    ],
-   "dist_mean": 23.4,
-   "dist_sd": 9.1,
-   "continuation_value": 25.9,
-   "latest_game": {
-    "date": "2026-12-23",
-    "opp": "MIL",
-    "fp": 4.0
-   },
-   "p_improve_if_pass": 0.953,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-25",
-   "winprob_lock": 0.53,
-   "winprob_pass": 0.716,
-   "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "dist_mean": 25.5,
+   "dist_sd": 9.9,
+   "locked_fp": 31.0,
+   "locked_game": "2026-12-21"
   },
   {
    "slot": "UTIL",
@@ -264,7 +237,7 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 9.0,
+   "counted": 21.5,
    "games_remaining": [
     {
      "date": "2026-12-25",
@@ -272,20 +245,20 @@
      "home": true
     }
    ],
-   "dist_mean": 25.1,
-   "dist_sd": 10.4,
-   "continuation_value": 20.8,
+   "dist_mean": 26.0,
+   "dist_sd": 10.1,
+   "continuation_value": 21.6,
    "latest_game": {
     "date": "2026-12-23",
     "opp": "POR",
-    "fp": 8.5
+    "fp": 21.5
    },
-   "p_improve_if_pass": 0.778,
+   "p_improve_if_pass": 0.525,
    "ev_verdict": "PASS",
    "deadline": "2026-12-25",
-   "winprob_lock": 0.628,
-   "winprob_pass": 0.723,
-   "verdict": "PASS",
+   "winprob_lock": 0.985,
+   "winprob_pass": 0.969,
+   "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
   {
@@ -295,8 +268,8 @@
    "team": "DET",
    "inj": null,
    "inj_part": null,
-   "state": "open",
-   "counted": 11.5,
+   "state": "locked",
+   "counted": 29.0,
    "games_remaining": [
     {
      "date": "2026-12-26",
@@ -311,19 +284,8 @@
    ],
    "dist_mean": 18.6,
    "dist_sd": 7.4,
-   "continuation_value": 18.2,
-   "latest_game": {
-    "date": "2026-12-23",
-    "opp": "ATL",
-    "fp": 11.5
-   },
-   "p_improve_if_pass": 0.818,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-26",
-   "winprob_lock": 0.654,
-   "winprob_pass": 0.73,
-   "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "locked_fp": 29.0,
+   "locked_game": "2026-12-22"
   }
  ],
  "opponent_starters": [
@@ -332,7 +294,7 @@
    "pid": "4737",
    "name": "VJ Edgecombe",
    "state": "open",
-   "counted": 4.5,
+   "counted": 6.0,
    "games_remaining": 2,
    "inj": null
   },
@@ -341,8 +303,8 @@
    "pid": "4891",
    "name": "Darius Acuff Jr.",
    "state": "open",
-   "counted": 19.0,
-   "games_remaining": 2,
+   "counted": 38.0,
+   "games_remaining": 1,
    "inj": null
   },
   {
@@ -350,7 +312,7 @@
    "pid": "2574",
    "name": "Amen Thompson",
    "state": "open",
-   "counted": 3.5,
+   "counted": 25.0,
    "games_remaining": 1,
    "inj": null
   },
@@ -358,8 +320,8 @@
    "slot": "SF",
    "pid": "2566",
    "name": "Ausar Thompson",
-   "state": "open",
-   "counted": 10.0,
+   "state": "locked",
+   "counted": 35.5,
    "games_remaining": 2,
    "inj": null
   },
@@ -368,7 +330,7 @@
    "pid": "2032",
    "name": "Nic Claxton",
    "state": "open",
-   "counted": 5.5,
+   "counted": 20.5,
    "games_remaining": 1,
    "inj": null
   },
@@ -377,7 +339,7 @@
    "pid": "1752",
    "name": "Lauri Markkanen",
    "state": "open",
-   "counted": 8.5,
+   "counted": 39.5,
    "games_remaining": 2,
    "inj": null
   },
@@ -385,9 +347,9 @@
    "slot": "C",
    "pid": "4885",
    "name": "Morez Johnson Jr.",
-   "state": "open",
+   "state": "locked",
    "counted": 33.5,
-   "games_remaining": 2,
+   "games_remaining": 1,
    "inj": null
   },
   {
@@ -395,7 +357,7 @@
    "pid": "2728",
    "name": "Donovan Clingan",
    "state": "open",
-   "counted": 6.0,
+   "counted": 23.0,
    "games_remaining": 2,
    "inj": null
   },
@@ -404,7 +366,7 @@
    "pid": "2449",
    "name": "Dyson Daniels",
    "state": "open",
-   "counted": 7.0,
+   "counted": 18.0,
    "games_remaining": 2,
    "inj": null
   }
@@ -414,19 +376,10 @@
    "slot": "UTIL",
    "out": "1074",
    "out_name": "Paul George",
-   "in": "1697",
-   "in_name": "Ivica Zubac",
-   "gain": 6.0,
-   "in_games_remaining": 3
-  },
-  {
-   "slot": "UTIL",
-   "out": "1961",
-   "out_name": "Duncan Robinson",
-   "in": "1831",
-   "in_name": "OG Anunoby",
-   "gain": 6.7,
-   "in_games_remaining": 2
+   "in": "1822",
+   "in_name": "Jayson Tatum",
+   "gain": 13.2,
+   "in_games_remaining": 1
   }
  ],
  "injuries": [

@@ -3,7 +3,7 @@
  "planning_week": 10,
  "current_week": 10,
  "us_date": "2026-12-24",
- "snapshot": "2026-12-24T14:45:07Z",
+ "snapshot": "2026-12-25T01:12:36Z",
  "week_dates": [
   "2026-12-21",
   "2026-12-27"
@@ -38,33 +38,6 @@
   },
   {
    "slot": "G",
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
-   "inj": null,
-   "locked_fp": 30.5,
-   "week_value": 30.5,
-   "games": 0
-  },
-  {
-   "slot": "SF",
-   "pid": "1822",
-   "name": "Jayson Tatum",
-   "team": "BOS",
-   "fpos": [
-    "PF",
-    "SF"
-   ],
-   "inj": null,
-   "week_value": 34.8,
-   "games": 1
-  },
-  {
-   "slot": "PF",
    "pid": "2181",
    "name": "Deni Avdija",
    "team": "POR",
@@ -78,7 +51,7 @@
    "games": 2
   },
   {
-   "slot": "F",
+   "slot": "SF",
    "pid": "1831",
    "name": "OG Anunoby",
    "team": "NYK",
@@ -88,6 +61,32 @@
    ],
    "inj": null,
    "week_value": 25.3,
+   "games": 2
+  },
+  {
+   "slot": "PF",
+   "pid": "1822",
+   "name": "Jayson Tatum",
+   "team": "BOS",
+   "fpos": [
+    "PF",
+    "SF"
+   ],
+   "inj": null,
+   "week_value": 34.8,
+   "games": 1
+  },
+  {
+   "slot": "F",
+   "pid": "1934",
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
+   "fpos": [
+    "C",
+    "PF"
+   ],
+   "inj": null,
+   "week_value": 27.3,
    "games": 2
   },
   {
@@ -105,15 +104,15 @@
   },
   {
    "slot": "UTIL",
-   "pid": "1934",
-   "name": "Isaiah Hartenstein",
-   "team": "OKC",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
    "fpos": [
-    "C",
-    "PF"
+    "PG",
+    "SG"
    ],
    "inj": null,
-   "week_value": 27.3,
+   "week_value": 24.0,
    "games": 2
   },
   {
@@ -131,7 +130,7 @@
    "games": 0
   }
  ],
- "lineup_total_value": 301.0,
+ "lineup_total_value": 294.5,
  "bench": [
   {
    "pid": "4762",
@@ -144,7 +143,7 @@
    "inj": "Out",
    "week_value": 0.0,
    "games": 2,
-   "age": 20,
+   "age": 21,
    "years_exp": 0
   },
   {
@@ -504,7 +503,7 @@
    "name": "Thomas Sorber",
    "ros_week_value": 0.0,
    "week_value": 0.0,
-   "age": 20,
+   "age": 21,
    "years_exp": 0,
    "inj": "Out"
   },

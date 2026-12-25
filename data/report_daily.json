@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 10,
  "us_date": "2026-12-24",
- "snapshot": "2026-12-24T14:45:07Z",
+ "snapshot": "2026-12-25T01:12:36Z",
  "matchup": {
   "opponent_roster": 2,
   "opponent": "BigMac23",
-  "my_points_now": 316.5,
-  "opp_points_now": 239.0,
-  "my_expected_final": 326.3,
-  "opp_expected_final": 274.5,
-  "p_win_now": 0.967
+  "my_points_now": 302.0,
+  "opp_points_now": 217.5,
+  "my_expected_final": 319.0,
+  "opp_expected_final": 270.1,
+  "p_win_now": 0.95
  },
  "starters": [
   {
@@ -66,8 +66,8 @@
    "p_improve_if_pass": 0.107,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-25",
-   "winprob_lock": 0.967,
-   "winprob_pass": 0.894,
+   "winprob_lock": 0.941,
+   "winprob_pass": 0.867,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -78,8 +78,8 @@
    "team": "DET",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 30.5,
+   "state": "open",
+   "counted": 16.0,
    "games_remaining": [
     {
      "date": "2026-12-26",
@@ -94,8 +94,19 @@
    ],
    "dist_mean": 20.9,
    "dist_sd": 11.7,
-   "locked_fp": 30.5,
-   "locked_game": "2026-12-22"
+   "continuation_value": 24.0,
+   "latest_game": {
+    "date": "2026-12-23",
+    "opp": "ATL",
+    "fp": 16.0
+   },
+   "p_improve_if_pass": 0.81,
+   "ev_verdict": "PASS",
+   "deadline": "2026-12-26",
+   "winprob_lock": 0.934,
+   "winprob_pass": 0.948,
+   "verdict": "PASS",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "SF",
@@ -126,11 +137,11 @@
     "opp": "BOS",
     "fp": 44.5
    },
-   "p_improve_if_pass": 0.166,
+   "p_improve_if_pass": 0.181,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-26",
-   "winprob_lock": 0.969,
-   "winprob_pass": 0.934,
+   "winprob_lock": 0.935,
+   "winprob_pass": 0.898,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -166,8 +177,8 @@
    "p_improve_if_pass": 0.151,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-25",
-   "winprob_lock": 0.97,
-   "winprob_pass": 0.942,
+   "winprob_lock": 0.955,
+   "winprob_pass": 0.913,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -195,13 +206,13 @@
     "opp": "POR",
     "fp": 25.0
    },
-   "p_improve_if_pass": 0.823,
+   "p_improve_if_pass": 0.83,
    "ev_verdict": "PASS",
    "deadline": "2026-12-25",
-   "winprob_lock": 0.976,
-   "winprob_pass": 0.965,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "winprob_lock": 0.946,
+   "winprob_pass": 0.951,
+   "verdict": "PASS",
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "C",
@@ -253,13 +264,13 @@
     "opp": "POR",
     "fp": 21.5
    },
-   "p_improve_if_pass": 0.525,
+   "p_improve_if_pass": 0.526,
    "ev_verdict": "PASS",
    "deadline": "2026-12-25",
-   "winprob_lock": 0.985,
-   "winprob_pass": 0.969,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "winprob_lock": 0.964,
+   "winprob_pass": 0.956,
+   "verdict": "PASS",
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "UTIL",
@@ -291,15 +302,6 @@
  "opponent_starters": [
   {
    "slot": "PG",
-   "pid": "4737",
-   "name": "VJ Edgecombe",
-   "state": "open",
-   "counted": 6.0,
-   "games_remaining": 2,
-   "inj": null
-  },
-  {
-   "slot": "SG",
    "pid": "4891",
    "name": "Darius Acuff Jr.",
    "state": "open",
@@ -308,12 +310,21 @@
    "inj": null
   },
   {
-   "slot": "G",
-   "pid": "2574",
-   "name": "Amen Thompson",
+   "slot": "SG",
+   "pid": "4737",
+   "name": "VJ Edgecombe",
    "state": "open",
-   "counted": 25.0,
-   "games_remaining": 1,
+   "counted": 6.0,
+   "games_remaining": 2,
+   "inj": null
+  },
+  {
+   "slot": "G",
+   "pid": "2258",
+   "name": "Quentin Grimes",
+   "state": "open",
+   "counted": 6.0,
+   "games_remaining": 2,
    "inj": null
   },
   {
@@ -329,8 +340,8 @@
    "slot": "PF",
    "pid": "2032",
    "name": "Nic Claxton",
-   "state": "open",
-   "counted": 20.5,
+   "state": "locked",
+   "counted": 30.0,
    "games_remaining": 1,
    "inj": null
   },
@@ -347,8 +358,8 @@
    "slot": "C",
    "pid": "4885",
    "name": "Morez Johnson Jr.",
-   "state": "locked",
-   "counted": 33.5,
+   "state": "open",
+   "counted": 21.5,
    "games_remaining": 1,
    "inj": null
   },
@@ -400,7 +411,7 @@
   {
    "pid": "1964",
    "name": "Donte DiVincenzo",
-   "status": "Out",
+   "status": "DTD",
    "part": "Achilles",
    "starter": false
   },

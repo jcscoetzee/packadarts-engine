@@ -2,8 +2,8 @@
  "mode": "weekly",
  "planning_week": 10,
  "current_week": 10,
- "us_date": "2026-12-24",
- "snapshot": "2026-12-25T01:12:36Z",
+ "us_date": "2026-12-25",
+ "snapshot": "2026-12-25T14:38:14Z",
  "week_dates": [
   "2026-12-21",
   "2026-12-27"
@@ -38,6 +38,33 @@
   },
   {
    "slot": "G",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "fpos": [
+    "PG",
+    "SG"
+   ],
+   "inj": null,
+   "locked_fp": 30.5,
+   "week_value": 30.5,
+   "games": 0
+  },
+  {
+   "slot": "SF",
+   "pid": "1822",
+   "name": "Jayson Tatum",
+   "team": "BOS",
+   "fpos": [
+    "PF",
+    "SF"
+   ],
+   "inj": null,
+   "week_value": 34.8,
+   "games": 1
+  },
+  {
+   "slot": "PF",
    "pid": "2181",
    "name": "Deni Avdija",
    "team": "POR",
@@ -51,7 +78,7 @@
    "games": 2
   },
   {
-   "slot": "SF",
+   "slot": "F",
    "pid": "1831",
    "name": "OG Anunoby",
    "team": "NYK",
@@ -64,20 +91,31 @@
    "games": 2
   },
   {
-   "slot": "PF",
-   "pid": "1822",
-   "name": "Jayson Tatum",
-   "team": "BOS",
+   "slot": "C",
+   "pid": "1350",
+   "name": "Rudy Gobert",
+   "team": "MIN",
    "fpos": [
-    "PF",
-    "SF"
+    "C"
    ],
    "inj": null,
-   "week_value": 34.8,
-   "games": 1
+   "week_value": 28.0,
+   "games": 2
   },
   {
-   "slot": "F",
+   "slot": "UTIL",
+   "pid": "1697",
+   "name": "Ivica Zubac",
+   "team": "IND",
+   "fpos": [
+    "C"
+   ],
+   "inj": null,
+   "week_value": 23.8,
+   "games": 2
+  },
+  {
+   "slot": "UTIL",
    "pid": "1934",
    "name": "Isaiah Hartenstein",
    "team": "OKC",
@@ -88,49 +126,9 @@
    "inj": null,
    "week_value": 27.3,
    "games": 2
-  },
-  {
-   "slot": "C",
-   "pid": "1350",
-   "name": "Rudy Gobert",
-   "team": "MIN",
-   "fpos": [
-    "C"
-   ],
-   "inj": null,
-   "locked_fp": 31.0,
-   "week_value": 31.0,
-   "games": 0
-  },
-  {
-   "slot": "UTIL",
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
-   "fpos": [
-    "PG",
-    "SG"
-   ],
-   "inj": null,
-   "week_value": 24.0,
-   "games": 2
-  },
-  {
-   "slot": "UTIL",
-   "pid": "1961",
-   "name": "Duncan Robinson",
-   "team": "DET",
-   "fpos": [
-    "SF",
-    "SG"
-   ],
-   "inj": null,
-   "locked_fp": 29.0,
-   "week_value": 29.0,
-   "games": 0
   }
  ],
- "lineup_total_value": 294.5,
+ "lineup_total_value": 292.8,
  "bench": [
   {
    "pid": "4762",
@@ -232,6 +230,20 @@
    "years_exp": 0
   },
   {
+   "pid": "1961",
+   "name": "Duncan Robinson",
+   "team": "DET",
+   "fpos": [
+    "SF",
+    "SG"
+   ],
+   "inj": null,
+   "week_value": 18.2,
+   "games": 2,
+   "age": 32,
+   "years_exp": 8
+  },
+  {
    "pid": "1074",
    "name": "Paul George",
    "team": "BOS",
@@ -260,19 +272,6 @@
    "games": 2,
    "age": 30,
    "years_exp": 8
-  },
-  {
-   "pid": "1697",
-   "name": "Ivica Zubac",
-   "team": "IND",
-   "fpos": [
-    "C"
-   ],
-   "inj": null,
-   "week_value": 23.8,
-   "games": 2,
-   "age": 29,
-   "years_exp": 10
   }
  ],
  "adds": [
@@ -526,6 +525,15 @@
    "inj": "Out"
   },
   {
+   "pid": "1961",
+   "name": "Duncan Robinson",
+   "ros_week_value": 23.5,
+   "week_value": 18.2,
+   "age": 32,
+   "years_exp": 8,
+   "inj": null
+  },
+  {
    "pid": "1972",
    "name": "De'Anthony Melton",
    "ros_week_value": 24.0,
@@ -542,15 +550,6 @@
    "age": 30,
    "years_exp": 8,
    "inj": null
-  },
-  {
-   "pid": "2029",
-   "name": "P.J. Washington",
-   "ros_week_value": 27.6,
-   "week_value": 0.7,
-   "age": 28,
-   "years_exp": 7,
-   "inj": "Out"
   }
  ],
  "budget_left": 373,

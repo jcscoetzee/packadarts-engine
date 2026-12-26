@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 10,
  "us_date": "2026-12-25",
- "snapshot": "2026-12-25T14:38:14Z",
+ "snapshot": "2026-12-26T01:01:07Z",
  "matchup": {
   "opponent_roster": 2,
   "opponent": "BigMac23",
-  "my_points_now": 319.0,
-  "opp_points_now": 220.0,
-  "my_expected_final": 336.1,
-  "opp_expected_final": 270.1,
-  "p_win_now": 0.981
+  "my_points_now": 323.5,
+  "opp_points_now": 273.0,
+  "my_expected_final": 333.0,
+  "opp_expected_final": 288.7,
+  "p_win_now": 0.982
  },
  "starters": [
   {
@@ -66,8 +66,8 @@
    "p_improve_if_pass": 0.107,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-25",
-   "winprob_lock": 0.979,
-   "winprob_pass": 0.925,
+   "winprob_lock": 0.986,
+   "winprob_pass": 0.89,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -130,7 +130,7 @@
    "ev_verdict": "LOCK",
    "deadline": "2026-12-26",
    "winprob_lock": 0.98,
-   "winprob_pass": 0.954,
+   "winprob_pass": 0.923,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -145,11 +145,6 @@
    "counted": 34.0,
    "games_remaining": [
     {
-     "date": "2026-12-25",
-     "opp": "MIN",
-     "home": false
-    },
-    {
      "date": "2026-12-27",
      "opp": "HOU",
      "home": false
@@ -157,17 +152,17 @@
    ],
    "dist_mean": 25.0,
    "dist_sd": 9.5,
-   "continuation_value": 27.3,
+   "continuation_value": 22.9,
    "latest_game": {
     "date": "2026-12-23",
     "opp": "NOP",
     "fp": 34.0
    },
-   "p_improve_if_pass": 0.151,
+   "p_improve_if_pass": 0.114,
    "ev_verdict": "LOCK",
-   "deadline": "2026-12-25",
-   "winprob_lock": 0.983,
-   "winprob_pass": 0.959,
+   "deadline": "2026-12-27",
+   "winprob_lock": 0.978,
+   "winprob_pass": 0.915,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -179,29 +174,17 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 25.0,
-   "games_remaining": [
-    {
-     "date": "2026-12-25",
-     "opp": "MIA",
-     "home": true
-    }
-   ],
-   "dist_mean": 38.1,
+   "counted": 49.5,
+   "games_remaining": [],
+   "dist_mean": 38.4,
    "dist_sd": 10.5,
-   "continuation_value": 34.8,
+   "continuation_value": null,
    "latest_game": {
-    "date": "2026-12-23",
-    "opp": "POR",
-    "fp": 25.0
+    "date": "2026-12-25",
+    "opp": "MIA",
+    "fp": 49.5
    },
-   "p_improve_if_pass": 0.823,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-25",
-   "winprob_lock": 0.984,
-   "winprob_pass": 0.982,
-   "verdict": "PASS",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "decision": "FINAL"
   },
   {
    "slot": "C",
@@ -210,14 +193,9 @@
    "team": "MIN",
    "inj": null,
    "inj_part": null,
-   "state": "open",
-   "counted": 51.5,
+   "state": "locked",
+   "counted": 31.0,
    "games_remaining": [
-    {
-     "date": "2026-12-25",
-     "opp": "OKC",
-     "home": true
-    },
     {
      "date": "2026-12-27",
      "opp": "GSW",
@@ -226,49 +204,43 @@
    ],
    "dist_mean": 25.5,
    "dist_sd": 9.9,
-   "continuation_value": 28.0,
-   "latest_game": {
-    "date": "2026-12-23",
-    "opp": "MIL",
-    "fp": 51.5
-   },
-   "p_improve_if_pass": 0.024,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-12-25",
-   "winprob_lock": 0.982,
-   "winprob_pass": 0.902,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "locked_fp": 31.0,
+   "locked_game": "2026-12-21"
   },
   {
    "slot": "UTIL",
-   "pid": "1074",
-   "name": "Paul George",
-   "team": "BOS",
+   "pid": "1697",
+   "name": "Ivica Zubac",
+   "team": "IND",
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 21.5,
+   "counted": 22.0,
    "games_remaining": [
     {
-     "date": "2026-12-25",
-     "opp": "MIA",
-     "home": true
+     "date": "2026-12-26",
+     "opp": "UTA",
+     "home": false
+    },
+    {
+     "date": "2026-12-27",
+     "opp": "DEN",
+     "home": false
     }
    ],
-   "dist_mean": 26.0,
-   "dist_sd": 10.1,
-   "continuation_value": 21.6,
+   "dist_mean": 23.1,
+   "dist_sd": 9.1,
+   "continuation_value": 23.8,
    "latest_game": {
     "date": "2026-12-23",
-    "opp": "POR",
-    "fp": 21.5
+    "opp": "PHX",
+    "fp": 22.0
    },
-   "p_improve_if_pass": 0.523,
+   "p_improve_if_pass": 0.619,
    "ev_verdict": "PASS",
-   "deadline": "2026-12-25",
+   "deadline": "2026-12-26",
    "winprob_lock": 0.995,
-   "winprob_pass": 0.978,
+   "winprob_pass": 0.982,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -301,13 +273,13 @@
     "opp": "ATL",
     "fp": 11.0
    },
-   "p_improve_if_pass": 0.84,
+   "p_improve_if_pass": 0.83,
    "ev_verdict": "PASS",
    "deadline": "2026-12-26",
-   "winprob_lock": 0.976,
-   "winprob_pass": 0.979,
+   "winprob_lock": 0.969,
+   "winprob_pass": 0.985,
    "verdict": "PASS",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   }
  ],
  "opponent_starters": [
@@ -325,8 +297,8 @@
    "pid": "4737",
    "name": "VJ Edgecombe",
    "state": "open",
-   "counted": 6.0,
-   "games_remaining": 2,
+   "counted": 35.5,
+   "games_remaining": 1,
    "inj": null
   },
   {
@@ -334,8 +306,8 @@
    "pid": "2258",
    "name": "Quentin Grimes",
    "state": "open",
-   "counted": 6.0,
-   "games_remaining": 2,
+   "counted": 20.0,
+   "games_remaining": 1,
    "inj": null
   },
   {
@@ -351,8 +323,8 @@
    "slot": "PF",
    "pid": "2032",
    "name": "Nic Claxton",
-   "state": "open",
-   "counted": 20.5,
+   "state": "locked",
+   "counted": 30.0,
    "games_remaining": 1,
    "inj": null
   },
@@ -363,7 +335,7 @@
    "state": "open",
    "counted": 39.5,
    "games_remaining": 2,
-   "inj": null
+   "inj": "DTD"
   },
   {
    "slot": "C",
@@ -393,26 +365,7 @@
    "inj": null
   }
  ],
- "swaps": [
-  {
-   "slot": "UTIL",
-   "out": "1074",
-   "out_name": "Paul George",
-   "in": "1350",
-   "in_name": "Rudy Gobert",
-   "gain": 29.9,
-   "in_games_remaining": 2
-  },
-  {
-   "slot": "UTIL",
-   "out": "1961",
-   "out_name": "Duncan Robinson",
-   "in": "1831",
-   "in_name": "OG Anunoby",
-   "gain": 7.1,
-   "in_games_remaining": 2
-  }
- ],
+ "swaps": [],
  "injuries": [
   {
    "pid": "1054",
@@ -426,13 +379,6 @@
    "name": "Damian Lillard",
    "status": "Out",
    "part": "Calf",
-   "starter": false
-  },
-  {
-   "pid": "1964",
-   "name": "Donte DiVincenzo",
-   "status": "GTD",
-   "part": "Achilles",
    "starter": false
   },
   {
@@ -454,13 +400,6 @@
    "name": "Anthony Edwards",
    "status": "Out",
    "part": "Knee",
-   "starter": false
-  },
-  {
-   "pid": "2256",
-   "name": "Miles McBride",
-   "status": "Out",
-   "part": "Groin",
    "starter": false
   },
   {

@@ -1,16 +1,16 @@
 {
  "mode": "daily",
  "week": 10,
- "us_date": "2026-12-25",
- "snapshot": "2026-12-26T01:01:07Z",
+ "us_date": "2026-12-26",
+ "snapshot": "2026-12-26T07:06:30Z",
  "matchup": {
   "opponent_roster": 2,
   "opponent": "BigMac23",
-  "my_points_now": 323.5,
-  "opp_points_now": 273.0,
-  "my_expected_final": 333.0,
-  "opp_expected_final": 288.7,
-  "p_win_now": 0.982
+  "my_points_now": 300.0,
+  "opp_points_now": 261.0,
+  "my_expected_final": 318.8,
+  "opp_expected_final": 277.8,
+  "p_win_now": 0.928
  },
  "starters": [
   {
@@ -41,35 +41,19 @@
    "team": "DEN",
    "inj": null,
    "inj_part": null,
-   "state": "open",
+   "state": "locked",
    "counted": 53.0,
    "games_remaining": [
-    {
-     "date": "2026-12-25",
-     "opp": "GSW",
-     "home": false
-    },
     {
      "date": "2026-12-27",
      "opp": "IND",
      "home": true
     }
    ],
-   "dist_mean": 35.7,
-   "dist_sd": 12.6,
-   "continuation_value": 39.1,
-   "latest_game": {
-    "date": "2026-12-23",
-    "opp": "LAL",
-    "fp": 53.0
-   },
-   "p_improve_if_pass": 0.107,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-12-25",
-   "winprob_lock": 0.986,
-   "winprob_pass": 0.89,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "dist_mean": 35.8,
+   "dist_sd": 12.4,
+   "locked_fp": 53.0,
+   "locked_game": "2026-12-23"
   },
   {
    "slot": "G",
@@ -78,8 +62,8 @@
    "team": "DET",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 30.5,
+   "state": "open",
+   "counted": 16.0,
    "games_remaining": [
     {
      "date": "2026-12-26",
@@ -94,8 +78,19 @@
    ],
    "dist_mean": 20.9,
    "dist_sd": 11.7,
-   "locked_fp": 30.5,
-   "locked_game": "2026-12-22"
+   "continuation_value": 24.0,
+   "latest_game": {
+    "date": "2026-12-23",
+    "opp": "ATL",
+    "fp": 16.0
+   },
+   "p_improve_if_pass": 0.798,
+   "ev_verdict": "PASS",
+   "deadline": "2026-12-26",
+   "winprob_lock": 0.911,
+   "winprob_pass": 0.943,
+   "verdict": "PASS",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "SF",
@@ -129,8 +124,8 @@
    "p_improve_if_pass": 0.166,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-26",
-   "winprob_lock": 0.98,
-   "winprob_pass": 0.923,
+   "winprob_lock": 0.939,
+   "winprob_pass": 0.879,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -141,7 +136,7 @@
    "team": "OKC",
    "inj": null,
    "inj_part": null,
-   "state": "open",
+   "state": "locked",
    "counted": 34.0,
    "games_remaining": [
     {
@@ -150,21 +145,10 @@
      "home": false
     }
    ],
-   "dist_mean": 25.0,
-   "dist_sd": 9.5,
-   "continuation_value": 22.9,
-   "latest_game": {
-    "date": "2026-12-23",
-    "opp": "NOP",
-    "fp": 34.0
-   },
-   "p_improve_if_pass": 0.114,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-12-27",
-   "winprob_lock": 0.978,
-   "winprob_pass": 0.915,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "dist_mean": 25.1,
+   "dist_sd": 9.4,
+   "locked_fp": 34.0,
+   "locked_game": "2026-12-23"
   },
   {
    "slot": "F",
@@ -193,8 +177,8 @@
    "team": "MIN",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 31.0,
+   "state": "open",
+   "counted": 22.0,
    "games_remaining": [
     {
      "date": "2026-12-27",
@@ -202,10 +186,21 @@
      "home": false
     }
    ],
-   "dist_mean": 25.5,
-   "dist_sd": 9.9,
-   "locked_fp": 31.0,
-   "locked_game": "2026-12-21"
+   "dist_mean": 25.4,
+   "dist_sd": 9.8,
+   "continuation_value": 23.4,
+   "latest_game": {
+    "date": "2026-12-25",
+    "opp": "OKC",
+    "fp": 22.0
+   },
+   "p_improve_if_pass": 0.618,
+   "ev_verdict": "PASS",
+   "deadline": "2026-12-27",
+   "winprob_lock": 0.956,
+   "winprob_pass": 0.937,
+   "verdict": "LOCK",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "UTIL",
@@ -236,13 +231,13 @@
     "opp": "PHX",
     "fp": 22.0
    },
-   "p_improve_if_pass": 0.619,
+   "p_improve_if_pass": 0.618,
    "ev_verdict": "PASS",
    "deadline": "2026-12-26",
-   "winprob_lock": 0.995,
-   "winprob_pass": 0.982,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "winprob_lock": 0.946,
+   "winprob_pass": 0.944,
+   "verdict": "PASS",
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "UTIL",
@@ -273,11 +268,11 @@
     "opp": "ATL",
     "fp": 11.0
    },
-   "p_improve_if_pass": 0.83,
+   "p_improve_if_pass": 0.829,
    "ev_verdict": "PASS",
    "deadline": "2026-12-26",
-   "winprob_lock": 0.969,
-   "winprob_pass": 0.985,
+   "winprob_lock": 0.918,
+   "winprob_pass": 0.94,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   }
@@ -341,8 +336,8 @@
    "slot": "C",
    "pid": "4885",
    "name": "Morez Johnson Jr.",
-   "state": "locked",
-   "counted": 33.5,
+   "state": "open",
+   "counted": 21.5,
    "games_remaining": 1,
    "inj": null
   },

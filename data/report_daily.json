@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 10,
  "us_date": "2026-12-26",
- "snapshot": "2026-12-26T07:06:30Z",
+ "snapshot": "2026-12-26T14:07:04Z",
  "matchup": {
   "opponent_roster": 2,
   "opponent": "BigMac23",
-  "my_points_now": 300.0,
-  "opp_points_now": 261.0,
-  "my_expected_final": 318.8,
-  "opp_expected_final": 277.8,
-  "p_win_now": 0.928
+  "my_points_now": 307.5,
+  "opp_points_now": 236.5,
+  "my_expected_final": 316.2,
+  "opp_expected_final": 260.5,
+  "p_win_now": 0.996
  },
  "starters": [
   {
@@ -41,8 +41,8 @@
    "team": "DEN",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 53.0,
+   "state": "open",
+   "counted": 37.0,
    "games_remaining": [
     {
      "date": "2026-12-27",
@@ -52,8 +52,19 @@
    ],
    "dist_mean": 35.8,
    "dist_sd": 12.4,
-   "locked_fp": 53.0,
-   "locked_game": "2026-12-23"
+   "continuation_value": 32.9,
+   "latest_game": {
+    "date": "2026-12-25",
+    "opp": "GSW",
+    "fp": 37.0
+   },
+   "p_improve_if_pass": 0.419,
+   "ev_verdict": "LOCK",
+   "deadline": "2026-12-27",
+   "winprob_lock": 0.992,
+   "winprob_pass": 0.966,
+   "verdict": "LOCK",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "G",
@@ -62,8 +73,8 @@
    "team": "DET",
    "inj": null,
    "inj_part": null,
-   "state": "open",
-   "counted": 16.0,
+   "state": "locked",
+   "counted": 30.5,
    "games_remaining": [
     {
      "date": "2026-12-26",
@@ -78,19 +89,8 @@
    ],
    "dist_mean": 20.9,
    "dist_sd": 11.7,
-   "continuation_value": 24.0,
-   "latest_game": {
-    "date": "2026-12-23",
-    "opp": "ATL",
-    "fp": 16.0
-   },
-   "p_improve_if_pass": 0.798,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-26",
-   "winprob_lock": 0.911,
-   "winprob_pass": 0.943,
-   "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "locked_fp": 30.5,
+   "locked_game": "2026-12-22"
   },
   {
    "slot": "SF",
@@ -121,11 +121,11 @@
     "opp": "BOS",
     "fp": 44.5
    },
-   "p_improve_if_pass": 0.166,
+   "p_improve_if_pass": 0.163,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-26",
-   "winprob_lock": 0.939,
-   "winprob_pass": 0.879,
+   "winprob_lock": 0.995,
+   "winprob_pass": 0.959,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -177,8 +177,8 @@
    "team": "MIN",
    "inj": null,
    "inj_part": null,
-   "state": "open",
-   "counted": 22.0,
+   "state": "locked",
+   "counted": 31.0,
    "games_remaining": [
     {
      "date": "2026-12-27",
@@ -188,19 +188,8 @@
    ],
    "dist_mean": 25.4,
    "dist_sd": 9.8,
-   "continuation_value": 23.4,
-   "latest_game": {
-    "date": "2026-12-25",
-    "opp": "OKC",
-    "fp": 22.0
-   },
-   "p_improve_if_pass": 0.618,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-27",
-   "winprob_lock": 0.956,
-   "winprob_pass": 0.937,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "locked_fp": 31.0,
+   "locked_game": "2026-12-21"
   },
   {
    "slot": "UTIL",
@@ -231,11 +220,11 @@
     "opp": "PHX",
     "fp": 22.0
    },
-   "p_improve_if_pass": 0.618,
+   "p_improve_if_pass": 0.649,
    "ev_verdict": "PASS",
    "deadline": "2026-12-26",
-   "winprob_lock": 0.946,
-   "winprob_pass": 0.944,
+   "winprob_lock": 0.996,
+   "winprob_pass": 0.993,
    "verdict": "PASS",
    "verdict_basis": "expected value (win probability indifferent)"
   },
@@ -271,10 +260,10 @@
    "p_improve_if_pass": 0.829,
    "ev_verdict": "PASS",
    "deadline": "2026-12-26",
-   "winprob_lock": 0.918,
-   "winprob_pass": 0.94,
+   "winprob_lock": 0.991,
+   "winprob_pass": 0.992,
    "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "verdict_basis": "expected value (win probability indifferent)"
   }
  ],
  "opponent_starters": [
@@ -309,8 +298,8 @@
    "slot": "SF",
    "pid": "2566",
    "name": "Ausar Thompson",
-   "state": "locked",
-   "counted": 35.5,
+   "state": "open",
+   "counted": 20.5,
    "games_remaining": 2,
    "inj": null
   },
@@ -318,8 +307,8 @@
    "slot": "PF",
    "pid": "2032",
    "name": "Nic Claxton",
-   "state": "locked",
-   "counted": 30.0,
+   "state": "open",
+   "counted": 20.5,
    "games_remaining": 1,
    "inj": null
   },
@@ -330,7 +319,7 @@
    "state": "open",
    "counted": 39.5,
    "games_remaining": 2,
-   "inj": "DTD"
+   "inj": "GTD"
   },
   {
    "slot": "C",

@@ -3,7 +3,7 @@
  "planning_week": 10,
  "current_week": 10,
  "us_date": "2026-12-26",
- "snapshot": "2026-12-26T07:06:30Z",
+ "snapshot": "2026-12-26T14:07:04Z",
  "week_dates": [
   "2026-12-21",
   "2026-12-27"
@@ -33,23 +33,22 @@
     "SG"
    ],
    "inj": null,
-   "locked_fp": 53.0,
-   "week_value": 53.0,
-   "games": 0
+   "week_value": 32.9,
+   "games": 1
   },
   {
    "slot": "G",
-   "pid": "1975",
-   "name": "Mikal Bridges",
-   "team": "NYK",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
    "fpos": [
-    "PF",
-    "SF",
+    "PG",
     "SG"
    ],
    "inj": null,
-   "week_value": 18.9,
-   "games": 1
+   "locked_fp": 30.5,
+   "week_value": 30.5,
+   "games": 0
   },
   {
    "slot": "SF",
@@ -80,17 +79,17 @@
   },
   {
    "slot": "F",
-   "pid": "2181",
-   "name": "Deni Avdija",
-   "team": "POR",
+   "pid": "1975",
+   "name": "Mikal Bridges",
+   "team": "NYK",
    "fpos": [
     "PF",
     "SF",
     "SG"
    ],
    "inj": null,
-   "week_value": 36.0,
-   "games": 2
+   "week_value": 18.9,
+   "games": 1
   },
   {
    "slot": "C",
@@ -101,8 +100,9 @@
     "C"
    ],
    "inj": null,
-   "week_value": 23.4,
-   "games": 1
+   "locked_fp": 31.0,
+   "week_value": 31.0,
+   "games": 0
   },
   {
    "slot": "UTIL",
@@ -118,19 +118,20 @@
   },
   {
    "slot": "UTIL",
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
+   "pid": "2181",
+   "name": "Deni Avdija",
+   "team": "POR",
    "fpos": [
-    "PG",
+    "PF",
+    "SF",
     "SG"
    ],
    "inj": null,
-   "week_value": 24.0,
+   "week_value": 36.0,
    "games": 2
   }
  ],
- "lineup_total_value": 281.1,
+ "lineup_total_value": 275.1,
  "bench": [
   {
    "pid": "1074",
@@ -620,7 +621,7 @@
    "lock_efficiency": 0.908,
    "top9_ros_value": 322.8,
    "depth_10_14": 116.2,
-   "avg_age": 23.9,
+   "avg_age": 24.0,
    "waiver_budget_used": 278
   },
   {
@@ -717,9 +718,9 @@
    "division": 1,
    "lock_efficiency": 0.846,
    "top9_ros_value": 277.7,
-   "depth_10_14": 119.7,
-   "avg_age": 23.3,
-   "waiver_budget_used": 70
+   "depth_10_14": 123.2,
+   "avg_age": 23.4,
+   "waiver_budget_used": 370
   }
  ],
  "trade_targets": [
@@ -856,6 +857,18 @@
    "inj": null
   },
   {
+   "pid": "2456",
+   "name": "Keegan Murray",
+   "owner": "krishanreddy07",
+   "roster_id": 1,
+   "mean": 18.2,
+   "sd": 9.5,
+   "ros_week_value": 24.0,
+   "lock_in_premium": 1.319,
+   "age": 26,
+   "inj": "Out"
+  },
+  {
    "pid": "2128",
    "name": "Paul Reed",
    "owner": "DogCun",
@@ -877,7 +890,7 @@
    "ros_week_value": 24.5,
    "lock_in_premium": 1.316,
    "age": 27,
-   "inj": "DTD"
+   "inj": "GTD"
   },
   {
    "pid": "1713",
@@ -890,18 +903,6 @@
    "lock_in_premium": 1.309,
    "age": 30,
    "inj": null
-  },
-  {
-   "pid": "4862",
-   "name": "Caleb Wilson",
-   "owner": "BigMac23",
-   "roster_id": 2,
-   "mean": 25.7,
-   "sd": 12.3,
-   "ros_week_value": 33.7,
-   "lock_in_premium": 1.308,
-   "age": 20,
-   "inj": "DTD"
   }
  ],
  "my_trade_chips": [

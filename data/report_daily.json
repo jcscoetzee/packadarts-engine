@@ -2,14 +2,14 @@
  "mode": "daily",
  "week": 10,
  "us_date": "2026-12-27",
- "snapshot": "2026-12-27T06:58:00Z",
+ "snapshot": "2026-12-27T14:20:54Z",
  "matchup": {
   "opponent_roster": 2,
   "opponent": "BigMac23",
-  "my_points_now": 360.0,
-  "opp_points_now": 330.0,
-  "my_expected_final": 360.0,
-  "opp_expected_final": 330.0,
+  "my_points_now": 329.0,
+  "opp_points_now": 272.5,
+  "my_expected_final": 329.0,
+  "opp_expected_final": 317.5,
   "p_win_now": 1.0
  },
  "starters": [
@@ -56,8 +56,8 @@
    "team": "DET",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 30.5,
+   "state": "open",
+   "counted": 23.0,
    "games_remaining": [
     {
      "date": "2026-12-27",
@@ -67,8 +67,19 @@
    ],
    "dist_mean": 21.0,
    "dist_sd": 11.6,
-   "locked_fp": 30.5,
-   "locked_game": "2026-12-22"
+   "continuation_value": 18.7,
+   "latest_game": {
+    "date": "2026-12-26",
+    "opp": "CHI",
+    "fp": 23.0
+   },
+   "p_improve_if_pass": 0.355,
+   "ev_verdict": "LOCK",
+   "deadline": "2026-12-27",
+   "winprob_lock": 1.0,
+   "winprob_pass": 0.701,
+   "verdict": "LOCK",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "SF",
@@ -99,7 +110,7 @@
    "inj": "Out",
    "inj_part": "Back",
    "state": "locked",
-   "counted": 34.0,
+   "counted": 31.0,
    "games_remaining": [
     {
      "date": "2026-12-27",
@@ -109,8 +120,8 @@
    ],
    "dist_mean": 25.1,
    "dist_sd": 9.4,
-   "locked_fp": 34.0,
-   "locked_game": "2026-12-23"
+   "locked_fp": 31.0,
+   "locked_game": "2026-12-22"
   },
   {
    "slot": "F",
@@ -140,7 +151,7 @@
    "inj": null,
    "inj_part": null,
    "state": "locked",
-   "counted": 51.5,
+   "counted": 31.0,
    "games_remaining": [
     {
      "date": "2026-12-27",
@@ -150,8 +161,8 @@
    ],
    "dist_mean": 25.4,
    "dist_sd": 9.8,
-   "locked_fp": 51.5,
-   "locked_game": "2026-12-23"
+   "locked_fp": 31.0,
+   "locked_game": "2026-12-21"
   },
   {
    "slot": "UTIL",
@@ -177,13 +188,13 @@
     "opp": "UTA",
     "fp": 29.5
    },
-   "p_improve_if_pass": 0.196,
+   "p_improve_if_pass": 0.222,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-27",
    "winprob_lock": 1.0,
-   "winprob_pass": 1.0,
+   "winprob_pass": 0.553,
    "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   },
   {
    "slot": "UTIL",
@@ -209,13 +220,13 @@
     "opp": "CHI",
     "fp": 19.5
    },
-   "p_improve_if_pass": 0.316,
+   "p_improve_if_pass": 0.308,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-27",
    "winprob_lock": 1.0,
-   "winprob_pass": 1.0,
+   "winprob_pass": 0.695,
    "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   }
  ],
  "opponent_starters": [
@@ -242,7 +253,7 @@
    "pid": "2449",
    "name": "Dyson Daniels",
    "state": "open",
-   "counted": 45.0,
+   "counted": 0.0,
    "games_remaining": 1,
    "inj": null
   },
@@ -250,8 +261,8 @@
    "slot": "SF",
    "pid": "2566",
    "name": "Ausar Thompson",
-   "state": "locked",
-   "counted": 35.5,
+   "state": "open",
+   "counted": 23.5,
    "games_remaining": 1,
    "inj": null
   },
@@ -259,8 +270,8 @@
    "slot": "PF",
    "pid": "2032",
    "name": "Nic Claxton",
-   "state": "locked",
-   "counted": 30.0,
+   "state": "open",
+   "counted": 35.0,
    "games_remaining": 0,
    "inj": null
   },
@@ -268,8 +279,8 @@
    "slot": "F",
    "pid": "1752",
    "name": "Lauri Markkanen",
-   "state": "open",
-   "counted": 29.0,
+   "state": "locked",
+   "counted": 39.5,
    "games_remaining": 1,
    "inj": null
   },
@@ -277,8 +288,8 @@
    "slot": "C",
    "pid": "4885",
    "name": "Morez Johnson Jr.",
-   "state": "locked",
-   "counted": 33.5,
+   "state": "open",
+   "counted": 17.5,
    "games_remaining": 0,
    "inj": null
   },

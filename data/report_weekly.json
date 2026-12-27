@@ -3,7 +3,7 @@
  "planning_week": 10,
  "current_week": 10,
  "us_date": "2026-12-27",
- "snapshot": "2026-12-27T06:58:00Z",
+ "snapshot": "2026-12-27T14:20:54Z",
  "week_dates": [
   "2026-12-21",
   "2026-12-27"
@@ -39,17 +39,17 @@
   },
   {
    "slot": "G",
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
+   "pid": "1975",
+   "name": "Mikal Bridges",
+   "team": "NYK",
    "fpos": [
-    "PG",
+    "PF",
+    "SF",
     "SG"
    ],
    "inj": null,
-   "locked_fp": 30.5,
-   "week_value": 30.5,
-   "games": 0
+   "week_value": 18.9,
+   "games": 1
   },
   {
    "slot": "SF",
@@ -76,22 +76,21 @@
     "PF"
    ],
    "inj": "Out",
-   "locked_fp": 34.0,
-   "week_value": 34.0,
+   "locked_fp": 31.0,
+   "week_value": 31.0,
    "games": 0
   },
   {
    "slot": "F",
-   "pid": "1975",
-   "name": "Mikal Bridges",
+   "pid": "1831",
+   "name": "OG Anunoby",
    "team": "NYK",
    "fpos": [
     "PF",
-    "SF",
-    "SG"
+    "SF"
    ],
    "inj": null,
-   "week_value": 18.9,
+   "week_value": 20.0,
    "games": 1
   },
   {
@@ -103,8 +102,8 @@
     "C"
    ],
    "inj": null,
-   "locked_fp": 51.5,
-   "week_value": 51.5,
+   "locked_fp": 31.0,
+   "week_value": 31.0,
    "games": 0
   },
   {
@@ -121,19 +120,19 @@
   },
   {
    "slot": "UTIL",
-   "pid": "1831",
-   "name": "OG Anunoby",
-   "team": "NYK",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
    "fpos": [
-    "PF",
-    "SF"
+    "PG",
+    "SG"
    ],
    "inj": null,
-   "week_value": 20.0,
+   "week_value": 18.7,
    "games": 1
   }
  ],
- "lineup_total_value": 318.7,
+ "lineup_total_value": 283.3,
  "bench": [
   {
    "pid": "1054",
@@ -433,28 +432,6 @@
    "kind": "hold"
   },
   {
-   "pid": "1899",
-   "name": "Landry Shamet",
-   "team": "NYK",
-   "fpos": [
-    "SF",
-    "SG"
-   ],
-   "inj": "DTD",
-   "week_value": 12.1,
-   "games_this_week": 1,
-   "next_week_value": 19.2,
-   "games_next_week": 3,
-   "ros_week_value": 21.3,
-   "age": 29,
-   "years_exp": 8,
-   "gain_ros_per_week": 9.7,
-   "gain_this_week": 12.1,
-   "suggested_bid": 43,
-   "budget_left": 373,
-   "kind": "hold"
-  },
-  {
    "pid": "1640",
    "name": "Trey Lyles",
    "team": "MIN",
@@ -495,6 +472,28 @@
    "gain_ros_per_week": 7.0,
    "gain_this_week": 12.0,
    "suggested_bid": 31,
+   "budget_left": 373,
+   "kind": "hold"
+  },
+  {
+   "pid": "1899",
+   "name": "Landry Shamet",
+   "team": "NYK",
+   "fpos": [
+    "SF",
+    "SG"
+   ],
+   "inj": "GTD",
+   "week_value": 9.7,
+   "games_this_week": 1,
+   "next_week_value": 18.4,
+   "games_next_week": 3,
+   "ros_week_value": 21.3,
+   "age": 29,
+   "years_exp": 8,
+   "gain_ros_per_week": 9.7,
+   "gain_this_week": 9.7,
+   "suggested_bid": 43,
    "budget_left": 373,
    "kind": "hold"
   }
@@ -582,8 +581,8 @@
    "lock_efficiency": 0.898,
    "top9_ros_value": 336.9,
    "depth_10_14": 135.5,
-   "avg_age": 28.4,
-   "waiver_budget_used": 5
+   "avg_age": 28.5,
+   "waiver_budget_used": 10
   },
   {
    "roster_id": 7,
@@ -624,8 +623,8 @@
    "lock_efficiency": 0.908,
    "top9_ros_value": 324.3,
    "depth_10_14": 115.7,
-   "avg_age": 24.0,
-   "waiver_budget_used": 278
+   "avg_age": 23.8,
+   "waiver_budget_used": 299
   },
   {
    "roster_id": 10,
@@ -833,7 +832,19 @@
    "ros_week_value": 32.5,
    "lock_in_premium": 1.328,
    "age": 22,
-   "inj": "DTD"
+   "inj": "GTD"
+  },
+  {
+   "pid": "2313",
+   "name": "Josh Giddey",
+   "owner": "ChetnForget",
+   "roster_id": 10,
+   "mean": 26.3,
+   "sd": 12.9,
+   "ros_week_value": 34.9,
+   "lock_in_premium": 1.326,
+   "age": 24,
+   "inj": null
   },
   {
    "pid": "1809",
@@ -845,19 +856,7 @@
    "ros_week_value": 24.8,
    "lock_in_premium": 1.325,
    "age": 29,
-   "inj": "DTD"
-  },
-  {
-   "pid": "2313",
-   "name": "Josh Giddey",
-   "owner": "ChetnForget",
-   "roster_id": 10,
-   "mean": 26.3,
-   "sd": 12.9,
-   "ros_week_value": 34.9,
-   "lock_in_premium": 1.324,
-   "age": 24,
-   "inj": null
+   "inj": "GTD"
   },
   {
    "pid": "4862",

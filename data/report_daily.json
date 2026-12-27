@@ -1,16 +1,16 @@
 {
  "mode": "daily",
  "week": 10,
- "us_date": "2026-12-26",
- "snapshot": "2026-12-27T00:29:22Z",
+ "us_date": "2026-12-27",
+ "snapshot": "2026-12-27T06:58:00Z",
  "matchup": {
   "opponent_roster": 2,
   "opponent": "BigMac23",
-  "my_points_now": 337.0,
-  "opp_points_now": 313.5,
-  "my_expected_final": 352.7,
-  "opp_expected_final": 320.1,
-  "p_win_now": 0.95
+  "my_points_now": 360.0,
+  "opp_points_now": 330.0,
+  "my_expected_final": 360.0,
+  "opp_expected_final": 330.0,
+  "p_win_now": 1.0
  },
  "starters": [
   {
@@ -23,8 +23,8 @@
    "state": "locked",
    "counted": 48.0,
    "games_remaining": [],
-   "dist_mean": 25.0,
-   "dist_sd": 10.8,
+   "dist_mean": 26.2,
+   "dist_sd": 9.6,
    "locked_fp": 48.0,
    "locked_game": "2026-12-22"
   },
@@ -56,35 +56,19 @@
    "team": "DET",
    "inj": null,
    "inj_part": null,
-   "state": "open",
-   "counted": 16.0,
+   "state": "locked",
+   "counted": 30.5,
    "games_remaining": [
-    {
-     "date": "2026-12-26",
-     "opp": "CHI",
-     "home": false
-    },
     {
      "date": "2026-12-27",
      "opp": "POR",
      "home": true
     }
    ],
-   "dist_mean": 20.9,
-   "dist_sd": 11.7,
-   "continuation_value": 24.0,
-   "latest_game": {
-    "date": "2026-12-23",
-    "opp": "ATL",
-    "fp": 16.0
-   },
-   "p_improve_if_pass": 0.798,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-26",
-   "winprob_lock": 0.945,
-   "winprob_pass": 0.955,
-   "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "dist_mean": 21.0,
+   "dist_sd": 11.6,
+   "locked_fp": 30.5,
+   "locked_game": "2026-12-22"
   },
   {
    "slot": "SF",
@@ -193,13 +177,13 @@
     "opp": "UTA",
     "fp": 29.5
    },
-   "p_improve_if_pass": 0.219,
+   "p_improve_if_pass": 0.196,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-27",
-   "winprob_lock": 0.962,
-   "winprob_pass": 0.82,
+   "winprob_lock": 1.0,
+   "winprob_pass": 1.0,
    "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "UTIL",
@@ -209,34 +193,29 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 11.0,
+   "counted": 19.5,
    "games_remaining": [
-    {
-     "date": "2026-12-26",
-     "opp": "CHI",
-     "home": false
-    },
     {
      "date": "2026-12-27",
      "opp": "POR",
      "home": true
     }
    ],
-   "dist_mean": 18.6,
-   "dist_sd": 7.4,
-   "continuation_value": 18.2,
+   "dist_mean": 18.7,
+   "dist_sd": 7.3,
+   "continuation_value": 13.4,
    "latest_game": {
-    "date": "2026-12-23",
-    "opp": "ATL",
-    "fp": 11.0
+    "date": "2026-12-26",
+    "opp": "CHI",
+    "fp": 19.5
    },
-   "p_improve_if_pass": 0.821,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-26",
-   "winprob_lock": 0.933,
-   "winprob_pass": 0.955,
-   "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "p_improve_if_pass": 0.316,
+   "ev_verdict": "LOCK",
+   "deadline": "2026-12-27",
+   "winprob_lock": 1.0,
+   "winprob_pass": 1.0,
+   "verdict": "LOCK",
+   "verdict_basis": "expected value (win probability indifferent)"
   }
  ],
  "opponent_starters": [
@@ -271,9 +250,9 @@
    "slot": "SF",
    "pid": "2566",
    "name": "Ausar Thompson",
-   "state": "open",
-   "counted": 20.5,
-   "games_remaining": 2,
+   "state": "locked",
+   "counted": 35.5,
+   "games_remaining": 1,
    "inj": null
   },
   {
@@ -282,15 +261,15 @@
    "name": "Nic Claxton",
    "state": "locked",
    "counted": 30.0,
-   "games_remaining": 1,
+   "games_remaining": 0,
    "inj": null
   },
   {
    "slot": "F",
    "pid": "1752",
    "name": "Lauri Markkanen",
-   "state": "locked",
-   "counted": 39.5,
+   "state": "open",
+   "counted": 29.0,
    "games_remaining": 1,
    "inj": null
   },
@@ -298,9 +277,9 @@
    "slot": "C",
    "pid": "4885",
    "name": "Morez Johnson Jr.",
-   "state": "open",
-   "counted": 21.5,
-   "games_remaining": 1,
+   "state": "locked",
+   "counted": 33.5,
+   "games_remaining": 0,
    "inj": null
   },
   {
@@ -327,7 +306,7 @@
   {
    "pid": "1054",
    "name": "Kyrie Irving",
-   "status": "Out",
+   "status": "DTD",
    "part": "Knee",
    "starter": false
   },
@@ -346,16 +325,23 @@
    "starter": true
   },
   {
+   "pid": "1964",
+   "name": "Donte DiVincenzo",
+   "status": "Out",
+   "part": "Achilles",
+   "starter": false
+  },
+  {
    "pid": "1972",
    "name": "De'Anthony Melton",
-   "status": "DTD",
+   "status": "Out",
    "part": "Knee",
    "starter": false
   },
   {
    "pid": "2029",
    "name": "P.J. Washington",
-   "status": "Out",
+   "status": "DTD",
    "part": "Finger",
    "starter": false
   },

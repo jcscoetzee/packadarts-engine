@@ -2,14 +2,14 @@
  "mode": "daily",
  "week": 10,
  "us_date": "2026-12-27",
- "snapshot": "2026-12-27T14:20:54Z",
+ "snapshot": "2026-12-28T00:50:45Z",
  "matchup": {
   "opponent_roster": 2,
   "opponent": "BigMac23",
-  "my_points_now": 329.0,
-  "opp_points_now": 272.5,
-  "my_expected_final": 329.0,
-  "opp_expected_final": 317.5,
+  "my_points_now": 249.0,
+  "opp_points_now": 244.0,
+  "my_expected_final": 273.5,
+  "opp_expected_final": 243.5,
   "p_win_now": 1.0
  },
  "starters": [
@@ -20,13 +20,18 @@
    "team": "TOR",
    "inj": null,
    "inj_part": null,
-   "state": "locked",
-   "counted": 48.0,
+   "state": "open",
+   "counted": 21.5,
    "games_remaining": [],
    "dist_mean": 26.2,
    "dist_sd": 9.6,
-   "locked_fp": 48.0,
-   "locked_game": "2026-12-22"
+   "continuation_value": null,
+   "latest_game": {
+    "date": "2026-12-26",
+    "opp": "ORL",
+    "fp": 21.5
+   },
+   "decision": "FINAL"
   },
   {
    "slot": "SG",
@@ -57,29 +62,17 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 23.0,
-   "games_remaining": [
-    {
-     "date": "2026-12-27",
-     "opp": "POR",
-     "home": true
-    }
-   ],
-   "dist_mean": 21.0,
-   "dist_sd": 11.6,
-   "continuation_value": 18.7,
+   "counted": 0.5,
+   "games_remaining": [],
+   "dist_mean": 20.3,
+   "dist_sd": 12.1,
+   "continuation_value": null,
    "latest_game": {
-    "date": "2026-12-26",
-    "opp": "CHI",
-    "fp": 23.0
+    "date": "2026-12-27",
+    "opp": "POR",
+    "fp": 0.5
    },
-   "p_improve_if_pass": 0.355,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-12-27",
-   "winprob_lock": 1.0,
-   "winprob_pass": 0.701,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "decision": "FINAL"
   },
   {
    "slot": "SF",
@@ -90,15 +83,9 @@
    "inj_part": null,
    "state": "locked",
    "counted": 44.5,
-   "games_remaining": [
-    {
-     "date": "2026-12-27",
-     "opp": "DET",
-     "home": false
-    }
-   ],
-   "dist_mean": 33.6,
-   "dist_sd": 10.4,
+   "games_remaining": [],
+   "dist_mean": 32.3,
+   "dist_sd": 11.4,
    "locked_fp": 44.5,
    "locked_game": "2026-12-23"
   },
@@ -107,21 +94,20 @@
    "pid": "1934",
    "name": "Isaiah Hartenstein",
    "team": "OKC",
-   "inj": "Out",
+   "inj": "DTD",
    "inj_part": "Back",
-   "state": "locked",
-   "counted": 31.0,
-   "games_remaining": [
-    {
-     "date": "2026-12-27",
-     "opp": "HOU",
-     "home": false
-    }
-   ],
+   "state": "open",
+   "counted": 0.0,
+   "games_remaining": [],
    "dist_mean": 25.1,
    "dist_sd": 9.4,
-   "locked_fp": 31.0,
-   "locked_game": "2026-12-22"
+   "continuation_value": null,
+   "latest_game": {
+    "date": "2026-12-25",
+    "opp": "MIN",
+    "fp": 24.5
+   },
+   "decision": "FINAL"
   },
   {
    "slot": "F",
@@ -188,13 +174,13 @@
     "opp": "UTA",
     "fp": 29.5
    },
-   "p_improve_if_pass": 0.222,
+   "p_improve_if_pass": 0.196,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-27",
    "winprob_lock": 1.0,
-   "winprob_pass": 0.553,
+   "winprob_pass": 1.0,
    "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "UTIL",
@@ -203,30 +189,13 @@
    "team": "DET",
    "inj": null,
    "inj_part": null,
-   "state": "open",
+   "state": "locked",
    "counted": 19.5,
-   "games_remaining": [
-    {
-     "date": "2026-12-27",
-     "opp": "POR",
-     "home": true
-    }
-   ],
-   "dist_mean": 18.7,
-   "dist_sd": 7.3,
-   "continuation_value": 13.4,
-   "latest_game": {
-    "date": "2026-12-26",
-    "opp": "CHI",
-    "fp": 19.5
-   },
-   "p_improve_if_pass": 0.308,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-12-27",
-   "winprob_lock": 1.0,
-   "winprob_pass": 0.695,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "games_remaining": [],
+   "dist_mean": 18.1,
+   "dist_sd": 7.2,
+   "locked_fp": 19.5,
+   "locked_game": "2026-12-26"
   }
  ],
  "opponent_starters": [
@@ -235,8 +204,8 @@
    "pid": "4891",
    "name": "Darius Acuff Jr.",
    "state": "open",
-   "counted": 38.0,
-   "games_remaining": 1,
+   "counted": 31.5,
+   "games_remaining": 0,
    "inj": null
   },
   {
@@ -252,9 +221,9 @@
    "slot": "G",
    "pid": "2449",
    "name": "Dyson Daniels",
-   "state": "open",
-   "counted": 0.0,
-   "games_remaining": 1,
+   "state": "locked",
+   "counted": 45.0,
+   "games_remaining": 0,
    "inj": null
   },
   {
@@ -262,16 +231,16 @@
    "pid": "2566",
    "name": "Ausar Thompson",
    "state": "open",
-   "counted": 23.5,
-   "games_remaining": 1,
+   "counted": 17.5,
+   "games_remaining": 0,
    "inj": null
   },
   {
    "slot": "PF",
    "pid": "2032",
    "name": "Nic Claxton",
-   "state": "open",
-   "counted": 35.0,
+   "state": "locked",
+   "counted": 30.0,
    "games_remaining": 0,
    "inj": null
   },
@@ -281,7 +250,7 @@
    "name": "Lauri Markkanen",
    "state": "locked",
    "counted": 39.5,
-   "games_remaining": 1,
+   "games_remaining": 0,
    "inj": null
   },
   {
@@ -298,16 +267,16 @@
    "pid": "2728",
    "name": "Donovan Clingan",
    "state": "open",
-   "counted": 45.5,
-   "games_remaining": 1,
+   "counted": 7.5,
+   "games_remaining": 0,
    "inj": null
   },
   {
    "slot": "UTIL",
-   "pid": "2136",
-   "name": "Onyeka Okongwu",
+   "pid": "2258",
+   "name": "Quentin Grimes",
    "state": "open",
-   "counted": 38.0,
+   "counted": 20.0,
    "games_remaining": 1,
    "inj": null
   }
@@ -331,7 +300,7 @@
   {
    "pid": "1934",
    "name": "Isaiah Hartenstein",
-   "status": "Out",
+   "status": "DTD",
    "part": "Back",
    "starter": true
   },

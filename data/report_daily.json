@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 11,
  "us_date": "2026-12-29",
- "snapshot": "2026-12-29T07:59:42Z",
+ "snapshot": "2026-12-29T20:41:59Z",
  "matchup": {
   "opponent_roster": 5,
   "opponent": "Paolo BanChurros",
-  "my_points_now": 201.5,
-  "opp_points_now": 66.0,
-  "my_expected_final": 319.4,
-  "opp_expected_final": 253.7,
-  "p_win_now": 0.964
+  "my_points_now": 150.5,
+  "opp_points_now": 52.0,
+  "my_expected_final": 312.6,
+  "opp_expected_final": 266.4,
+  "p_win_now": 0.887
  },
  "starters": [
   {
@@ -50,52 +50,41 @@
    "p_improve_if_pass": 0.21,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-30",
-   "winprob_lock": 0.963,
-   "winprob_pass": 0.938,
+   "winprob_lock": 0.893,
+   "winprob_pass": 0.852,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
   {
    "slot": "SG",
-   "pid": "1747",
-   "name": "Jamal Murray",
-   "team": "DEN",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 32.5,
+   "counted": 0.0,
    "games_remaining": [
     {
-     "date": "2026-12-31",
-     "opp": "MIN",
-     "home": false
+     "date": "2026-12-30",
+     "opp": "NOP",
+     "home": true
     },
     {
-     "date": "2027-01-02",
-     "opp": "NYK",
+     "date": "2027-01-01",
+     "opp": "ORL",
      "home": true
     },
     {
      "date": "2027-01-03",
-     "opp": "DET",
-     "home": true
+     "opp": "DEN",
+     "home": false
     }
    ],
-   "dist_mean": 35.9,
-   "dist_sd": 12.0,
-   "continuation_value": 41.5,
-   "latest_game": {
-    "date": "2026-12-28",
-    "opp": "MIN",
-    "fp": 32.5
-   },
-   "p_improve_if_pass": 0.854,
-   "ev_verdict": "PASS",
-   "deadline": "2026-12-31",
-   "winprob_lock": 0.95,
-   "winprob_pass": 0.961,
-   "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "dist_mean": 20.6,
+   "dist_sd": 11.6,
+   "continuation_value": 26.9,
+   "decision": "WAIT"
   },
   {
    "slot": "G",
@@ -157,11 +146,11 @@
     "opp": "CLE",
     "fp": 42.0
    },
-   "p_improve_if_pass": 0.126,
+   "p_improve_if_pass": 0.135,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-30",
-   "winprob_lock": 0.964,
-   "winprob_pass": 0.927,
+   "winprob_lock": 0.9,
+   "winprob_pass": 0.816,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -235,11 +224,11 @@
     "opp": "CLE",
     "fp": 23.5
    },
-   "p_improve_if_pass": 0.939,
+   "p_improve_if_pass": 0.949,
    "ev_verdict": "PASS",
    "deadline": "2026-12-30",
-   "winprob_lock": 0.9,
-   "winprob_pass": 0.956,
+   "winprob_lock": 0.779,
+   "winprob_pass": 0.883,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   },
@@ -277,62 +266,51 @@
     "opp": "DEN",
     "fp": 47.0
    },
-   "p_improve_if_pass": 0.084,
+   "p_improve_if_pass": 0.079,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-31",
-   "winprob_lock": 0.962,
-   "winprob_pass": 0.904,
+   "winprob_lock": 0.906,
+   "winprob_pass": 0.791,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
   {
    "slot": "UTIL",
-   "pid": "1964",
-   "name": "Donte DiVincenzo",
-   "team": "MIN",
+   "pid": "1831",
+   "name": "OG Anunoby",
+   "team": "NYK",
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 18.5,
+   "counted": 0.0,
    "games_remaining": [
     {
-     "date": "2026-12-31",
-     "opp": "DEN",
-     "home": true
-    },
-    {
-     "date": "2027-01-02",
-     "opp": "IND",
+     "date": "2026-12-30",
+     "opp": "UTA",
      "home": false
     },
     {
-     "date": "2027-01-03",
-     "opp": "SAS",
-     "home": true
+     "date": "2026-12-31",
+     "opp": "PHX",
+     "home": false
+    },
+    {
+     "date": "2027-01-02",
+     "opp": "DEN",
+     "home": false
     }
    ],
-   "dist_mean": 20.1,
-   "dist_sd": 7.6,
-   "continuation_value": 1.2,
-   "latest_game": {
-    "date": "2026-12-28",
-    "opp": "DEN",
-    "fp": 18.5
-   },
-   "p_improve_if_pass": 0.022,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-12-31",
-   "winprob_lock": 0.965,
-   "winprob_pass": 0.911,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "dist_mean": 24.0,
+   "dist_sd": 9.5,
+   "continuation_value": 27.4,
+   "decision": "WAIT"
   },
   {
    "slot": "UTIL",
    "pid": "1444",
    "name": "Damian Lillard",
    "team": "POR",
-   "inj": "DTD",
+   "inj": "GTD",
    "inj_part": "Calf",
    "state": "open",
    "counted": 0.0,
@@ -350,7 +328,7 @@
    ],
    "dist_mean": 25.1,
    "dist_sd": 8.0,
-   "continuation_value": 23.7,
+   "continuation_value": 21.5,
    "decision": "WAIT"
   }
  ],
@@ -375,20 +353,20 @@
   },
   {
    "slot": "G",
-   "pid": "4750",
-   "name": "Jeremiah Fears",
+   "pid": "2007",
+   "name": "Darius Garland",
    "state": "open",
-   "counted": 17.5,
-   "games_remaining": 3,
-   "inj": null
+   "counted": 0.0,
+   "games_remaining": 4,
+   "inj": "GTD"
   },
   {
    "slot": "SF",
-   "pid": "2091",
-   "name": "Cameron Johnson",
+   "pid": "2143",
+   "name": "Desmond Bane",
    "state": "open",
-   "counted": -3.5,
-   "games_remaining": 3,
+   "counted": 0.0,
+   "games_remaining": 4,
    "inj": null
   },
   {
@@ -439,6 +417,15 @@
  ],
  "swaps": [
   {
+   "slot": "SG",
+   "out": "2776",
+   "out_name": "Daniss Jenkins",
+   "in": "2181",
+   "in_name": "Deni Avdija",
+   "gain": 8.7,
+   "in_games_remaining": 2
+  },
+  {
    "slot": "G",
    "out": "2181",
    "out_name": "Deni Avdija",
@@ -449,11 +436,11 @@
   },
   {
    "slot": "UTIL",
-   "out": "1964",
-   "out_name": "Donte DiVincenzo",
+   "out": "1831",
+   "out_name": "OG Anunoby",
    "in": "1822",
    "in_name": "Jayson Tatum",
-   "gain": 24.1,
+   "gain": 15.2,
    "in_games_remaining": 3
   },
   {
@@ -462,7 +449,7 @@
    "out_name": "Damian Lillard",
    "in": "1697",
    "in_name": "Ivica Zubac",
-   "gain": 3.7,
+   "gain": 6.0,
    "in_games_remaining": 3
   }
  ],
@@ -477,14 +464,14 @@
   {
    "pid": "1444",
    "name": "Damian Lillard",
-   "status": "DTD",
+   "status": "GTD",
    "part": "Calf",
    "starter": true
   },
   {
    "pid": "1972",
    "name": "De'Anthony Melton",
-   "status": "Out",
+   "status": "DTD",
    "part": "Knee",
    "starter": false
   },

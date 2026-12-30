@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 11,
  "us_date": "2026-12-29",
- "snapshot": "2026-12-29T20:41:59Z",
+ "snapshot": "2026-12-30T01:49:24Z",
  "matchup": {
   "opponent_roster": 5,
   "opponent": "Paolo BanChurros",
-  "my_points_now": 150.5,
-  "opp_points_now": 52.0,
-  "my_expected_final": 312.6,
-  "opp_expected_final": 266.4,
-  "p_win_now": 0.887
+  "my_points_now": 167.0,
+  "opp_points_now": 121.5,
+  "my_expected_final": 309.4,
+  "opp_expected_final": 228.7,
+  "p_win_now": 0.975
  },
  "starters": [
   {
@@ -18,8 +18,8 @@
    "pid": "2157",
    "name": "Immanuel Quickley",
    "team": "TOR",
-   "inj": null,
-   "inj_part": null,
+   "inj": "DTD",
+   "inj_part": "Finger",
    "state": "open",
    "counted": 38.0,
    "games_remaining": [
@@ -41,19 +41,19 @@
    ],
    "dist_mean": 26.5,
    "dist_sd": 9.7,
-   "continuation_value": 31.5,
+   "continuation_value": 30.3,
    "latest_game": {
     "date": "2026-12-28",
     "opp": "NOP",
     "fp": 38.0
    },
-   "p_improve_if_pass": 0.21,
+   "p_improve_if_pass": 0.191,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-30",
-   "winprob_lock": 0.893,
-   "winprob_pass": 0.852,
+   "winprob_lock": 0.973,
+   "winprob_pass": 0.968,
    "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "SG",
@@ -146,11 +146,11 @@
     "opp": "CLE",
     "fp": 42.0
    },
-   "p_improve_if_pass": 0.135,
+   "p_improve_if_pass": 0.128,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-30",
-   "winprob_lock": 0.9,
-   "winprob_pass": 0.816,
+   "winprob_lock": 0.982,
+   "winprob_pass": 0.946,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -162,13 +162,8 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 0.0,
+   "counted": 16.5,
    "games_remaining": [
-    {
-     "date": "2026-12-29",
-     "opp": "MIL",
-     "home": true
-    },
     {
      "date": "2026-12-31",
      "opp": "MIA",
@@ -185,10 +180,21 @@
      "home": true
     }
    ],
-   "dist_mean": 25.1,
-   "dist_sd": 9.4,
-   "continuation_value": 30.9,
-   "decision": "WAIT"
+   "dist_mean": 24.6,
+   "dist_sd": 9.2,
+   "continuation_value": 28.6,
+   "latest_game": {
+    "date": "2026-12-29",
+    "opp": "MIL",
+    "fp": 16.5
+   },
+   "p_improve_if_pass": 0.912,
+   "ev_verdict": "PASS",
+   "deadline": "2026-12-31",
+   "winprob_lock": 0.965,
+   "winprob_pass": 0.989,
+   "verdict": "PASS",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "F",
@@ -224,11 +230,11 @@
     "opp": "CLE",
     "fp": 23.5
    },
-   "p_improve_if_pass": 0.949,
+   "p_improve_if_pass": 0.939,
    "ev_verdict": "PASS",
    "deadline": "2026-12-30",
-   "winprob_lock": 0.779,
-   "winprob_pass": 0.883,
+   "winprob_lock": 0.954,
+   "winprob_pass": 0.977,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   },
@@ -266,11 +272,11 @@
     "opp": "DEN",
     "fp": 47.0
    },
-   "p_improve_if_pass": 0.079,
+   "p_improve_if_pass": 0.082,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-31",
-   "winprob_lock": 0.906,
-   "winprob_pass": 0.791,
+   "winprob_lock": 0.98,
+   "winprob_pass": 0.943,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -310,8 +316,8 @@
    "pid": "1444",
    "name": "Damian Lillard",
    "team": "POR",
-   "inj": "GTD",
-   "inj_part": "Calf",
+   "inj": null,
+   "inj_part": null,
    "state": "open",
    "counted": 0.0,
    "games_remaining": [
@@ -328,7 +334,7 @@
    ],
    "dist_mean": 25.1,
    "dist_sd": 8.0,
-   "continuation_value": 21.5,
+   "continuation_value": 21.6,
    "decision": "WAIT"
   }
  ],
@@ -338,8 +344,8 @@
    "pid": "2722",
    "name": "Stephon Castle",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 4,
+   "counted": 14.5,
+   "games_remaining": 3,
    "inj": null
   },
   {
@@ -357,16 +363,16 @@
    "name": "Darius Garland",
    "state": "open",
    "counted": 0.0,
-   "games_remaining": 4,
-   "inj": "GTD"
+   "games_remaining": 3,
+   "inj": "Out"
   },
   {
    "slot": "SF",
    "pid": "2143",
    "name": "Desmond Bane",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 4,
+   "counted": 0.5,
+   "games_remaining": 3,
    "inj": null
   },
   {
@@ -383,8 +389,8 @@
    "pid": "2055",
    "name": "Nickeil Alexander-Walker",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 3,
+   "counted": 17.5,
+   "games_remaining": 2,
    "inj": null
   },
   {
@@ -392,8 +398,8 @@
    "pid": "4888",
    "name": "Aday Mara",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 4,
+   "counted": 15.0,
+   "games_remaining": 3,
    "inj": null
   },
   {
@@ -401,8 +407,8 @@
    "pid": "2144",
    "name": "Aaron Nesmith",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 3,
+   "counted": 9.0,
+   "games_remaining": 2,
    "inj": null
   },
   {
@@ -410,46 +416,19 @@
    "pid": "1178",
    "name": "Brook Lopez",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 4,
+   "counted": 13.0,
+   "games_remaining": 3,
    "inj": null
   }
  ],
  "swaps": [
   {
-   "slot": "SG",
-   "out": "2776",
-   "out_name": "Daniss Jenkins",
-   "in": "2181",
-   "in_name": "Deni Avdija",
-   "gain": 8.7,
-   "in_games_remaining": 2
-  },
-  {
-   "slot": "G",
-   "out": "2181",
-   "out_name": "Deni Avdija",
-   "in": "1747",
-   "in_name": "Jamal Murray",
-   "gain": 5.9,
-   "in_games_remaining": 3
-  },
-  {
-   "slot": "UTIL",
-   "out": "1831",
-   "out_name": "OG Anunoby",
-   "in": "1822",
-   "in_name": "Jayson Tatum",
-   "gain": 15.2,
-   "in_games_remaining": 3
-  },
-  {
    "slot": "UTIL",
    "out": "1444",
    "out_name": "Damian Lillard",
-   "in": "1697",
-   "in_name": "Ivica Zubac",
-   "gain": 6.0,
+   "in": "1747",
+   "in_name": "Jamal Murray",
+   "gain": 19.9,
    "in_games_remaining": 3
   }
  ],
@@ -462,16 +441,9 @@
    "starter": false
   },
   {
-   "pid": "1444",
-   "name": "Damian Lillard",
-   "status": "GTD",
-   "part": "Calf",
-   "starter": true
-  },
-  {
    "pid": "1972",
    "name": "De'Anthony Melton",
-   "status": "DTD",
+   "status": "Out",
    "part": "Knee",
    "starter": false
   },
@@ -488,6 +460,13 @@
    "status": "Out",
    "part": "Knee",
    "starter": false
+  },
+  {
+   "pid": "2157",
+   "name": "Immanuel Quickley",
+   "status": "DTD",
+   "part": "Finger",
+   "starter": true
   },
   {
    "pid": "4762",

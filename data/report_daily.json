@@ -1,16 +1,16 @@
 {
  "mode": "daily",
  "week": 11,
- "us_date": "2026-12-29",
- "snapshot": "2026-12-30T01:49:24Z",
+ "us_date": "2026-12-30",
+ "snapshot": "2026-12-30T14:58:02Z",
  "matchup": {
   "opponent_roster": 5,
   "opponent": "Paolo BanChurros",
-  "my_points_now": 167.0,
-  "opp_points_now": 121.5,
-  "my_expected_final": 309.4,
-  "opp_expected_final": 228.7,
-  "p_win_now": 0.975
+  "my_points_now": 259.5,
+  "opp_points_now": 192.0,
+  "my_expected_final": 332.8,
+  "opp_expected_final": 265.9,
+  "p_win_now": 0.985
  },
  "starters": [
   {
@@ -18,7 +18,7 @@
    "pid": "2157",
    "name": "Immanuel Quickley",
    "team": "TOR",
-   "inj": "DTD",
+   "inj": "GTD",
    "inj_part": "Finger",
    "state": "open",
    "counted": 38.0,
@@ -41,76 +41,83 @@
    ],
    "dist_mean": 26.5,
    "dist_sd": 9.7,
-   "continuation_value": 30.3,
+   "continuation_value": 29.3,
    "latest_game": {
     "date": "2026-12-28",
     "opp": "NOP",
     "fp": 38.0
    },
-   "p_improve_if_pass": 0.191,
+   "p_improve_if_pass": 0.174,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-30",
-   "winprob_lock": 0.973,
-   "winprob_pass": 0.968,
+   "winprob_lock": 0.993,
+   "winprob_pass": 0.97,
    "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   },
   {
    "slot": "SG",
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
-   "inj": null,
-   "inj_part": null,
-   "state": "open",
-   "counted": 0.0,
-   "games_remaining": [
-    {
-     "date": "2026-12-30",
-     "opp": "NOP",
-     "home": true
-    },
-    {
-     "date": "2027-01-01",
-     "opp": "ORL",
-     "home": true
-    },
-    {
-     "date": "2027-01-03",
-     "opp": "DEN",
-     "home": false
-    }
-   ],
-   "dist_mean": 20.6,
-   "dist_sd": 11.6,
-   "continuation_value": 26.9,
-   "decision": "WAIT"
-  },
-  {
-   "slot": "G",
    "pid": "2181",
    "name": "Deni Avdija",
    "team": "POR",
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 0.0,
+   "counted": 47.0,
    "games_remaining": [
-    {
-     "date": "2026-12-29",
-     "opp": "BKN",
-     "home": true
-    },
     {
      "date": "2027-01-02",
      "opp": "BOS",
      "home": true
     }
    ],
-   "dist_mean": 33.1,
-   "dist_sd": 10.7,
-   "continuation_value": 35.6,
-   "decision": "WAIT"
+   "dist_mean": 33.6,
+   "dist_sd": 10.8,
+   "continuation_value": 30.9,
+   "latest_game": {
+    "date": "2026-12-29",
+    "opp": "BKN",
+    "fp": 47.0
+   },
+   "p_improve_if_pass": 0.095,
+   "ev_verdict": "LOCK",
+   "deadline": "2027-01-02",
+   "winprob_lock": 0.991,
+   "winprob_pass": 0.962,
+   "verdict": "LOCK",
+   "verdict_basis": "win probability"
+  },
+  {
+   "slot": "G",
+   "pid": "1444",
+   "name": "Damian Lillard",
+   "team": "POR",
+   "inj": null,
+   "inj_part": null,
+   "state": "open",
+   "counted": 30.5,
+   "games_remaining": [
+    {
+     "date": "2027-01-02",
+     "opp": "BOS",
+     "home": true
+    }
+   ],
+   "dist_mean": 25.5,
+   "dist_sd": 7.8,
+   "continuation_value": 15.8,
+   "latest_game": {
+    "date": "2026-12-29",
+    "opp": "BKN",
+    "fp": 30.5
+   },
+   "p_improve_if_pass": 0.174,
+   "ev_verdict": "LOCK",
+   "deadline": "2027-01-02",
+   "winprob_lock": 0.989,
+   "winprob_pass": 0.956,
+   "verdict": "LOCK",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "SF",
@@ -146,11 +153,11 @@
     "opp": "CLE",
     "fp": 42.0
    },
-   "p_improve_if_pass": 0.128,
+   "p_improve_if_pass": 0.14,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-30",
-   "winprob_lock": 0.982,
-   "winprob_pass": 0.946,
+   "winprob_lock": 0.987,
+   "winprob_pass": 0.967,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -162,7 +169,7 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 16.5,
+   "counted": 31.5,
    "games_remaining": [
     {
      "date": "2026-12-31",
@@ -180,21 +187,21 @@
      "home": true
     }
    ],
-   "dist_mean": 24.6,
-   "dist_sd": 9.2,
-   "continuation_value": 28.6,
+   "dist_mean": 25.4,
+   "dist_sd": 9.4,
+   "continuation_value": 29.4,
    "latest_game": {
     "date": "2026-12-29",
     "opp": "MIL",
-    "fp": 16.5
+    "fp": 31.5
    },
-   "p_improve_if_pass": 0.912,
-   "ev_verdict": "PASS",
+   "p_improve_if_pass": 0.36,
+   "ev_verdict": "LOCK",
    "deadline": "2026-12-31",
-   "winprob_lock": 0.965,
-   "winprob_pass": 0.989,
-   "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "winprob_lock": 0.992,
+   "winprob_pass": 0.986,
+   "verdict": "LOCK",
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "F",
@@ -230,11 +237,11 @@
     "opp": "CLE",
     "fp": 23.5
    },
-   "p_improve_if_pass": 0.939,
+   "p_improve_if_pass": 0.947,
    "ev_verdict": "PASS",
    "deadline": "2026-12-30",
-   "winprob_lock": 0.954,
-   "winprob_pass": 0.977,
+   "winprob_lock": 0.979,
+   "winprob_pass": 0.992,
    "verdict": "PASS",
    "verdict_basis": "win probability"
   },
@@ -272,11 +279,11 @@
     "opp": "DEN",
     "fp": 47.0
    },
-   "p_improve_if_pass": 0.082,
+   "p_improve_if_pass": 0.089,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-31",
-   "winprob_lock": 0.98,
-   "winprob_pass": 0.943,
+   "winprob_lock": 0.989,
+   "winprob_pass": 0.961,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -313,28 +320,33 @@
   },
   {
    "slot": "UTIL",
-   "pid": "1444",
-   "name": "Damian Lillard",
-   "team": "POR",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
    "inj": null,
    "inj_part": null,
    "state": "open",
    "counted": 0.0,
    "games_remaining": [
     {
-     "date": "2026-12-29",
-     "opp": "BKN",
+     "date": "2026-12-30",
+     "opp": "NOP",
      "home": true
     },
     {
-     "date": "2027-01-02",
-     "opp": "BOS",
+     "date": "2027-01-01",
+     "opp": "ORL",
      "home": true
+    },
+    {
+     "date": "2027-01-03",
+     "opp": "DEN",
+     "home": false
     }
    ],
-   "dist_mean": 25.1,
-   "dist_sd": 8.0,
-   "continuation_value": 21.6,
+   "dist_mean": 20.6,
+   "dist_sd": 11.6,
+   "continuation_value": 26.9,
    "decision": "WAIT"
   }
  ],
@@ -344,7 +356,7 @@
    "pid": "2722",
    "name": "Stephon Castle",
    "state": "open",
-   "counted": 14.5,
+   "counted": 33.5,
    "games_remaining": 3,
    "inj": null
   },
@@ -364,14 +376,14 @@
    "state": "open",
    "counted": 0.0,
    "games_remaining": 3,
-   "inj": "Out"
+   "inj": "DTD"
   },
   {
    "slot": "SF",
    "pid": "2143",
    "name": "Desmond Bane",
    "state": "open",
-   "counted": 0.5,
+   "counted": 1.5,
    "games_remaining": 3,
    "inj": null
   },
@@ -389,7 +401,7 @@
    "pid": "2055",
    "name": "Nickeil Alexander-Walker",
    "state": "open",
-   "counted": 17.5,
+   "counted": 34.5,
    "games_remaining": 2,
    "inj": null
   },
@@ -398,7 +410,7 @@
    "pid": "4888",
    "name": "Aday Mara",
    "state": "open",
-   "counted": 15.0,
+   "counted": 31.0,
    "games_remaining": 3,
    "inj": null
   },
@@ -407,7 +419,7 @@
    "pid": "2144",
    "name": "Aaron Nesmith",
    "state": "open",
-   "counted": 9.0,
+   "counted": 26.5,
    "games_remaining": 2,
    "inj": null
   },
@@ -424,11 +436,11 @@
  "swaps": [
   {
    "slot": "UTIL",
-   "out": "1444",
-   "out_name": "Damian Lillard",
+   "out": "2776",
+   "out_name": "Daniss Jenkins",
    "in": "1747",
    "in_name": "Jamal Murray",
-   "gain": 19.9,
+   "gain": 14.6,
    "in_games_remaining": 3
   }
  ],
@@ -464,7 +476,7 @@
   {
    "pid": "2157",
    "name": "Immanuel Quickley",
-   "status": "DTD",
+   "status": "GTD",
    "part": "Finger",
    "starter": true
   },

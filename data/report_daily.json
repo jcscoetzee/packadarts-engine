@@ -2,15 +2,15 @@
  "mode": "daily",
  "week": 11,
  "us_date": "2026-12-30",
- "snapshot": "2026-12-30T14:58:02Z",
+ "snapshot": "2026-12-31T01:34:19Z",
  "matchup": {
   "opponent_roster": 5,
   "opponent": "Paolo BanChurros",
-  "my_points_now": 259.5,
-  "opp_points_now": 192.0,
-  "my_expected_final": 332.8,
-  "opp_expected_final": 265.9,
-  "p_win_now": 0.985
+  "my_points_now": 256.5,
+  "opp_points_now": 161.0,
+  "my_expected_final": 323.8,
+  "opp_expected_final": 236.9,
+  "p_win_now": 1.0
  },
  "starters": [
   {
@@ -18,16 +18,11 @@
    "pid": "2157",
    "name": "Immanuel Quickley",
    "team": "TOR",
-   "inj": "GTD",
+   "inj": "Out",
    "inj_part": "Finger",
    "state": "open",
    "counted": 38.0,
    "games_remaining": [
-    {
-     "date": "2026-12-30",
-     "opp": "WAS",
-     "home": true
-    },
     {
      "date": "2027-01-01",
      "opp": "LAC",
@@ -41,17 +36,17 @@
    ],
    "dist_mean": 26.5,
    "dist_sd": 9.7,
-   "continuation_value": 29.3,
+   "continuation_value": 3.8,
    "latest_game": {
     "date": "2026-12-28",
     "opp": "NOP",
     "fp": 38.0
    },
-   "p_improve_if_pass": 0.174,
+   "p_improve_if_pass": 0.011,
    "ev_verdict": "LOCK",
-   "deadline": "2026-12-30",
-   "winprob_lock": 0.993,
-   "winprob_pass": 0.97,
+   "deadline": "2027-01-01",
+   "winprob_lock": 0.998,
+   "winprob_pass": 0.963,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -79,11 +74,11 @@
     "opp": "BKN",
     "fp": 47.0
    },
-   "p_improve_if_pass": 0.095,
+   "p_improve_if_pass": 0.079,
    "ev_verdict": "LOCK",
    "deadline": "2027-01-02",
-   "winprob_lock": 0.991,
-   "winprob_pass": 0.962,
+   "winprob_lock": 0.998,
+   "winprob_pass": 0.983,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -111,13 +106,13 @@
     "opp": "BKN",
     "fp": 30.5
    },
-   "p_improve_if_pass": 0.174,
+   "p_improve_if_pass": 0.154,
    "ev_verdict": "LOCK",
    "deadline": "2027-01-02",
-   "winprob_lock": 0.989,
-   "winprob_pass": 0.956,
+   "winprob_lock": 0.998,
+   "winprob_pass": 0.989,
    "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "SF",
@@ -126,14 +121,9 @@
    "team": "BOS",
    "inj": null,
    "inj_part": null,
-   "state": "open",
+   "state": "locked",
    "counted": 42.0,
    "games_remaining": [
-    {
-     "date": "2026-12-30",
-     "opp": "CHI",
-     "home": false
-    },
     {
      "date": "2027-01-01",
      "opp": "UTA",
@@ -145,21 +135,10 @@
      "home": false
     }
    ],
-   "dist_mean": 26.0,
-   "dist_sd": 10.7,
-   "continuation_value": 30.0,
-   "latest_game": {
-    "date": "2026-12-28",
-    "opp": "CLE",
-    "fp": 42.0
-   },
-   "p_improve_if_pass": 0.14,
-   "ev_verdict": "LOCK",
-   "deadline": "2026-12-30",
-   "winprob_lock": 0.987,
-   "winprob_pass": 0.967,
-   "verdict": "LOCK",
-   "verdict_basis": "win probability"
+   "dist_mean": 25.3,
+   "dist_sd": 10.6,
+   "locked_fp": 42.0,
+   "locked_game": "2026-12-28"
   },
   {
    "slot": "PF",
@@ -195,11 +174,11 @@
     "opp": "MIL",
     "fp": 31.5
    },
-   "p_improve_if_pass": 0.36,
+   "p_improve_if_pass": 0.367,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-31",
-   "winprob_lock": 0.992,
-   "winprob_pass": 0.986,
+   "winprob_lock": 0.999,
+   "winprob_pass": 0.995,
    "verdict": "LOCK",
    "verdict_basis": "expected value (win probability indifferent)"
   },
@@ -211,13 +190,8 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 23.5,
+   "counted": 8.0,
    "games_remaining": [
-    {
-     "date": "2026-12-30",
-     "opp": "CHI",
-     "home": false
-    },
     {
      "date": "2027-01-01",
      "opp": "UTA",
@@ -229,21 +203,21 @@
      "home": false
     }
    ],
-   "dist_mean": 37.8,
-   "dist_sd": 10.7,
-   "continuation_value": 42.6,
+   "dist_mean": 36.4,
+   "dist_sd": 11.7,
+   "continuation_value": 38.1,
    "latest_game": {
-    "date": "2026-12-28",
-    "opp": "CLE",
-    "fp": 23.5
+    "date": "2026-12-30",
+    "opp": "CHI",
+    "fp": 8.0
    },
-   "p_improve_if_pass": 0.947,
+   "p_improve_if_pass": 0.942,
    "ev_verdict": "PASS",
-   "deadline": "2026-12-30",
-   "winprob_lock": 0.979,
-   "winprob_pass": 0.992,
+   "deadline": "2027-01-01",
+   "winprob_lock": 0.992,
+   "winprob_pass": 0.997,
    "verdict": "PASS",
-   "verdict_basis": "win probability"
+   "verdict_basis": "expected value (win probability indifferent)"
   },
   {
    "slot": "C",
@@ -279,11 +253,11 @@
     "opp": "DEN",
     "fp": 47.0
    },
-   "p_improve_if_pass": 0.089,
+   "p_improve_if_pass": 0.08,
    "ev_verdict": "LOCK",
    "deadline": "2026-12-31",
-   "winprob_lock": 0.989,
-   "winprob_pass": 0.961,
+   "winprob_lock": 0.999,
+   "winprob_pass": 0.986,
    "verdict": "LOCK",
    "verdict_basis": "win probability"
   },
@@ -326,13 +300,8 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 0.0,
+   "counted": 12.5,
    "games_remaining": [
-    {
-     "date": "2026-12-30",
-     "opp": "NOP",
-     "home": true
-    },
     {
      "date": "2027-01-01",
      "opp": "ORL",
@@ -344,10 +313,21 @@
      "home": false
     }
    ],
-   "dist_mean": 20.6,
+   "dist_mean": 20.3,
    "dist_sd": 11.6,
-   "continuation_value": 26.9,
-   "decision": "WAIT"
+   "continuation_value": 23.7,
+   "latest_game": {
+    "date": "2026-12-30",
+    "opp": "NOP",
+    "fp": 12.5
+   },
+   "p_improve_if_pass": 0.803,
+   "ev_verdict": "PASS",
+   "deadline": "2027-01-01",
+   "winprob_lock": 0.997,
+   "winprob_pass": 0.998,
+   "verdict": "PASS",
+   "verdict_basis": "expected value (win probability indifferent)"
   }
  ],
  "opponent_starters": [
@@ -365,18 +345,18 @@
    "pid": "2142",
    "name": "Payton Pritchard",
    "state": "open",
-   "counted": 35.5,
-   "games_remaining": 3,
+   "counted": 6.0,
+   "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "G",
-   "pid": "2007",
-   "name": "Darius Garland",
+   "pid": "4750",
+   "name": "Jeremiah Fears",
    "state": "open",
-   "counted": 0.0,
-   "games_remaining": 3,
-   "inj": "DTD"
+   "counted": 4.5,
+   "games_remaining": 2,
+   "inj": null
   },
   {
    "slot": "SF",
@@ -392,8 +372,8 @@
    "pid": "4751",
    "name": "Derik Queen",
    "state": "open",
-   "counted": 16.5,
-   "games_remaining": 3,
+   "counted": 26.0,
+   "games_remaining": 2,
    "inj": null
   },
   {
@@ -407,11 +387,11 @@
   },
   {
    "slot": "C",
-   "pid": "4888",
-   "name": "Aday Mara",
+   "pid": "2438",
+   "name": "Jalen Duren",
    "state": "open",
-   "counted": 31.0,
-   "games_remaining": 3,
+   "counted": 15.5,
+   "games_remaining": 2,
    "inj": null
   },
   {
@@ -440,7 +420,7 @@
    "out_name": "Daniss Jenkins",
    "in": "1747",
    "in_name": "Jamal Murray",
-   "gain": 14.6,
+   "gain": 17.8,
    "in_games_remaining": 3
   }
  ],
@@ -448,7 +428,7 @@
   {
    "pid": "1054",
    "name": "Kyrie Irving",
-   "status": "Out",
+   "status": "DTD",
    "part": "Knee",
    "starter": false
   },
@@ -476,7 +456,7 @@
   {
    "pid": "2157",
    "name": "Immanuel Quickley",
-   "status": "GTD",
+   "status": "Out",
    "part": "Finger",
    "starter": true
   },

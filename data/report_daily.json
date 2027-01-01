@@ -1,15 +1,15 @@
 {
  "mode": "daily",
  "week": 11,
- "us_date": "2026-12-31",
- "snapshot": "2027-01-01T01:50:29Z",
+ "us_date": "2027-01-01",
+ "snapshot": "2027-01-01T15:43:00Z",
  "matchup": {
   "opponent_roster": 5,
   "opponent": "Paolo BanChurros",
-  "my_points_now": 257.5,
-  "opp_points_now": 202.0,
-  "my_expected_final": 328.7,
-  "opp_expected_final": 232.1,
+  "my_points_now": 272.5,
+  "opp_points_now": 200.0,
+  "my_expected_final": 325.7,
+  "opp_expected_final": 200.0,
   "p_win_now": 1.0
  },
  "starters": [
@@ -18,7 +18,7 @@
    "pid": "2157",
    "name": "Immanuel Quickley",
    "team": "TOR",
-   "inj": "DTD",
+   "inj": "GTD",
    "inj_part": "Finger",
    "state": "open",
    "counted": 0.0,
@@ -36,17 +36,17 @@
    ],
    "dist_mean": 26.5,
    "dist_sd": 9.7,
-   "continuation_value": 26.6,
+   "continuation_value": 24.9,
    "latest_game": {
     "date": "2026-12-28",
     "opp": "NOP",
     "fp": 38.0
    },
-   "p_improve_if_pass": 0.138,
+   "p_improve_if_pass": 0.104,
    "ev_verdict": "LOCK",
    "deadline": "2027-01-01",
    "winprob_lock": 1.0,
-   "winprob_pass": 0.999,
+   "winprob_pass": 1.0,
    "verdict": "LOCK",
    "verdict_basis": "expected value (win probability indifferent)"
   },
@@ -74,11 +74,11 @@
     "opp": "BKN",
     "fp": 47.0
    },
-   "p_improve_if_pass": 0.099,
+   "p_improve_if_pass": 0.102,
    "ev_verdict": "LOCK",
    "deadline": "2027-01-02",
    "winprob_lock": 1.0,
-   "winprob_pass": 0.996,
+   "winprob_pass": 1.0,
    "verdict": "LOCK",
    "verdict_basis": "expected value (win probability indifferent)"
   },
@@ -106,11 +106,11 @@
     "opp": "BKN",
     "fp": 30.5
    },
-   "p_improve_if_pass": 0.162,
+   "p_improve_if_pass": 0.163,
    "ev_verdict": "LOCK",
    "deadline": "2027-01-02",
    "winprob_lock": 1.0,
-   "winprob_pass": 0.996,
+   "winprob_pass": 1.0,
    "verdict": "LOCK",
    "verdict_basis": "expected value (win probability indifferent)"
   },
@@ -148,7 +148,7 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 2.5,
+   "counted": 13.0,
    "games_remaining": [
     {
      "date": "2027-01-02",
@@ -161,18 +161,18 @@
      "home": true
     }
    ],
-   "dist_mean": 24.4,
-   "dist_sd": 10.0,
-   "continuation_value": 26.1,
+   "dist_mean": 25.0,
+   "dist_sd": 9.5,
+   "continuation_value": 26.4,
    "latest_game": {
     "date": "2026-12-31",
     "opp": "MIA",
-    "fp": 2.5
+    "fp": 13.0
    },
-   "p_improve_if_pass": 0.94,
+   "p_improve_if_pass": 0.911,
    "ev_verdict": "PASS",
    "deadline": "2027-01-02",
-   "winprob_lock": 0.999,
+   "winprob_lock": 1.0,
    "winprob_pass": 1.0,
    "verdict": "PASS",
    "verdict_basis": "expected value (win probability indifferent)"
@@ -182,7 +182,7 @@
    "pid": "1822",
    "name": "Jayson Tatum",
    "team": "BOS",
-   "inj": "DTD",
+   "inj": "GTD",
    "inj_part": "Rest",
    "state": "open",
    "counted": 39.0,
@@ -200,13 +200,13 @@
    ],
    "dist_mean": 37.9,
    "dist_sd": 10.5,
-   "continuation_value": 36.3,
+   "continuation_value": 34.0,
    "latest_game": {
     "date": "2026-12-30",
     "opp": "CHI",
     "fp": 39.0
    },
-   "p_improve_if_pass": 0.487,
+   "p_improve_if_pass": 0.44,
    "ev_verdict": "LOCK",
    "deadline": "2027-01-01",
    "winprob_lock": 1.0,
@@ -245,16 +245,11 @@
    "pid": "1831",
    "name": "OG Anunoby",
    "team": "NYK",
-   "inj": "Out",
+   "inj": "DTD",
    "inj_part": "Toe",
    "state": "open",
    "counted": 36.0,
    "games_remaining": [
-    {
-     "date": "2026-12-31",
-     "opp": "PHX",
-     "home": false
-    },
     {
      "date": "2027-01-02",
      "opp": "DEN",
@@ -263,17 +258,17 @@
    ],
    "dist_mean": 24.5,
    "dist_sd": 9.7,
-   "continuation_value": 3.2,
+   "continuation_value": 18.4,
    "latest_game": {
     "date": "2026-12-30",
     "opp": "UTA",
     "fp": 36.0
    },
-   "p_improve_if_pass": 0.014,
+   "p_improve_if_pass": 0.087,
    "ev_verdict": "LOCK",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-02",
    "winprob_lock": 1.0,
-   "winprob_pass": 0.992,
+   "winprob_pass": 1.0,
    "verdict": "LOCK",
    "verdict_basis": "expected value (win probability indifferent)"
   },
@@ -285,13 +280,8 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 13.5,
+   "counted": 18.0,
    "games_remaining": [
-    {
-     "date": "2026-12-31",
-     "opp": "PHX",
-     "home": false
-    },
     {
      "date": "2027-01-02",
      "opp": "DEN",
@@ -299,16 +289,16 @@
     }
    ],
    "dist_mean": 20.7,
-   "dist_sd": 9.0,
-   "continuation_value": 22.9,
+   "dist_sd": 8.8,
+   "continuation_value": 19.0,
    "latest_game": {
-    "date": "2026-12-30",
-    "opp": "UTA",
-    "fp": 13.5
+    "date": "2026-12-31",
+    "opp": "PHX",
+    "fp": 18.0
    },
-   "p_improve_if_pass": 0.867,
+   "p_improve_if_pass": 0.556,
    "ev_verdict": "PASS",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-02",
    "winprob_lock": 1.0,
    "winprob_pass": 1.0,
    "verdict": "PASS",
@@ -339,25 +329,16 @@
    "pid": "4750",
    "name": "Jeremiah Fears",
    "state": "open",
-   "counted": 12.5,
+   "counted": 41.0,
    "games_remaining": 1,
-   "inj": null
-  },
-  {
-   "slot": "SF",
-   "pid": "2143",
-   "name": "Desmond Bane",
-   "state": "open",
-   "counted": 22.0,
-   "games_remaining": 2,
    "inj": null
   },
   {
    "slot": "PF",
    "pid": "4751",
    "name": "Derik Queen",
-   "state": "open",
-   "counted": 6.0,
+   "state": "locked",
+   "counted": 34.0,
    "games_remaining": 1,
    "inj": null
   },
@@ -378,24 +359,6 @@
    "counted": 25.0,
    "games_remaining": 2,
    "inj": null
-  },
-  {
-   "slot": "UTIL",
-   "pid": "2144",
-   "name": "Aaron Nesmith",
-   "state": "open",
-   "counted": 21.0,
-   "games_remaining": 1,
-   "inj": null
-  },
-  {
-   "slot": "UTIL",
-   "pid": "1178",
-   "name": "Brook Lopez",
-   "state": "open",
-   "counted": 15.5,
-   "games_remaining": 2,
-   "inj": null
   }
  ],
  "swaps": [
@@ -405,7 +368,7 @@
    "out_name": "Mikal Bridges",
    "in": "1747",
    "in_name": "Jamal Murray",
-   "gain": 14.8,
+   "gain": 18.7,
    "in_games_remaining": 2
   }
  ],
@@ -420,14 +383,14 @@
   {
    "pid": "1822",
    "name": "Jayson Tatum",
-   "status": "DTD",
+   "status": "GTD",
    "part": "Rest",
    "starter": true
   },
   {
    "pid": "1831",
    "name": "OG Anunoby",
-   "status": "Out",
+   "status": "DTD",
    "part": "Toe",
    "starter": true
   },
@@ -455,7 +418,7 @@
   {
    "pid": "2157",
    "name": "Immanuel Quickley",
-   "status": "DTD",
+   "status": "GTD",
    "part": "Finger",
    "starter": true
   },

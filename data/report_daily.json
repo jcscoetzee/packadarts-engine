@@ -1,16 +1,16 @@
 {
  "mode": "daily",
  "week": 11,
- "us_date": "2027-01-01",
- "snapshot": "2027-01-02T01:53:50Z",
+ "us_date": "2027-01-02",
+ "snapshot": "2027-01-02T14:22:02Z",
  "matchup": {
   "opponent_roster": 5,
   "opponent": "Paolo BanChurros",
-  "my_points_now": 252.0,
-  "opp_points_now": 195.5,
-  "my_expected_final": 309.0,
-  "opp_expected_final": 195.5,
-  "p_win_now": 1.0
+  "my_points_now": 235.5,
+  "opp_points_now": 270.0,
+  "my_expected_final": 324.9,
+  "opp_expected_final": 286.6,
+  "p_win_now": 0.978
  },
  "starters": [
   {
@@ -21,7 +21,7 @@
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 16.5,
+   "counted": 32.5,
    "games_remaining": [
     {
      "date": "2027-01-03",
@@ -29,21 +29,21 @@
      "home": true
     }
    ],
-   "dist_mean": 26.0,
+   "dist_mean": 26.7,
    "dist_sd": 9.6,
-   "continuation_value": 23.3,
+   "continuation_value": 23.9,
    "latest_game": {
     "date": "2027-01-01",
     "opp": "LAC",
-    "fp": 16.5
+    "fp": 32.5
    },
-   "p_improve_if_pass": 0.726,
-   "ev_verdict": "PASS",
+   "p_improve_if_pass": 0.217,
+   "ev_verdict": "LOCK",
    "deadline": "2027-01-03",
-   "winprob_lock": 1.0,
-   "winprob_pass": 1.0,
-   "verdict": "PASS",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "winprob_lock": 0.981,
+   "winprob_pass": 0.897,
+   "verdict": "LOCK",
+   "verdict_basis": "win probability"
   },
   {
    "slot": "SG",
@@ -72,10 +72,10 @@
    "p_improve_if_pass": 0.087,
    "ev_verdict": "LOCK",
    "deadline": "2027-01-02",
-   "winprob_lock": 1.0,
-   "winprob_pass": 1.0,
+   "winprob_lock": 0.978,
+   "winprob_pass": 0.839,
    "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   },
   {
    "slot": "G",
@@ -104,36 +104,31 @@
    "p_improve_if_pass": 0.161,
    "ev_verdict": "LOCK",
    "deadline": "2027-01-02",
-   "winprob_lock": 1.0,
-   "winprob_pass": 1.0,
+   "winprob_lock": 0.978,
+   "winprob_pass": 0.841,
    "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   },
   {
    "slot": "SF",
    "pid": "1074",
    "name": "Paul George",
    "team": "BOS",
-   "inj": null,
-   "inj_part": null,
+   "inj": "GTD",
+   "inj_part": "Arm",
    "state": "locked",
-   "counted": 42.0,
+   "counted": 33.0,
    "games_remaining": [
-    {
-     "date": "2027-01-01",
-     "opp": "UTA",
-     "home": false
-    },
     {
      "date": "2027-01-02",
      "opp": "POR",
      "home": false
     }
    ],
-   "dist_mean": 26.3,
-   "dist_sd": 10.6,
-   "locked_fp": 42.0,
-   "locked_game": "2026-12-28"
+   "dist_mean": 27.0,
+   "dist_sd": 10.9,
+   "locked_fp": 33.0,
+   "locked_game": "2026-12-30"
   },
   {
    "slot": "PF",
@@ -167,26 +162,21 @@
    "p_improve_if_pass": 0.911,
    "ev_verdict": "PASS",
    "deadline": "2027-01-02",
-   "winprob_lock": 1.0,
-   "winprob_pass": 1.0,
+   "winprob_lock": 0.952,
+   "winprob_pass": 0.98,
    "verdict": "PASS",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   },
   {
    "slot": "F",
    "pid": "1822",
    "name": "Jayson Tatum",
    "team": "BOS",
-   "inj": "Out",
+   "inj": "GTD",
    "inj_part": "Rest",
    "state": "open",
-   "counted": 39.0,
+   "counted": 0.0,
    "games_remaining": [
-    {
-     "date": "2027-01-01",
-     "opp": "UTA",
-     "home": false
-    },
     {
      "date": "2027-01-02",
      "opp": "POR",
@@ -195,19 +185,19 @@
    ],
    "dist_mean": 37.9,
    "dist_sd": 10.5,
-   "continuation_value": 2.6,
+   "continuation_value": 19.7,
    "latest_game": {
     "date": "2026-12-30",
     "opp": "CHI",
     "fp": 39.0
    },
-   "p_improve_if_pass": 0.04,
+   "p_improve_if_pass": 0.262,
    "ev_verdict": "LOCK",
-   "deadline": "2027-01-01",
-   "winprob_lock": 1.0,
-   "winprob_pass": 1.0,
+   "deadline": "2027-01-02",
+   "winprob_lock": 0.977,
+   "winprob_pass": 0.719,
    "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   },
   {
    "slot": "C",
@@ -240,7 +230,7 @@
    "pid": "1831",
    "name": "OG Anunoby",
    "team": "NYK",
-   "inj": "DTD",
+   "inj": "GTD",
    "inj_part": "Toe",
    "state": "open",
    "counted": 0.0,
@@ -253,51 +243,45 @@
    ],
    "dist_mean": 24.5,
    "dist_sd": 9.7,
-   "continuation_value": 18.4,
+   "continuation_value": 14.7,
    "latest_game": {
     "date": "2026-12-30",
     "opp": "UTA",
     "fp": 36.0
    },
-   "p_improve_if_pass": 0.085,
+   "p_improve_if_pass": 0.065,
    "ev_verdict": "LOCK",
    "deadline": "2027-01-02",
-   "winprob_lock": 1.0,
-   "winprob_pass": 1.0,
+   "winprob_lock": 0.979,
+   "winprob_pass": 0.751,
    "verdict": "LOCK",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "verdict_basis": "win probability"
   },
   {
    "slot": "UTIL",
-   "pid": "2776",
-   "name": "Daniss Jenkins",
-   "team": "DET",
+   "pid": "1747",
+   "name": "Jamal Murray",
+   "team": "DEN",
    "inj": null,
    "inj_part": null,
-   "state": "open",
-   "counted": 17.0,
+   "state": "locked",
+   "counted": 32.5,
    "games_remaining": [
     {
+     "date": "2027-01-02",
+     "opp": "NYK",
+     "home": true
+    },
+    {
      "date": "2027-01-03",
-     "opp": "DEN",
-     "home": false
+     "opp": "DET",
+     "home": true
     }
    ],
-   "dist_mean": 20.6,
-   "dist_sd": 11.4,
-   "continuation_value": 18.9,
-   "latest_game": {
-    "date": "2027-01-01",
-    "opp": "ORL",
-    "fp": 17.0
-   },
-   "p_improve_if_pass": 0.569,
-   "ev_verdict": "PASS",
-   "deadline": "2027-01-03",
-   "winprob_lock": 1.0,
-   "winprob_pass": 1.0,
-   "verdict": "PASS",
-   "verdict_basis": "expected value (win probability indifferent)"
+   "dist_mean": 35.9,
+   "dist_sd": 11.8,
+   "locked_fp": 32.5,
+   "locked_game": "2026-12-28"
   }
  ],
  "opponent_starters": [
@@ -308,15 +292,15 @@
    "state": "locked",
    "counted": 33.5,
    "games_remaining": 1,
-   "inj": "Out"
+   "inj": "DTD"
   },
   {
    "slot": "SG",
    "pid": "2142",
    "name": "Payton Pritchard",
    "state": "open",
-   "counted": 32.0,
-   "games_remaining": 2,
+   "counted": 17.5,
+   "games_remaining": 1,
    "inj": null
   },
   {
@@ -329,11 +313,20 @@
    "inj": null
   },
   {
+   "slot": "SF",
+   "pid": "2091",
+   "name": "Cameron Johnson",
+   "state": "open",
+   "counted": 39.5,
+   "games_remaining": 2,
+   "inj": null
+  },
+  {
    "slot": "PF",
    "pid": "4751",
    "name": "Derik Queen",
-   "state": "locked",
-   "counted": 34.0,
+   "state": "open",
+   "counted": 32.5,
    "games_remaining": 1,
    "inj": null
   },
@@ -351,41 +344,56 @@
    "pid": "2438",
    "name": "Jalen Duren",
    "state": "open",
-   "counted": 20.5,
+   "counted": 27.5,
    "games_remaining": 1,
+   "inj": null
+  },
+  {
+   "slot": "UTIL",
+   "pid": "4888",
+   "name": "Aday Mara",
+   "state": "open",
+   "counted": 11.0,
+   "games_remaining": 2,
+   "inj": null
+  },
+  {
+   "slot": "UTIL",
+   "pid": "1526",
+   "name": "Zach LaVine",
+   "state": "open",
+   "counted": 33.0,
+   "games_remaining": 2,
    "inj": null
   }
  ],
- "swaps": [
-  {
-   "slot": "UTIL",
-   "out": "2776",
-   "out_name": "Daniss Jenkins",
-   "in": "1747",
-   "in_name": "Jamal Murray",
-   "gain": 18.8,
-   "in_games_remaining": 2
-  }
- ],
+ "swaps": [],
  "injuries": [
   {
    "pid": "1054",
    "name": "Kyrie Irving",
-   "status": "Out",
+   "status": "GTD",
    "part": "Knee",
    "starter": false
   },
   {
+   "pid": "1074",
+   "name": "Paul George",
+   "status": "GTD",
+   "part": "Arm",
+   "starter": true
+  },
+  {
    "pid": "1822",
    "name": "Jayson Tatum",
-   "status": "Out",
+   "status": "GTD",
    "part": "Rest",
    "starter": true
   },
   {
    "pid": "1831",
    "name": "OG Anunoby",
-   "status": "DTD",
+   "status": "GTD",
    "part": "Toe",
    "starter": true
   },

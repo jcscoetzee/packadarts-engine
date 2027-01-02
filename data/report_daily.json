@@ -2,14 +2,14 @@
  "mode": "daily",
  "week": 11,
  "us_date": "2027-01-01",
- "snapshot": "2027-01-01T15:43:00Z",
+ "snapshot": "2027-01-02T01:53:50Z",
  "matchup": {
   "opponent_roster": 5,
   "opponent": "Paolo BanChurros",
-  "my_points_now": 272.5,
-  "opp_points_now": 200.0,
-  "my_expected_final": 325.7,
-  "opp_expected_final": 200.0,
+  "my_points_now": 252.0,
+  "opp_points_now": 195.5,
+  "my_expected_final": 309.0,
+  "opp_expected_final": 195.5,
   "p_win_now": 1.0
  },
  "starters": [
@@ -18,36 +18,31 @@
    "pid": "2157",
    "name": "Immanuel Quickley",
    "team": "TOR",
-   "inj": "GTD",
-   "inj_part": "Finger",
+   "inj": null,
+   "inj_part": null,
    "state": "open",
-   "counted": 0.0,
+   "counted": 16.5,
    "games_remaining": [
-    {
-     "date": "2027-01-01",
-     "opp": "LAC",
-     "home": true
-    },
     {
      "date": "2027-01-03",
      "opp": "LAL",
      "home": true
     }
    ],
-   "dist_mean": 26.5,
-   "dist_sd": 9.7,
-   "continuation_value": 24.9,
+   "dist_mean": 26.0,
+   "dist_sd": 9.6,
+   "continuation_value": 23.3,
    "latest_game": {
-    "date": "2026-12-28",
-    "opp": "NOP",
-    "fp": 38.0
+    "date": "2027-01-01",
+    "opp": "LAC",
+    "fp": 16.5
    },
-   "p_improve_if_pass": 0.104,
-   "ev_verdict": "LOCK",
-   "deadline": "2027-01-01",
+   "p_improve_if_pass": 0.726,
+   "ev_verdict": "PASS",
+   "deadline": "2027-01-03",
    "winprob_lock": 1.0,
    "winprob_pass": 1.0,
-   "verdict": "LOCK",
+   "verdict": "PASS",
    "verdict_basis": "expected value (win probability indifferent)"
   },
   {
@@ -74,7 +69,7 @@
     "opp": "BKN",
     "fp": 47.0
    },
-   "p_improve_if_pass": 0.102,
+   "p_improve_if_pass": 0.087,
    "ev_verdict": "LOCK",
    "deadline": "2027-01-02",
    "winprob_lock": 1.0,
@@ -106,7 +101,7 @@
     "opp": "BKN",
     "fp": 30.5
    },
-   "p_improve_if_pass": 0.163,
+   "p_improve_if_pass": 0.161,
    "ev_verdict": "LOCK",
    "deadline": "2027-01-02",
    "winprob_lock": 1.0,
@@ -182,7 +177,7 @@
    "pid": "1822",
    "name": "Jayson Tatum",
    "team": "BOS",
-   "inj": "GTD",
+   "inj": "Out",
    "inj_part": "Rest",
    "state": "open",
    "counted": 39.0,
@@ -200,13 +195,13 @@
    ],
    "dist_mean": 37.9,
    "dist_sd": 10.5,
-   "continuation_value": 34.0,
+   "continuation_value": 2.6,
    "latest_game": {
     "date": "2026-12-30",
     "opp": "CHI",
     "fp": 39.0
    },
-   "p_improve_if_pass": 0.44,
+   "p_improve_if_pass": 0.04,
    "ev_verdict": "LOCK",
    "deadline": "2027-01-01",
    "winprob_lock": 1.0,
@@ -248,7 +243,7 @@
    "inj": "DTD",
    "inj_part": "Toe",
    "state": "open",
-   "counted": 36.0,
+   "counted": 0.0,
    "games_remaining": [
     {
      "date": "2027-01-02",
@@ -264,7 +259,7 @@
     "opp": "UTA",
     "fp": 36.0
    },
-   "p_improve_if_pass": 0.087,
+   "p_improve_if_pass": 0.085,
    "ev_verdict": "LOCK",
    "deadline": "2027-01-02",
    "winprob_lock": 1.0,
@@ -274,31 +269,31 @@
   },
   {
    "slot": "UTIL",
-   "pid": "1975",
-   "name": "Mikal Bridges",
-   "team": "NYK",
+   "pid": "2776",
+   "name": "Daniss Jenkins",
+   "team": "DET",
    "inj": null,
    "inj_part": null,
    "state": "open",
-   "counted": 18.0,
+   "counted": 17.0,
    "games_remaining": [
     {
-     "date": "2027-01-02",
+     "date": "2027-01-03",
      "opp": "DEN",
      "home": false
     }
    ],
-   "dist_mean": 20.7,
-   "dist_sd": 8.8,
-   "continuation_value": 19.0,
+   "dist_mean": 20.6,
+   "dist_sd": 11.4,
+   "continuation_value": 18.9,
    "latest_game": {
-    "date": "2026-12-31",
-    "opp": "PHX",
-    "fp": 18.0
+    "date": "2027-01-01",
+    "opp": "ORL",
+    "fp": 17.0
    },
-   "p_improve_if_pass": 0.556,
+   "p_improve_if_pass": 0.569,
    "ev_verdict": "PASS",
-   "deadline": "2027-01-02",
+   "deadline": "2027-01-03",
    "winprob_lock": 1.0,
    "winprob_pass": 1.0,
    "verdict": "PASS",
@@ -312,8 +307,8 @@
    "name": "Stephon Castle",
    "state": "locked",
    "counted": 33.5,
-   "games_remaining": 2,
-   "inj": null
+   "games_remaining": 1,
+   "inj": "Out"
   },
   {
    "slot": "SG",
@@ -356,19 +351,19 @@
    "pid": "2438",
    "name": "Jalen Duren",
    "state": "open",
-   "counted": 25.0,
-   "games_remaining": 2,
+   "counted": 20.5,
+   "games_remaining": 1,
    "inj": null
   }
  ],
  "swaps": [
   {
    "slot": "UTIL",
-   "out": "1975",
-   "out_name": "Mikal Bridges",
+   "out": "2776",
+   "out_name": "Daniss Jenkins",
    "in": "1747",
    "in_name": "Jamal Murray",
-   "gain": 18.7,
+   "gain": 18.8,
    "in_games_remaining": 2
   }
  ],
@@ -383,7 +378,7 @@
   {
    "pid": "1822",
    "name": "Jayson Tatum",
-   "status": "GTD",
+   "status": "Out",
    "part": "Rest",
    "starter": true
   },
@@ -397,7 +392,7 @@
   {
    "pid": "1972",
    "name": "De'Anthony Melton",
-   "status": "DTD",
+   "status": "Out",
    "part": "Knee",
    "starter": false
   },
@@ -414,13 +409,6 @@
    "status": "Out",
    "part": "Knee",
    "starter": false
-  },
-  {
-   "pid": "2157",
-   "name": "Immanuel Quickley",
-   "status": "GTD",
-   "part": "Finger",
-   "starter": true
   },
   {
    "pid": "4762",
